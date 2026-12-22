@@ -1,0 +1,1501 @@
+customer_id,customer_segment,contract_type,tenure_months,tenure_cohort,payment_method,internet_service,monthly_charges,total_charges,churn_flag,churn,revenue_at_risk,retained_revenue
+CUST-10000,Starter,One year,31,25-48 Months,Bank transfer (automatic),No,25.54,782.08,0,No,0.0,25.54
+CUST-10001,Starter,Month-to-month,13,13-24 Months,Credit card (automatic),Fiber optic,85.95,1114.51,0,No,0.0,85.95
+CUST-10002,Growth,Two year,16,13-24 Months,Mailed check,DSL,62.65,983.82,0,No,0.0,62.65
+CUST-10003,Starter,One year,11,0-12 Months,Mailed check,Fiber optic,78.53,855.48,0,No,0.0,78.53
+CUST-10004,Starter,Month-to-month,17,13-24 Months,Credit card (automatic),DSL,62.02,1010.54,0,No,0.0,62.02
+CUST-10005,Starter,Two year,46,25-48 Months,Mailed check,Fiber optic,84.71,3754.1,0,No,0.0,84.71
+CUST-10006,Starter,One year,33,25-48 Months,Bank transfer (automatic),Fiber optic,75.85,2458.22,0,No,0.0,75.85
+CUST-10007,Starter,One year,13,13-24 Months,Mailed check,DSL,54.36,723.07,0,No,0.0,54.36
+CUST-10008,Growth,Month-to-month,14,13-24 Months,Electronic check,DSL,67.64,926.08,1,Yes,67.64,0.0
+CUST-10009,Starter,Month-to-month,2,0-12 Months,Bank transfer (automatic),Fiber optic,98.32,190.74,0,No,0.0,98.32
+CUST-10010,Growth,Month-to-month,4,0-12 Months,Electronic check,DSL,71.47,288.58,1,Yes,71.47,0.0
+CUST-10011,Growth,Two year,42,25-48 Months,Electronic check,No,45.54,1962.28,0,No,0.0,45.54
+CUST-10012,Enterprise,One year,36,25-48 Months,Bank transfer (automatic),Fiber optic,102.2,3630.38,1,Yes,102.2,0.0
+CUST-10013,Starter,Two year,51,49+ Months,Bank transfer (automatic),Fiber optic,77.02,3734.32,0,No,0.0,77.02
+CUST-10014,Starter,Month-to-month,27,25-48 Months,Credit card (automatic),DSL,51.76,1404.58,1,Yes,51.76,0.0
+CUST-10015,Starter,Month-to-month,24,13-24 Months,Electronic check,Fiber optic,80.64,1902.86,1,Yes,80.64,0.0
+CUST-10016,Starter,One year,24,13-24 Months,Electronic check,No,18.0,433.68,1,Yes,18.0,0.0
+CUST-10017,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,66.03,1412.3,1,Yes,66.03,0.0
+CUST-10018,Growth,Two year,17,13-24 Months,Electronic check,DSL,72.39,1169.34,1,Yes,72.39,0.0
+CUST-10019,Starter,One year,48,25-48 Months,Electronic check,DSL,51.1,2397.76,0,No,0.0,51.1
+CUST-10020,Starter,One year,25,25-48 Months,Electronic check,Fiber optic,88.1,2216.56,1,Yes,88.1,0.0
+CUST-10021,Starter,Month-to-month,21,13-24 Months,Bank transfer (automatic),Fiber optic,84.12,1733.75,0,No,0.0,84.12
+CUST-10022,Growth,Two year,71,49+ Months,Credit card (automatic),Fiber optic,98.84,6789.8,0,No,0.0,98.84
+CUST-10023,Enterprise,Two year,54,49+ Months,Credit card (automatic),Fiber optic,95.23,5076.19,0,No,0.0,95.23
+CUST-10024,Growth,One year,52,49+ Months,Bank transfer (automatic),DSL,62.62,3289.41,0,No,0.0,62.62
+CUST-10025,Growth,Month-to-month,1,0-12 Months,Electronic check,DSL,63.45,60.88,0,No,0.0,63.45
+CUST-10026,Growth,Month-to-month,5,0-12 Months,Mailed check,DSL,69.92,351.47,0,No,0.0,69.92
+CUST-10027,Growth,Month-to-month,17,13-24 Months,Mailed check,No,28.03,478.12,1,Yes,28.03,0.0
+CUST-10028,Starter,Month-to-month,15,13-24 Months,Electronic check,Fiber optic,58.25,855.98,1,Yes,58.25,0.0
+CUST-10029,Growth,One year,12,0-12 Months,Electronic check,Fiber optic,81.72,1007.73,0,No,0.0,81.72
+CUST-10030,Growth,One year,41,25-48 Months,Electronic check,No,33.42,1399.78,0,No,0.0,33.42
+CUST-10031,Starter,Two year,15,13-24 Months,Electronic check,DSL,54.61,798.91,0,No,0.0,54.61
+CUST-10032,Growth,Month-to-month,27,25-48 Months,Bank transfer (automatic),DSL,80.0,2057.37,0,No,0.0,80.0
+CUST-10033,Starter,Month-to-month,5,0-12 Months,Bank transfer (automatic),DSL,59.54,290.16,1,Yes,59.54,0.0
+CUST-10034,Growth,Month-to-month,13,13-24 Months,Electronic check,No,34.77,436.81,0,No,0.0,34.77
+CUST-10035,Starter,Month-to-month,23,13-24 Months,Mailed check,Fiber optic,81.69,1867.18,1,Yes,81.69,0.0
+CUST-10036,Growth,Month-to-month,14,13-24 Months,Credit card (automatic),Fiber optic,102.49,1468.58,1,Yes,102.49,0.0
+CUST-10037,Enterprise,Month-to-month,21,13-24 Months,Bank transfer (automatic),DSL,74.39,1592.85,1,Yes,74.39,0.0
+CUST-10038,Starter,Month-to-month,19,13-24 Months,Credit card (automatic),DSL,52.67,975.18,0,No,0.0,52.67
+CUST-10039,Starter,One year,53,49+ Months,Mailed check,Fiber optic,71.65,3737.78,0,No,0.0,71.65
+CUST-10040,Starter,Month-to-month,13,13-24 Months,Credit card (automatic),Fiber optic,95.48,1182.81,0,No,0.0,95.48
+CUST-10041,Starter,Two year,71,49+ Months,Electronic check,No,27.73,1956.1,0,No,0.0,27.73
+CUST-10042,Enterprise,One year,31,25-48 Months,Mailed check,Fiber optic,101.28,2998.61,0,No,0.0,101.28
+CUST-10043,Starter,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,80.91,2073.5,0,No,0.0,80.91
+CUST-10044,Starter,Two year,56,49+ Months,Mailed check,Fiber optic,86.84,4957.16,0,No,0.0,86.84
+CUST-10045,Starter,Two year,20,13-24 Months,Mailed check,No,21.62,418.19,0,No,0.0,21.62
+CUST-10046,Enterprise,Month-to-month,18,13-24 Months,Electronic check,Fiber optic,102.92,1863.58,0,No,0.0,102.92
+CUST-10047,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,75.78,1810.43,0,No,0.0,75.78
+CUST-10048,Growth,One year,12,0-12 Months,Electronic check,No,37.22,452.94,0,No,0.0,37.22
+CUST-10049,Starter,Month-to-month,23,13-24 Months,Electronic check,DSL,50.6,1149.9,1,Yes,50.6,0.0
+CUST-10050,Starter,Month-to-month,3,0-12 Months,Electronic check,No,19.69,57.02,0,No,0.0,19.69
+CUST-10051,Growth,Month-to-month,24,13-24 Months,Mailed check,DSL,51.31,1232.9,1,Yes,51.31,0.0
+CUST-10052,Starter,One year,45,25-48 Months,Electronic check,Fiber optic,82.74,3561.05,0,No,0.0,82.74
+CUST-10053,Growth,One year,13,13-24 Months,Mailed check,No,32.28,418.28,0,No,0.0,32.28
+CUST-10054,Starter,One year,42,25-48 Months,Electronic check,Fiber optic,78.94,3206.12,0,No,0.0,78.94
+CUST-10055,Growth,One year,11,0-12 Months,Credit card (automatic),Fiber optic,93.89,1037.74,1,Yes,93.89,0.0
+CUST-10056,Growth,Month-to-month,16,13-24 Months,Credit card (automatic),Fiber optic,99.11,1611.52,1,Yes,99.11,0.0
+CUST-10057,Growth,One year,52,49+ Months,Mailed check,DSL,70.66,3522.8,0,No,0.0,70.66
+CUST-10058,Starter,Month-to-month,6,0-12 Months,Bank transfer (automatic),DSL,59.25,349.11,0,No,0.0,59.25
+CUST-10059,Growth,Month-to-month,5,0-12 Months,Credit card (automatic),DSL,61.71,311.23,0,No,0.0,61.71
+CUST-10060,Enterprise,One year,27,25-48 Months,Credit card (automatic),Fiber optic,102.61,2668.23,0,No,0.0,102.61
+CUST-10061,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,72.08,717.43,1,Yes,72.08,0.0
+CUST-10062,Starter,One year,8,0-12 Months,Credit card (automatic),DSL,48.37,388.41,0,No,0.0,48.37
+CUST-10063,Growth,One year,28,25-48 Months,Credit card (automatic),No,34.19,936.63,0,No,0.0,34.19
+CUST-10064,Starter,One year,18,13-24 Months,Credit card (automatic),Fiber optic,74.53,1363.75,0,No,0.0,74.53
+CUST-10065,Growth,One year,12,0-12 Months,Mailed check,Fiber optic,92.91,1104.72,0,No,0.0,92.91
+CUST-10066,Growth,One year,19,13-24 Months,Electronic check,Fiber optic,82.83,1574.02,0,No,0.0,82.83
+CUST-10067,Starter,Month-to-month,1,0-12 Months,Electronic check,DSL,38.22,36.74,1,Yes,38.22,0.0
+CUST-10068,Growth,Month-to-month,25,25-48 Months,Mailed check,Fiber optic,99.78,2374.4,0,No,0.0,99.78
+CUST-10069,Growth,Month-to-month,27,25-48 Months,Mailed check,Fiber optic,87.49,2253.71,1,Yes,87.49,0.0
+CUST-10070,Starter,Month-to-month,10,0-12 Months,Mailed check,DSL,46.05,470.78,1,Yes,46.05,0.0
+CUST-10071,Enterprise,Month-to-month,24,13-24 Months,Bank transfer (automatic),No,39.61,970.23,0,No,0.0,39.61
+CUST-10072,Starter,Two year,40,25-48 Months,Bank transfer (automatic),No,28.02,1137.17,0,No,0.0,28.02
+CUST-10073,Starter,Month-to-month,25,25-48 Months,Credit card (automatic),Fiber optic,95.06,2295.63,1,Yes,95.06,0.0
+CUST-10074,Growth,Month-to-month,5,0-12 Months,Electronic check,No,30.17,149.65,1,Yes,30.17,0.0
+CUST-10075,Starter,Month-to-month,8,0-12 Months,Electronic check,No,21.95,178.0,1,Yes,21.95,0.0
+CUST-10076,Growth,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,74.18,1489.5,0,No,0.0,74.18
+CUST-10077,Starter,One year,17,13-24 Months,Credit card (automatic),Fiber optic,64.8,1056.7,0,No,0.0,64.8
+CUST-10078,Starter,One year,47,25-48 Months,Credit card (automatic),Fiber optic,100.69,4834.86,0,No,0.0,100.69
+CUST-10079,Starter,One year,27,25-48 Months,Credit card (automatic),DSL,77.22,2007.49,0,No,0.0,77.22
+CUST-10080,Growth,One year,26,25-48 Months,Credit card (automatic),DSL,38.29,959.45,0,No,0.0,38.29
+CUST-10081,Growth,Month-to-month,13,13-24 Months,Electronic check,DSL,63.07,838.01,1,Yes,63.07,0.0
+CUST-10082,Growth,Two year,60,49+ Months,Mailed check,Fiber optic,85.17,5052.81,0,No,0.0,85.17
+CUST-10083,Enterprise,Month-to-month,1,0-12 Months,Electronic check,No,47.48,46.52,0,No,0.0,47.48
+CUST-10084,Growth,Month-to-month,21,13-24 Months,Bank transfer (automatic),Fiber optic,88.03,1838.08,1,Yes,88.03,0.0
+CUST-10085,Growth,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,71.71,1622.6,1,Yes,71.71,0.0
+CUST-10086,Growth,One year,47,25-48 Months,Mailed check,DSL,62.93,2838.13,1,Yes,62.93,0.0
+CUST-10087,Enterprise,Month-to-month,27,25-48 Months,Bank transfer (automatic),Fiber optic,99.35,2710.77,0,No,0.0,99.35
+CUST-10088,Growth,Month-to-month,22,13-24 Months,Electronic check,Fiber optic,90.36,1941.69,1,Yes,90.36,0.0
+CUST-10089,Enterprise,Month-to-month,15,13-24 Months,Electronic check,No,54.89,789.89,0,No,0.0,54.89
+CUST-10090,Starter,Month-to-month,13,13-24 Months,Electronic check,No,18.0,230.2,1,Yes,18.0,0.0
+CUST-10091,Starter,One year,25,25-48 Months,Electronic check,No,18.0,447.26,0,No,0.0,18.0
+CUST-10092,Growth,Month-to-month,23,13-24 Months,Credit card (automatic),No,52.93,1176.58,0,No,0.0,52.93
+CUST-10093,Starter,Month-to-month,11,0-12 Months,Mailed check,No,18.0,194.52,1,Yes,18.0,0.0
+CUST-10094,Starter,Month-to-month,16,13-24 Months,Credit card (automatic),Fiber optic,80.7,1292.3,1,Yes,80.7,0.0
+CUST-10095,Enterprise,One year,10,0-12 Months,Bank transfer (automatic),DSL,76.22,759.24,0,No,0.0,76.22
+CUST-10096,Starter,Month-to-month,9,0-12 Months,Electronic check,DSL,59.21,537.07,0,No,0.0,59.21
+CUST-10097,Starter,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,98.84,804.09,0,No,0.0,98.84
+CUST-10098,Starter,Month-to-month,12,0-12 Months,Credit card (automatic),DSL,59.51,701.79,1,Yes,59.51,0.0
+CUST-10099,Starter,Two year,42,25-48 Months,Electronic check,DSL,39.58,1635.49,0,No,0.0,39.58
+CUST-10100,Growth,Two year,55,49+ Months,Credit card (automatic),No,20.85,1134.98,0,No,0.0,20.85
+CUST-10101,Enterprise,One year,27,25-48 Months,Electronic check,DSL,76.21,2048.02,1,Yes,76.21,0.0
+CUST-10102,Enterprise,Month-to-month,5,0-12 Months,Bank transfer (automatic),No,47.45,227.44,0,No,0.0,47.45
+CUST-10103,Growth,Two year,45,25-48 Months,Credit card (automatic),Fiber optic,75.64,3318.74,0,No,0.0,75.64
+CUST-10104,Growth,One year,8,0-12 Months,Electronic check,Fiber optic,99.78,769.3,1,Yes,99.78,0.0
+CUST-10105,Starter,One year,48,25-48 Months,Electronic check,Fiber optic,71.68,3374.81,0,No,0.0,71.68
+CUST-10106,Enterprise,Month-to-month,21,13-24 Months,Credit card (automatic),DSL,94.19,2033.11,0,No,0.0,94.19
+CUST-10107,Starter,Month-to-month,7,0-12 Months,Electronic check,Fiber optic,99.3,692.75,1,Yes,99.3,0.0
+CUST-10108,Starter,Month-to-month,8,0-12 Months,Mailed check,DSL,51.64,406.65,1,Yes,51.64,0.0
+CUST-10109,Enterprise,Two year,13,13-24 Months,Mailed check,No,54.17,700.88,0,No,0.0,54.17
+CUST-10110,Enterprise,Month-to-month,10,0-12 Months,Electronic check,DSL,68.3,685.41,1,Yes,68.3,0.0
+CUST-10111,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),DSL,59.92,118.02,1,Yes,59.92,0.0
+CUST-10112,Growth,Month-to-month,26,25-48 Months,Credit card (automatic),Fiber optic,87.27,2236.84,1,Yes,87.27,0.0
+CUST-10113,Starter,One year,12,0-12 Months,Mailed check,Fiber optic,71.67,865.3,0,No,0.0,71.67
+CUST-10114,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),Fiber optic,79.25,1362.12,0,No,0.0,79.25
+CUST-10115,Starter,Two year,46,25-48 Months,Electronic check,Fiber optic,77.58,3544.44,0,No,0.0,77.58
+CUST-10116,Starter,One year,17,13-24 Months,Electronic check,DSL,50.91,860.09,0,No,0.0,50.91
+CUST-10117,Growth,One year,46,25-48 Months,Bank transfer (automatic),Fiber optic,101.02,4695.9,0,No,0.0,101.02
+CUST-10118,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),DSL,46.54,143.61,0,No,0.0,46.54
+CUST-10119,Growth,One year,50,49+ Months,Electronic check,DSL,80.48,4078.97,0,No,0.0,80.48
+CUST-10120,Starter,One year,43,25-48 Months,Electronic check,DSL,41.41,1763.36,0,No,0.0,41.41
+CUST-10121,Enterprise,One year,37,25-48 Months,Mailed check,DSL,95.35,3399.38,0,No,0.0,95.35
+CUST-10122,Growth,Month-to-month,24,13-24 Months,Credit card (automatic),DSL,54.34,1300.33,0,No,0.0,54.34
+CUST-10123,Enterprise,Month-to-month,11,0-12 Months,Electronic check,Fiber optic,107.99,1207.78,1,Yes,107.99,0.0
+CUST-10124,Starter,Month-to-month,8,0-12 Months,Mailed check,DSL,49.34,404.43,0,No,0.0,49.34
+CUST-10125,Growth,Month-to-month,5,0-12 Months,Bank transfer (automatic),DSL,60.73,308.52,0,No,0.0,60.73
+CUST-10126,Growth,Month-to-month,25,25-48 Months,Mailed check,Fiber optic,99.61,2403.38,0,No,0.0,99.61
+CUST-10127,Starter,Month-to-month,11,0-12 Months,Electronic check,DSL,68.25,756.01,0,No,0.0,68.25
+CUST-10128,Starter,Month-to-month,23,13-24 Months,Electronic check,Fiber optic,93.31,2189.94,1,Yes,93.31,0.0
+CUST-10129,Starter,One year,22,13-24 Months,Mailed check,No,20.15,445.29,0,No,0.0,20.15
+CUST-10130,Starter,Month-to-month,26,25-48 Months,Mailed check,Fiber optic,83.75,2188.08,1,Yes,83.75,0.0
+CUST-10131,Starter,Two year,65,49+ Months,Credit card (automatic),No,18.0,1158.32,0,No,0.0,18.0
+CUST-10132,Starter,One year,21,13-24 Months,Bank transfer (automatic),DSL,44.58,937.08,0,No,0.0,44.58
+CUST-10133,Starter,Month-to-month,14,13-24 Months,Bank transfer (automatic),DSL,43.11,587.58,1,Yes,43.11,0.0
+CUST-10134,Growth,One year,45,25-48 Months,Credit card (automatic),Fiber optic,87.84,3783.24,0,No,0.0,87.84
+CUST-10135,Starter,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,84.37,600.17,1,Yes,84.37,0.0
+CUST-10136,Starter,Two year,13,13-24 Months,Mailed check,No,18.0,239.96,0,No,0.0,18.0
+CUST-10137,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),DSL,63.56,517.91,1,Yes,63.56,0.0
+CUST-10138,Starter,One year,35,25-48 Months,Electronic check,Fiber optic,96.4,3295.43,1,Yes,96.4,0.0
+CUST-10139,Starter,Month-to-month,4,0-12 Months,Bank transfer (automatic),Fiber optic,92.66,354.88,0,No,0.0,92.66
+CUST-10140,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,48.44,471.04,1,Yes,48.44,0.0
+CUST-10141,Starter,Month-to-month,25,25-48 Months,Electronic check,DSL,40.73,1035.99,0,No,0.0,40.73
+CUST-10142,Starter,Two year,16,13-24 Months,Mailed check,No,28.37,455.04,0,No,0.0,28.37
+CUST-10143,Starter,One year,8,0-12 Months,Electronic check,DSL,31.98,262.83,1,Yes,31.98,0.0
+CUST-10144,Starter,Month-to-month,12,0-12 Months,Electronic check,No,34.55,405.24,1,Yes,34.55,0.0
+CUST-10145,Enterprise,Month-to-month,1,0-12 Months,Mailed check,Fiber optic,105.97,105.35,0,No,0.0,105.97
+CUST-10146,Enterprise,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,125.4,127.06,1,Yes,125.4,0.0
+CUST-10147,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),Fiber optic,65.59,317.69,1,Yes,65.59,0.0
+CUST-10148,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),No,32.72,100.82,0,No,0.0,32.72
+CUST-10149,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,53.05,1164.06,0,No,0.0,53.05
+CUST-10150,Growth,Two year,19,13-24 Months,Electronic check,DSL,60.86,1099.25,1,Yes,60.86,0.0
+CUST-10151,Growth,Two year,43,25-48 Months,Electronic check,Fiber optic,78.99,3233.58,0,No,0.0,78.99
+CUST-10152,Starter,Month-to-month,20,13-24 Months,Electronic check,Fiber optic,87.66,1789.28,1,Yes,87.66,0.0
+CUST-10153,Starter,One year,37,25-48 Months,Electronic check,DSL,60.42,2239.17,0,No,0.0,60.42
+CUST-10154,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),DSL,70.96,1291.39,0,No,0.0,70.96
+CUST-10155,Enterprise,One year,23,13-24 Months,Mailed check,DSL,89.58,2086.55,0,No,0.0,89.58
+CUST-10156,Enterprise,Month-to-month,24,13-24 Months,Electronic check,DSL,74.36,1755.44,1,Yes,74.36,0.0
+CUST-10157,Starter,One year,9,0-12 Months,Credit card (automatic),DSL,44.46,405.7,0,No,0.0,44.46
+CUST-10158,Growth,One year,11,0-12 Months,Mailed check,No,21.0,236.78,0,No,0.0,21.0
+CUST-10159,Starter,One year,48,25-48 Months,Electronic check,DSL,68.0,3145.76,0,No,0.0,68.0
+CUST-10160,Growth,Month-to-month,2,0-12 Months,Electronic check,No,26.61,53.81,0,No,0.0,26.61
+CUST-10161,Enterprise,Two year,23,13-24 Months,Bank transfer (automatic),No,64.06,1435.99,0,No,0.0,64.06
+CUST-10162,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),DSL,58.99,287.79,0,No,0.0,58.99
+CUST-10163,Starter,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,85.13,83.68,1,Yes,85.13,0.0
+CUST-10164,Growth,One year,11,0-12 Months,Credit card (automatic),Fiber optic,89.08,998.59,0,No,0.0,89.08
+CUST-10165,Starter,Month-to-month,16,13-24 Months,Credit card (automatic),Fiber optic,88.28,1344.35,1,Yes,88.28,0.0
+CUST-10166,Growth,Two year,52,49+ Months,Credit card (automatic),DSL,63.85,3269.45,0,No,0.0,63.85
+CUST-10167,Starter,Two year,17,13-24 Months,Electronic check,DSL,50.49,862.11,0,No,0.0,50.49
+CUST-10168,Enterprise,Month-to-month,26,25-48 Months,Electronic check,DSL,86.61,2159.16,0,No,0.0,86.61
+CUST-10169,Starter,Two year,17,13-24 Months,Credit card (automatic),Fiber optic,80.63,1389.05,0,No,0.0,80.63
+CUST-10170,Starter,Month-to-month,19,13-24 Months,Electronic check,No,18.0,350.67,1,Yes,18.0,0.0
+CUST-10171,Starter,Month-to-month,22,13-24 Months,Bank transfer (automatic),Fiber optic,87.7,1846.97,0,No,0.0,87.7
+CUST-10172,Starter,Month-to-month,15,13-24 Months,Bank transfer (automatic),Fiber optic,81.39,1174.75,0,No,0.0,81.39
+CUST-10173,Starter,Two year,41,25-48 Months,Electronic check,No,28.64,1207.03,0,No,0.0,28.64
+CUST-10174,Growth,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,87.69,254.08,0,No,0.0,87.69
+CUST-10175,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),DSL,42.51,284.57,1,Yes,42.51,0.0
+CUST-10176,Starter,Month-to-month,23,13-24 Months,Bank transfer (automatic),No,40.48,955.41,0,No,0.0,40.48
+CUST-10177,Starter,Two year,33,25-48 Months,Mailed check,Fiber optic,96.69,3259.08,0,No,0.0,96.69
+CUST-10178,Starter,Two year,14,13-24 Months,Credit card (automatic),DSL,62.4,875.75,0,No,0.0,62.4
+CUST-10179,Enterprise,One year,42,25-48 Months,Bank transfer (automatic),Fiber optic,104.32,4355.65,0,No,0.0,104.32
+CUST-10180,Enterprise,Two year,53,49+ Months,Bank transfer (automatic),No,47.15,2557.77,0,No,0.0,47.15
+CUST-10181,Starter,Two year,16,13-24 Months,Credit card (automatic),DSL,67.13,1076.7,0,No,0.0,67.13
+CUST-10182,Growth,Month-to-month,2,0-12 Months,Bank transfer (automatic),Fiber optic,88.64,177.75,1,Yes,88.64,0.0
+CUST-10183,Growth,Month-to-month,4,0-12 Months,Electronic check,DSL,57.99,236.02,0,No,0.0,57.99
+CUST-10184,Enterprise,One year,8,0-12 Months,Electronic check,DSL,97.79,784.09,1,Yes,97.79,0.0
+CUST-10185,Starter,One year,36,25-48 Months,Electronic check,DSL,53.55,1909.09,1,Yes,53.55,0.0
+CUST-10186,Starter,Month-to-month,4,0-12 Months,Mailed check,Fiber optic,98.8,387.76,1,Yes,98.8,0.0
+CUST-10187,Starter,Month-to-month,17,13-24 Months,Mailed check,No,18.0,303.02,0,No,0.0,18.0
+CUST-10188,Enterprise,One year,14,13-24 Months,Bank transfer (automatic),DSL,84.92,1179.13,0,No,0.0,84.92
+CUST-10189,Growth,Month-to-month,27,25-48 Months,Mailed check,DSL,83.68,2211.61,0,No,0.0,83.68
+CUST-10190,Starter,Two year,56,49+ Months,Credit card (automatic),DSL,54.28,2996.67,0,No,0.0,54.28
+CUST-10191,Starter,Month-to-month,11,0-12 Months,Credit card (automatic),DSL,51.49,574.4,1,Yes,51.49,0.0
+CUST-10192,Growth,Month-to-month,12,0-12 Months,Electronic check,Fiber optic,80.91,954.73,0,No,0.0,80.91
+CUST-10193,Enterprise,Two year,15,13-24 Months,Bank transfer (automatic),Fiber optic,118.28,1689.12,0,No,0.0,118.28
+CUST-10194,Starter,Month-to-month,2,0-12 Months,Bank transfer (automatic),Fiber optic,74.68,145.27,0,No,0.0,74.68
+CUST-10195,Growth,Month-to-month,15,13-24 Months,Bank transfer (automatic),Fiber optic,91.1,1323.51,1,Yes,91.1,0.0
+CUST-10196,Starter,One year,7,0-12 Months,Electronic check,Fiber optic,70.27,498.52,0,No,0.0,70.27
+CUST-10197,Starter,Two year,50,49+ Months,Credit card (automatic),DSL,68.79,3391.15,0,No,0.0,68.79
+CUST-10198,Growth,Month-to-month,11,0-12 Months,Credit card (automatic),DSL,74.97,801.93,1,Yes,74.97,0.0
+CUST-10199,Growth,Month-to-month,4,0-12 Months,Bank transfer (automatic),No,33.7,136.8,1,Yes,33.7,0.0
+CUST-10200,Enterprise,One year,32,25-48 Months,Credit card (automatic),Fiber optic,97.04,2954.79,0,No,0.0,97.04
+CUST-10201,Starter,Two year,45,25-48 Months,Credit card (automatic),No,38.59,1673.93,1,Yes,38.59,0.0
+CUST-10202,Starter,Month-to-month,21,13-24 Months,Mailed check,No,20.52,437.88,0,No,0.0,20.52
+CUST-10203,Starter,Month-to-month,6,0-12 Months,Bank transfer (automatic),Fiber optic,71.5,426.45,0,No,0.0,71.5
+CUST-10204,Starter,Month-to-month,15,13-24 Months,Mailed check,No,18.0,273.21,0,No,0.0,18.0
+CUST-10205,Starter,Month-to-month,23,13-24 Months,Credit card (automatic),Fiber optic,75.86,1774.54,0,No,0.0,75.86
+CUST-10206,Starter,Month-to-month,8,0-12 Months,Electronic check,DSL,40.18,329.59,0,No,0.0,40.18
+CUST-10207,Starter,One year,47,25-48 Months,Mailed check,DSL,48.08,2158.24,0,No,0.0,48.08
+CUST-10208,Starter,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,61.07,1238.42,1,Yes,61.07,0.0
+CUST-10209,Starter,Month-to-month,12,0-12 Months,Electronic check,DSL,50.43,609.22,1,Yes,50.43,0.0
+CUST-10210,Growth,One year,50,49+ Months,Credit card (automatic),Fiber optic,95.38,4609.53,0,No,0.0,95.38
+CUST-10211,Starter,One year,54,49+ Months,Mailed check,Fiber optic,75.13,4156.56,0,No,0.0,75.13
+CUST-10212,Growth,Month-to-month,7,0-12 Months,Credit card (automatic),No,34.62,238.06,1,Yes,34.62,0.0
+CUST-10213,Enterprise,Two year,71,49+ Months,Credit card (automatic),Fiber optic,126.25,9152.07,0,No,0.0,126.25
+CUST-10214,Growth,One year,6,0-12 Months,Electronic check,DSL,60.69,363.56,0,No,0.0,60.69
+CUST-10215,Starter,One year,12,0-12 Months,Credit card (automatic),Fiber optic,85.65,1019.72,0,No,0.0,85.65
+CUST-10216,Starter,Month-to-month,2,0-12 Months,Electronic check,Fiber optic,67.13,129.26,1,Yes,67.13,0.0
+CUST-10217,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,78.44,802.56,1,Yes,78.44,0.0
+CUST-10218,Growth,Two year,69,49+ Months,Bank transfer (automatic),DSL,59.47,4081.0,0,No,0.0,59.47
+CUST-10219,Starter,Month-to-month,17,13-24 Months,Credit card (automatic),DSL,63.98,1033.81,0,No,0.0,63.98
+CUST-10220,Starter,Month-to-month,17,13-24 Months,Electronic check,DSL,52.83,854.52,0,No,0.0,52.83
+CUST-10221,Growth,Month-to-month,3,0-12 Months,Electronic check,No,39.81,120.89,0,No,0.0,39.81
+CUST-10222,Starter,One year,31,25-48 Months,Bank transfer (automatic),Fiber optic,88.37,2637.99,0,No,0.0,88.37
+CUST-10223,Growth,Two year,35,25-48 Months,Bank transfer (automatic),Fiber optic,87.7,3063.05,0,No,0.0,87.7
+CUST-10224,Starter,Month-to-month,13,13-24 Months,Mailed check,DSL,64.37,840.56,1,Yes,64.37,0.0
+CUST-10225,Starter,Two year,27,25-48 Months,Electronic check,No,18.0,472.56,0,No,0.0,18.0
+CUST-10226,Growth,Month-to-month,6,0-12 Months,Mailed check,Fiber optic,99.39,593.68,1,Yes,99.39,0.0
+CUST-10227,Starter,One year,53,49+ Months,Credit card (automatic),DSL,50.29,2583.33,0,No,0.0,50.29
+CUST-10228,Growth,One year,33,25-48 Months,Electronic check,Fiber optic,95.32,3226.42,0,No,0.0,95.32
+CUST-10229,Starter,Month-to-month,12,0-12 Months,Mailed check,Fiber optic,77.61,948.84,1,Yes,77.61,0.0
+CUST-10230,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,82.47,160.49,0,No,0.0,82.47
+CUST-10231,Enterprise,Month-to-month,21,13-24 Months,Electronic check,DSL,69.79,1454.31,1,Yes,69.79,0.0
+CUST-10232,Starter,Two year,40,25-48 Months,Bank transfer (automatic),Fiber optic,84.35,3340.43,0,No,0.0,84.35
+CUST-10233,Starter,One year,25,25-48 Months,Electronic check,DSL,54.42,1396.96,0,No,0.0,54.42
+CUST-10234,Enterprise,Two year,52,49+ Months,Credit card (automatic),DSL,74.87,3821.3,0,No,0.0,74.87
+CUST-10235,Growth,Two year,20,13-24 Months,Bank transfer (automatic),DSL,63.48,1263.22,0,No,0.0,63.48
+CUST-10236,Growth,Month-to-month,15,13-24 Months,Credit card (automatic),No,35.27,541.9,0,No,0.0,35.27
+CUST-10237,Starter,One year,49,49+ Months,Electronic check,DSL,48.14,2271.64,0,No,0.0,48.14
+CUST-10238,Starter,Month-to-month,13,13-24 Months,Bank transfer (automatic),Fiber optic,80.78,1043.88,1,Yes,80.78,0.0
+CUST-10239,Growth,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,54.45,52.19,0,No,0.0,54.45
+CUST-10240,Starter,Two year,26,25-48 Months,Electronic check,No,46.28,1202.56,0,No,0.0,46.28
+CUST-10241,Starter,One year,8,0-12 Months,Electronic check,Fiber optic,92.06,721.2,1,Yes,92.06,0.0
+CUST-10242,Growth,Month-to-month,14,13-24 Months,Electronic check,No,36.59,526.3,1,Yes,36.59,0.0
+CUST-10243,Starter,Month-to-month,10,0-12 Months,Credit card (automatic),DSL,65.14,640.48,0,No,0.0,65.14
+CUST-10244,Starter,One year,12,0-12 Months,Bank transfer (automatic),DSL,35.2,405.88,0,No,0.0,35.2
+CUST-10245,Starter,Two year,53,49+ Months,Bank transfer (automatic),Fiber optic,57.7,3109.23,0,No,0.0,57.7
+CUST-10246,Starter,One year,14,13-24 Months,Bank transfer (automatic),Fiber optic,78.21,1112.1,0,No,0.0,78.21
+CUST-10247,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),No,20.9,210.17,1,Yes,20.9,0.0
+CUST-10248,Enterprise,Month-to-month,27,25-48 Months,Mailed check,No,47.75,1302.02,0,No,0.0,47.75
+CUST-10249,Starter,Month-to-month,2,0-12 Months,Mailed check,Fiber optic,83.95,163.06,0,No,0.0,83.95
+CUST-10250,Starter,One year,18,13-24 Months,Bank transfer (automatic),No,32.74,590.12,0,No,0.0,32.74
+CUST-10251,Growth,Two year,31,25-48 Months,Electronic check,Fiber optic,81.19,2398.7,0,No,0.0,81.19
+CUST-10252,Starter,Month-to-month,14,13-24 Months,Credit card (automatic),DSL,57.8,781.49,0,No,0.0,57.8
+CUST-10253,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),Fiber optic,82.14,589.11,1,Yes,82.14,0.0
+CUST-10254,Enterprise,Month-to-month,27,25-48 Months,Mailed check,DSL,83.3,2269.65,0,No,0.0,83.3
+CUST-10255,Growth,One year,6,0-12 Months,Bank transfer (automatic),No,29.06,168.86,0,No,0.0,29.06
+CUST-10256,Starter,Two year,69,49+ Months,Electronic check,DSL,67.14,4442.31,0,No,0.0,67.14
+CUST-10257,Enterprise,Month-to-month,15,13-24 Months,Credit card (automatic),DSL,79.02,1216.02,0,No,0.0,79.02
+CUST-10258,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,98.85,189.59,1,Yes,98.85,0.0
+CUST-10259,Enterprise,One year,11,0-12 Months,Credit card (automatic),DSL,72.49,773.92,0,No,0.0,72.49
+CUST-10260,Growth,Month-to-month,3,0-12 Months,Electronic check,DSL,71.06,205.64,1,Yes,71.06,0.0
+CUST-10261,Growth,Two year,29,25-48 Months,Electronic check,Fiber optic,91.43,2520.48,0,No,0.0,91.43
+CUST-10262,Enterprise,Month-to-month,9,0-12 Months,Electronic check,DSL,76.89,674.8,1,Yes,76.89,0.0
+CUST-10263,Growth,Month-to-month,18,13-24 Months,Electronic check,Fiber optic,98.01,1813.46,1,Yes,98.01,0.0
+CUST-10264,Starter,Two year,30,25-48 Months,Electronic check,DSL,51.16,1500.04,0,No,0.0,51.16
+CUST-10265,Starter,Month-to-month,20,13-24 Months,Electronic check,DSL,28.71,568.66,1,Yes,28.71,0.0
+CUST-10266,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),DSL,34.9,281.9,0,No,0.0,34.9
+CUST-10267,Growth,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,104.09,827.8,1,Yes,104.09,0.0
+CUST-10268,Starter,Month-to-month,8,0-12 Months,Electronic check,No,35.69,288.23,0,No,0.0,35.69
+CUST-10269,Growth,Month-to-month,9,0-12 Months,Credit card (automatic),DSL,81.93,739.53,0,No,0.0,81.93
+CUST-10270,Growth,Month-to-month,23,13-24 Months,Bank transfer (automatic),No,33.83,777.07,1,Yes,33.83,0.0
+CUST-10271,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),Fiber optic,69.72,489.0,1,Yes,69.72,0.0
+CUST-10272,Starter,Month-to-month,8,0-12 Months,Bank transfer (automatic),Fiber optic,78.01,632.78,0,No,0.0,78.01
+CUST-10273,Starter,One year,53,49+ Months,Credit card (automatic),Fiber optic,82.11,4381.49,0,No,0.0,82.11
+CUST-10274,Starter,One year,38,25-48 Months,Bank transfer (automatic),Fiber optic,72.43,2789.06,0,No,0.0,72.43
+CUST-10275,Starter,Month-to-month,6,0-12 Months,Bank transfer (automatic),No,39.66,228.83,1,Yes,39.66,0.0
+CUST-10276,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,103.28,2489.17,1,Yes,103.28,0.0
+CUST-10277,Starter,Month-to-month,5,0-12 Months,Mailed check,Fiber optic,86.54,436.58,1,Yes,86.54,0.0
+CUST-10278,Starter,Two year,21,13-24 Months,Mailed check,DSL,53.9,1102.47,0,No,0.0,53.9
+CUST-10279,Growth,Two year,39,25-48 Months,Mailed check,DSL,51.7,2056.56,0,No,0.0,51.7
+CUST-10280,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,96.69,1790.04,0,No,0.0,96.69
+CUST-10281,Enterprise,Month-to-month,6,0-12 Months,Credit card (automatic),DSL,80.72,469.55,1,Yes,80.72,0.0
+CUST-10282,Enterprise,Month-to-month,21,13-24 Months,Electronic check,DSL,77.25,1653.67,0,No,0.0,77.25
+CUST-10283,Growth,Month-to-month,5,0-12 Months,Electronic check,DSL,68.57,332.48,1,Yes,68.57,0.0
+CUST-10284,Enterprise,One year,45,25-48 Months,Electronic check,DSL,74.44,3293.66,0,No,0.0,74.44
+CUST-10285,Enterprise,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,109.4,321.45,0,No,0.0,109.4
+CUST-10286,Starter,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,68.3,907.3,1,Yes,68.3,0.0
+CUST-10287,Growth,Month-to-month,18,13-24 Months,Bank transfer (automatic),Fiber optic,102.33,1816.92,0,No,0.0,102.33
+CUST-10288,Starter,Month-to-month,8,0-12 Months,Credit card (automatic),DSL,53.01,426.43,1,Yes,53.01,0.0
+CUST-10289,Growth,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,103.01,1774.85,1,Yes,103.01,0.0
+CUST-10290,Starter,Two year,54,49+ Months,Credit card (automatic),Fiber optic,80.09,4325.86,0,No,0.0,80.09
+CUST-10291,Starter,Month-to-month,18,13-24 Months,Electronic check,Fiber optic,80.71,1489.82,0,No,0.0,80.71
+CUST-10292,Starter,Two year,36,25-48 Months,Electronic check,Fiber optic,70.48,2573.31,0,No,0.0,70.48
+CUST-10293,Enterprise,Month-to-month,21,13-24 Months,Bank transfer (automatic),Fiber optic,115.22,2376.11,0,No,0.0,115.22
+CUST-10294,Starter,Two year,56,49+ Months,Credit card (automatic),Fiber optic,73.68,4233.63,0,No,0.0,73.68
+CUST-10295,Starter,Two year,31,25-48 Months,Electronic check,No,19.38,595.95,0,No,0.0,19.38
+CUST-10296,Starter,Two year,56,49+ Months,Bank transfer (automatic),Fiber optic,82.01,4371.23,0,No,0.0,82.01
+CUST-10297,Starter,Two year,68,49+ Months,Electronic check,Fiber optic,83.15,5489.1,0,No,0.0,83.15
+CUST-10298,Growth,One year,46,25-48 Months,Bank transfer (automatic),Fiber optic,75.79,3485.43,0,No,0.0,75.79
+CUST-10299,Growth,One year,42,25-48 Months,Bank transfer (automatic),DSL,61.81,2498.79,0,No,0.0,61.81
+CUST-10300,Starter,One year,44,25-48 Months,Bank transfer (automatic),No,31.55,1383.65,0,No,0.0,31.55
+CUST-10301,Starter,Month-to-month,22,13-24 Months,Bank transfer (automatic),DSL,50.41,1085.65,1,Yes,50.41,0.0
+CUST-10302,Starter,Month-to-month,8,0-12 Months,Electronic check,DSL,51.87,411.95,1,Yes,51.87,0.0
+CUST-10303,Starter,Month-to-month,20,13-24 Months,Bank transfer (automatic),No,25.54,485.34,0,No,0.0,25.54
+CUST-10304,Growth,Two year,24,13-24 Months,Bank transfer (automatic),Fiber optic,90.8,2218.15,0,No,0.0,90.8
+CUST-10305,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,54.21,530.69,0,No,0.0,54.21
+CUST-10306,Starter,Month-to-month,26,25-48 Months,Electronic check,DSL,53.65,1340.8,0,No,0.0,53.65
+CUST-10307,Growth,One year,20,13-24 Months,Mailed check,DSL,73.44,1446.82,0,No,0.0,73.44
+CUST-10308,Starter,Month-to-month,23,13-24 Months,Mailed check,Fiber optic,72.01,1637.84,1,Yes,72.01,0.0
+CUST-10309,Growth,Month-to-month,12,0-12 Months,Electronic check,DSL,60.44,726.0,1,Yes,60.44,0.0
+CUST-10310,Growth,Month-to-month,6,0-12 Months,Electronic check,No,20.87,124.21,0,No,0.0,20.87
+CUST-10311,Growth,Month-to-month,3,0-12 Months,Mailed check,No,42.94,122.83,1,Yes,42.94,0.0
+CUST-10312,Growth,Month-to-month,15,13-24 Months,Bank transfer (automatic),Fiber optic,91.12,1393.75,1,Yes,91.12,0.0
+CUST-10313,Enterprise,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,99.92,1281.45,1,Yes,99.92,0.0
+CUST-10314,Starter,Month-to-month,14,13-24 Months,Credit card (automatic),DSL,54.88,734.64,0,No,0.0,54.88
+CUST-10315,Starter,Month-to-month,2,0-12 Months,Bank transfer (automatic),DSL,42.57,86.15,0,No,0.0,42.57
+CUST-10316,Starter,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,72.18,579.06,1,Yes,72.18,0.0
+CUST-10317,Growth,One year,6,0-12 Months,Mailed check,DSL,50.13,301.37,0,No,0.0,50.13
+CUST-10318,Growth,Month-to-month,9,0-12 Months,Mailed check,DSL,53.87,477.15,1,Yes,53.87,0.0
+CUST-10319,Growth,Two year,68,49+ Months,Bank transfer (automatic),DSL,76.89,5138.8,0,No,0.0,76.89
+CUST-10320,Growth,Two year,21,13-24 Months,Credit card (automatic),DSL,57.04,1189.34,0,No,0.0,57.04
+CUST-10321,Starter,Month-to-month,19,13-24 Months,Mailed check,Fiber optic,86.43,1566.71,0,No,0.0,86.43
+CUST-10322,Growth,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,84.06,81.87,0,No,0.0,84.06
+CUST-10323,Growth,Month-to-month,16,13-24 Months,Bank transfer (automatic),No,41.22,678.67,0,No,0.0,41.22
+CUST-10324,Starter,Two year,68,49+ Months,Bank transfer (automatic),Fiber optic,72.25,4927.62,0,No,0.0,72.25
+CUST-10325,Starter,One year,23,13-24 Months,Electronic check,No,24.37,551.27,0,No,0.0,24.37
+CUST-10326,Starter,Two year,24,13-24 Months,Mailed check,Fiber optic,82.5,1916.22,0,No,0.0,82.5
+CUST-10327,Starter,Month-to-month,16,13-24 Months,Mailed check,No,46.11,744.85,0,No,0.0,46.11
+CUST-10328,Growth,One year,19,13-24 Months,Credit card (automatic),Fiber optic,97.99,1807.49,0,No,0.0,97.99
+CUST-10329,Enterprise,Month-to-month,25,25-48 Months,Mailed check,DSL,74.37,1790.44,0,No,0.0,74.37
+CUST-10330,Growth,One year,48,25-48 Months,Mailed check,No,40.51,1871.29,0,No,0.0,40.51
+CUST-10331,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),DSL,74.31,1348.74,1,Yes,74.31,0.0
+CUST-10332,Growth,One year,37,25-48 Months,Mailed check,DSL,48.52,1797.8,0,No,0.0,48.52
+CUST-10333,Growth,Two year,48,25-48 Months,Electronic check,DSL,56.0,2568.61,0,No,0.0,56.0
+CUST-10334,Starter,Month-to-month,20,13-24 Months,Electronic check,Fiber optic,79.75,1529.93,1,Yes,79.75,0.0
+CUST-10335,Growth,One year,29,25-48 Months,Electronic check,Fiber optic,88.04,2554.97,0,No,0.0,88.04
+CUST-10336,Starter,Month-to-month,27,25-48 Months,Electronic check,Fiber optic,78.84,2119.5,0,No,0.0,78.84
+CUST-10337,Starter,One year,23,13-24 Months,Mailed check,No,18.0,416.02,0,No,0.0,18.0
+CUST-10338,Starter,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,67.34,64.93,1,Yes,67.34,0.0
+CUST-10339,Starter,Two year,54,49+ Months,Bank transfer (automatic),Fiber optic,68.49,3728.52,0,No,0.0,68.49
+CUST-10340,Enterprise,Month-to-month,18,13-24 Months,Electronic check,Fiber optic,106.1,1957.33,1,Yes,106.1,0.0
+CUST-10341,Starter,Two year,71,49+ Months,Bank transfer (automatic),No,33.94,2405.12,0,No,0.0,33.94
+CUST-10342,Starter,Two year,36,25-48 Months,Electronic check,DSL,53.71,1867.22,0,No,0.0,53.71
+CUST-10343,Starter,One year,27,25-48 Months,Credit card (automatic),DSL,44.7,1212.17,0,No,0.0,44.7
+CUST-10344,Starter,One year,34,25-48 Months,Electronic check,Fiber optic,69.19,2299.4,0,No,0.0,69.19
+CUST-10345,Starter,One year,25,25-48 Months,Bank transfer (automatic),Fiber optic,79.82,1903.59,0,No,0.0,79.82
+CUST-10346,Starter,Two year,59,49+ Months,Electronic check,No,18.0,1034.59,1,Yes,18.0,0.0
+CUST-10347,Growth,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,93.95,1152.71,0,No,0.0,93.95
+CUST-10348,Starter,One year,45,25-48 Months,Mailed check,Fiber optic,68.69,3038.17,0,No,0.0,68.69
+CUST-10349,Growth,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,99.72,1219.58,1,Yes,99.72,0.0
+CUST-10350,Starter,One year,17,13-24 Months,Electronic check,DSL,55.1,927.98,0,No,0.0,55.1
+CUST-10351,Growth,Month-to-month,27,25-48 Months,Credit card (automatic),DSL,65.8,1761.25,1,Yes,65.8,0.0
+CUST-10352,Growth,One year,32,25-48 Months,Mailed check,DSL,77.69,2362.81,0,No,0.0,77.69
+CUST-10353,Starter,One year,41,25-48 Months,Bank transfer (automatic),DSL,49.84,2045.42,0,No,0.0,49.84
+CUST-10354,Starter,Month-to-month,16,13-24 Months,Credit card (automatic),Fiber optic,75.1,1151.88,0,No,0.0,75.1
+CUST-10355,Enterprise,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,102.8,1015.97,1,Yes,102.8,0.0
+CUST-10356,Starter,One year,54,49+ Months,Electronic check,Fiber optic,80.17,4202.88,0,No,0.0,80.17
+CUST-10357,Growth,One year,24,13-24 Months,Electronic check,Fiber optic,91.14,2146.65,0,No,0.0,91.14
+CUST-10358,Starter,Month-to-month,27,25-48 Months,Electronic check,Fiber optic,74.11,1986.9,1,Yes,74.11,0.0
+CUST-10359,Starter,One year,27,25-48 Months,Electronic check,Fiber optic,62.78,1612.27,1,Yes,62.78,0.0
+CUST-10360,Growth,Two year,13,13-24 Months,Bank transfer (automatic),DSL,58.67,741.94,1,Yes,58.67,0.0
+CUST-10361,Enterprise,Month-to-month,1,0-12 Months,Credit card (automatic),Fiber optic,111.42,114.67,0,No,0.0,111.42
+CUST-10362,Starter,Month-to-month,27,25-48 Months,Credit card (automatic),Fiber optic,83.29,2146.71,0,No,0.0,83.29
+CUST-10363,Growth,Month-to-month,15,13-24 Months,Bank transfer (automatic),Fiber optic,103.4,1513.08,1,Yes,103.4,0.0
+CUST-10364,Growth,One year,25,25-48 Months,Bank transfer (automatic),DSL,82.58,2014.36,0,No,0.0,82.58
+CUST-10365,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,61.21,1320.16,0,No,0.0,61.21
+CUST-10366,Starter,One year,36,25-48 Months,Credit card (automatic),Fiber optic,95.13,3441.06,1,Yes,95.13,0.0
+CUST-10367,Starter,One year,39,25-48 Months,Electronic check,Fiber optic,89.28,3376.83,1,Yes,89.28,0.0
+CUST-10368,Starter,Month-to-month,19,13-24 Months,Bank transfer (automatic),DSL,70.24,1316.97,1,Yes,70.24,0.0
+CUST-10369,Growth,Two year,24,13-24 Months,Credit card (automatic),Fiber optic,109.58,2634.1,0,No,0.0,109.58
+CUST-10370,Starter,One year,10,0-12 Months,Electronic check,No,33.04,322.4,0,No,0.0,33.04
+CUST-10371,Starter,Month-to-month,20,13-24 Months,Mailed check,DSL,60.71,1245.65,0,No,0.0,60.71
+CUST-10372,Growth,Month-to-month,1,0-12 Months,Credit card (automatic),No,32.05,32.96,1,Yes,32.05,0.0
+CUST-10373,Growth,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,63.61,1220.77,1,Yes,63.61,0.0
+CUST-10374,Growth,Month-to-month,4,0-12 Months,Credit card (automatic),Fiber optic,88.79,347.17,1,Yes,88.79,0.0
+CUST-10375,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,97.9,757.07,1,Yes,97.9,0.0
+CUST-10376,Starter,Two year,55,49+ Months,Electronic check,DSL,47.16,2502.87,0,No,0.0,47.16
+CUST-10377,Growth,Month-to-month,17,13-24 Months,Electronic check,No,32.18,541.19,0,No,0.0,32.18
+CUST-10378,Starter,Month-to-month,22,13-24 Months,Bank transfer (automatic),Fiber optic,59.63,1305.44,1,Yes,59.63,0.0
+CUST-10379,Starter,One year,36,25-48 Months,Bank transfer (automatic),No,40.37,1430.14,0,No,0.0,40.37
+CUST-10380,Starter,One year,8,0-12 Months,Mailed check,DSL,51.91,403.57,1,Yes,51.91,0.0
+CUST-10381,Growth,Two year,63,49+ Months,Bank transfer (automatic),No,38.33,2347.88,0,No,0.0,38.33
+CUST-10382,Growth,One year,16,13-24 Months,Mailed check,No,47.85,788.09,0,No,0.0,47.85
+CUST-10383,Starter,Month-to-month,4,0-12 Months,Bank transfer (automatic),Fiber optic,84.85,347.51,1,Yes,84.85,0.0
+CUST-10384,Enterprise,Month-to-month,24,13-24 Months,Electronic check,DSL,93.72,2150.47,1,Yes,93.72,0.0
+CUST-10385,Growth,Two year,23,13-24 Months,Electronic check,Fiber optic,80.2,1849.26,0,No,0.0,80.2
+CUST-10386,Starter,One year,32,25-48 Months,Electronic check,Fiber optic,104.78,3307.86,0,No,0.0,104.78
+CUST-10387,Growth,Two year,41,25-48 Months,Electronic check,No,44.33,1826.81,0,No,0.0,44.33
+CUST-10388,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,83.99,1759.83,0,No,0.0,83.99
+CUST-10389,Enterprise,Two year,14,13-24 Months,Mailed check,DSL,93.54,1337.24,0,No,0.0,93.54
+CUST-10390,Starter,One year,11,0-12 Months,Electronic check,DSL,42.9,450.83,0,No,0.0,42.9
+CUST-10391,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,79.26,930.16,1,Yes,79.26,0.0
+CUST-10392,Starter,One year,29,25-48 Months,Bank transfer (automatic),No,37.72,1125.43,0,No,0.0,37.72
+CUST-10393,Starter,One year,45,25-48 Months,Electronic check,DSL,36.26,1573.91,0,No,0.0,36.26
+CUST-10394,Growth,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,97.32,1588.57,1,Yes,97.32,0.0
+CUST-10395,Starter,Month-to-month,5,0-12 Months,Electronic check,No,29.06,146.51,0,No,0.0,29.06
+CUST-10396,Starter,Two year,71,49+ Months,Bank transfer (automatic),DSL,72.71,5225.36,0,No,0.0,72.71
+CUST-10397,Growth,Month-to-month,13,13-24 Months,Electronic check,DSL,48.96,638.89,0,No,0.0,48.96
+CUST-10398,Enterprise,Month-to-month,27,25-48 Months,Electronic check,Fiber optic,123.29,3369.09,1,Yes,123.29,0.0
+CUST-10399,Growth,Month-to-month,27,25-48 Months,Electronic check,Fiber optic,86.69,2353.5,0,No,0.0,86.69
+CUST-10400,Starter,Month-to-month,2,0-12 Months,Bank transfer (automatic),DSL,49.75,95.61,0,No,0.0,49.75
+CUST-10401,Starter,Two year,42,25-48 Months,Electronic check,No,18.0,754.99,0,No,0.0,18.0
+CUST-10402,Starter,One year,27,25-48 Months,Credit card (automatic),Fiber optic,71.67,1958.6,0,No,0.0,71.67
+CUST-10403,Enterprise,Month-to-month,14,13-24 Months,Electronic check,No,53.83,768.12,1,Yes,53.83,0.0
+CUST-10404,Growth,Two year,30,25-48 Months,Bank transfer (automatic),No,23.43,681.6,0,No,0.0,23.43
+CUST-10405,Growth,Two year,46,25-48 Months,Mailed check,No,41.03,1812.25,0,No,0.0,41.03
+CUST-10406,Enterprise,Month-to-month,14,13-24 Months,Mailed check,Fiber optic,101.7,1441.58,0,No,0.0,101.7
+CUST-10407,Starter,Two year,23,13-24 Months,Electronic check,DSL,42.48,948.24,0,No,0.0,42.48
+CUST-10408,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,86.99,662.9,1,Yes,86.99,0.0
+CUST-10409,Starter,Two year,20,13-24 Months,Credit card (automatic),DSL,57.2,1162.32,0,No,0.0,57.2
+CUST-10410,Starter,One year,48,25-48 Months,Electronic check,Fiber optic,79.37,3773.49,0,No,0.0,79.37
+CUST-10411,Starter,One year,39,25-48 Months,Electronic check,DSL,54.32,2067.91,0,No,0.0,54.32
+CUST-10412,Starter,Month-to-month,11,0-12 Months,Credit card (automatic),Fiber optic,88.61,926.87,1,Yes,88.61,0.0
+CUST-10413,Enterprise,Two year,36,25-48 Months,Bank transfer (automatic),DSL,90.28,3096.76,0,No,0.0,90.28
+CUST-10414,Starter,Month-to-month,3,0-12 Months,Electronic check,DSL,51.05,155.2,1,Yes,51.05,0.0
+CUST-10415,Growth,Month-to-month,8,0-12 Months,Electronic check,DSL,54.08,427.96,0,No,0.0,54.08
+CUST-10416,Growth,Month-to-month,25,25-48 Months,Bank transfer (automatic),Fiber optic,92.72,2229.86,1,Yes,92.72,0.0
+CUST-10417,Growth,One year,7,0-12 Months,Bank transfer (automatic),No,38.47,263.55,0,No,0.0,38.47
+CUST-10418,Enterprise,Month-to-month,4,0-12 Months,Bank transfer (automatic),DSL,66.12,254.75,0,No,0.0,66.12
+CUST-10419,Starter,Two year,63,49+ Months,Credit card (automatic),No,18.0,1087.54,0,No,0.0,18.0
+CUST-10420,Starter,One year,32,25-48 Months,Mailed check,No,18.0,559.93,0,No,0.0,18.0
+CUST-10421,Starter,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,80.03,79.55,0,No,0.0,80.03
+CUST-10422,Starter,Month-to-month,14,13-24 Months,Mailed check,Fiber optic,74.77,1012.03,1,Yes,74.77,0.0
+CUST-10423,Enterprise,Month-to-month,21,13-24 Months,Mailed check,Fiber optic,114.72,2354.9,1,Yes,114.72,0.0
+CUST-10424,Starter,One year,23,13-24 Months,Electronic check,DSL,38.75,880.76,0,No,0.0,38.75
+CUST-10425,Starter,Two year,35,25-48 Months,Electronic check,Fiber optic,66.99,2306.2,0,No,0.0,66.99
+CUST-10426,Starter,Month-to-month,18,13-24 Months,Mailed check,DSL,50.83,878.61,0,No,0.0,50.83
+CUST-10427,Starter,Two year,48,25-48 Months,Bank transfer (automatic),No,22.33,1021.58,0,No,0.0,22.33
+CUST-10428,Growth,Month-to-month,25,25-48 Months,Electronic check,No,20.18,480.71,1,Yes,20.18,0.0
+CUST-10429,Starter,Two year,27,25-48 Months,Mailed check,No,18.24,481.65,0,No,0.0,18.24
+CUST-10430,Growth,Two year,28,25-48 Months,Bank transfer (automatic),Fiber optic,88.19,2487.85,1,Yes,88.19,0.0
+CUST-10431,Growth,One year,13,13-24 Months,Bank transfer (automatic),Fiber optic,88.26,1102.06,0,No,0.0,88.26
+CUST-10432,Growth,One year,39,25-48 Months,Credit card (automatic),No,35.44,1400.07,1,Yes,35.44,0.0
+CUST-10433,Starter,Two year,44,25-48 Months,Credit card (automatic),DSL,47.72,2114.91,0,No,0.0,47.72
+CUST-10434,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,78.04,741.63,0,No,0.0,78.04
+CUST-10435,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,86.64,1567.37,1,Yes,86.64,0.0
+CUST-10436,Starter,Month-to-month,11,0-12 Months,Mailed check,DSL,46.33,492.1,0,No,0.0,46.33
+CUST-10437,Growth,Month-to-month,6,0-12 Months,Bank transfer (automatic),DSL,64.9,371.68,1,Yes,64.9,0.0
+CUST-10438,Growth,One year,32,25-48 Months,Electronic check,DSL,65.18,2070.13,1,Yes,65.18,0.0
+CUST-10439,Starter,One year,27,25-48 Months,Electronic check,Fiber optic,93.54,2407.31,0,No,0.0,93.54
+CUST-10440,Enterprise,Two year,36,25-48 Months,Electronic check,DSL,74.3,2712.81,0,No,0.0,74.3
+CUST-10441,Starter,Month-to-month,13,13-24 Months,Mailed check,DSL,61.29,788.35,0,No,0.0,61.29
+CUST-10442,Growth,One year,51,49+ Months,Mailed check,DSL,64.4,3311.45,0,No,0.0,64.4
+CUST-10443,Enterprise,Month-to-month,6,0-12 Months,Electronic check,Fiber optic,122.17,740.39,1,Yes,122.17,0.0
+CUST-10444,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),No,46.26,366.58,0,No,0.0,46.26
+CUST-10445,Growth,One year,34,25-48 Months,Credit card (automatic),DSL,65.87,2293.39,0,No,0.0,65.87
+CUST-10446,Growth,Two year,14,13-24 Months,Electronic check,Fiber optic,89.51,1289.76,0,No,0.0,89.51
+CUST-10447,Growth,One year,13,13-24 Months,Credit card (automatic),Fiber optic,96.81,1231.77,1,Yes,96.81,0.0
+CUST-10448,Growth,Month-to-month,16,13-24 Months,Electronic check,DSL,62.29,956.84,1,Yes,62.29,0.0
+CUST-10449,Growth,One year,31,25-48 Months,Credit card (automatic),No,49.96,1516.33,0,No,0.0,49.96
+CUST-10450,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),Fiber optic,82.75,1441.64,0,No,0.0,82.75
+CUST-10451,Growth,Two year,18,13-24 Months,Electronic check,Fiber optic,88.15,1574.77,0,No,0.0,88.15
+CUST-10452,Starter,One year,48,25-48 Months,Credit card (automatic),DSL,49.63,2335.24,0,No,0.0,49.63
+CUST-10453,Enterprise,Month-to-month,14,13-24 Months,Credit card (automatic),DSL,68.48,947.63,1,Yes,68.48,0.0
+CUST-10454,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),No,29.29,148.07,0,No,0.0,29.29
+CUST-10455,Starter,Month-to-month,9,0-12 Months,Credit card (automatic),No,18.0,157.45,1,Yes,18.0,0.0
+CUST-10456,Enterprise,Two year,25,25-48 Months,Bank transfer (automatic),No,60.43,1500.17,0,No,0.0,60.43
+CUST-10457,Starter,Month-to-month,13,13-24 Months,Electronic check,No,18.0,228.57,1,Yes,18.0,0.0
+CUST-10458,Starter,One year,29,25-48 Months,Credit card (automatic),DSL,55.21,1621.58,0,No,0.0,55.21
+CUST-10459,Growth,One year,27,25-48 Months,Bank transfer (automatic),No,44.93,1214.52,0,No,0.0,44.93
+CUST-10460,Starter,One year,29,25-48 Months,Bank transfer (automatic),Fiber optic,61.55,1696.92,0,No,0.0,61.55
+CUST-10461,Starter,Month-to-month,25,25-48 Months,Mailed check,No,43.17,1082.28,1,Yes,43.17,0.0
+CUST-10462,Starter,Two year,70,49+ Months,Bank transfer (automatic),DSL,49.96,3369.95,0,No,0.0,49.96
+CUST-10463,Starter,Month-to-month,14,13-24 Months,Electronic check,DSL,55.34,780.93,1,Yes,55.34,0.0
+CUST-10464,Starter,One year,54,49+ Months,Bank transfer (automatic),Fiber optic,87.43,4699.44,0,No,0.0,87.43
+CUST-10465,Starter,One year,46,25-48 Months,Electronic check,No,30.9,1395.98,0,No,0.0,30.9
+CUST-10466,Starter,One year,46,25-48 Months,Bank transfer (automatic),Fiber optic,84.6,3913.1,1,Yes,84.6,0.0
+CUST-10467,Starter,Two year,25,25-48 Months,Credit card (automatic),DSL,63.48,1616.4,0,No,0.0,63.48
+CUST-10468,Starter,Month-to-month,12,0-12 Months,Mailed check,DSL,58.93,715.86,1,Yes,58.93,0.0
+CUST-10469,Growth,Month-to-month,10,0-12 Months,Mailed check,No,50.73,504.07,0,No,0.0,50.73
+CUST-10470,Growth,Month-to-month,3,0-12 Months,Electronic check,Fiber optic,96.96,293.15,0,No,0.0,96.96
+CUST-10471,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,100.66,296.88,0,No,0.0,100.66
+CUST-10472,Starter,Month-to-month,17,13-24 Months,Bank transfer (automatic),Fiber optic,90.56,1559.72,0,No,0.0,90.56
+CUST-10473,Enterprise,Month-to-month,12,0-12 Months,Mailed check,Fiber optic,90.85,1108.0,1,Yes,90.85,0.0
+CUST-10474,Growth,Month-to-month,23,13-24 Months,Electronic check,Fiber optic,116.81,2581.81,1,Yes,116.81,0.0
+CUST-10475,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,76.54,1409.24,1,Yes,76.54,0.0
+CUST-10476,Starter,Month-to-month,3,0-12 Months,Mailed check,No,38.21,111.37,0,No,0.0,38.21
+CUST-10477,Starter,One year,47,25-48 Months,Credit card (automatic),No,24.25,1097.91,0,No,0.0,24.25
+CUST-10478,Growth,One year,30,25-48 Months,Bank transfer (automatic),No,44.08,1297.81,0,No,0.0,44.08
+CUST-10479,Enterprise,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,101.46,1567.26,0,No,0.0,101.46
+CUST-10480,Enterprise,Month-to-month,27,25-48 Months,Credit card (automatic),Fiber optic,113.94,3069.13,0,No,0.0,113.94
+CUST-10481,Starter,Month-to-month,18,13-24 Months,Mailed check,Fiber optic,79.59,1372.64,0,No,0.0,79.59
+CUST-10482,Starter,One year,7,0-12 Months,Credit card (automatic),No,39.0,265.25,1,Yes,39.0,0.0
+CUST-10483,Starter,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,86.17,432.25,1,Yes,86.17,0.0
+CUST-10484,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,90.89,1070.92,1,Yes,90.89,0.0
+CUST-10485,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,61.44,120.88,1,Yes,61.44,0.0
+CUST-10486,Growth,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,91.19,462.26,1,Yes,91.19,0.0
+CUST-10487,Starter,Month-to-month,22,13-24 Months,Bank transfer (automatic),Fiber optic,85.9,1944.15,1,Yes,85.9,0.0
+CUST-10488,Enterprise,One year,13,13-24 Months,Credit card (automatic),DSL,82.12,1062.44,0,No,0.0,82.12
+CUST-10489,Starter,One year,14,13-24 Months,Electronic check,Fiber optic,91.13,1220.1,1,Yes,91.13,0.0
+CUST-10490,Starter,One year,31,25-48 Months,Electronic check,Fiber optic,78.52,2332.45,0,No,0.0,78.52
+CUST-10491,Enterprise,One year,10,0-12 Months,Bank transfer (automatic),DSL,80.46,826.71,0,No,0.0,80.46
+CUST-10492,Growth,One year,18,13-24 Months,Electronic check,No,45.22,817.49,0,No,0.0,45.22
+CUST-10493,Starter,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,60.35,1585.1,1,Yes,60.35,0.0
+CUST-10494,Growth,One year,37,25-48 Months,Mailed check,DSL,69.6,2585.66,0,No,0.0,69.6
+CUST-10495,Starter,Month-to-month,27,25-48 Months,Bank transfer (automatic),No,20.83,542.37,1,Yes,20.83,0.0
+CUST-10496,Starter,Month-to-month,10,0-12 Months,Electronic check,Fiber optic,73.33,722.94,0,No,0.0,73.33
+CUST-10497,Starter,One year,36,25-48 Months,Electronic check,Fiber optic,85.2,3109.67,0,No,0.0,85.2
+CUST-10498,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),Fiber optic,93.66,668.28,1,Yes,93.66,0.0
+CUST-10499,Growth,Month-to-month,11,0-12 Months,Bank transfer (automatic),No,43.87,467.6,0,No,0.0,43.87
+CUST-10500,Starter,One year,14,13-24 Months,Credit card (automatic),Fiber optic,80.72,1127.45,0,No,0.0,80.72
+CUST-10501,Growth,Two year,62,49+ Months,Mailed check,Fiber optic,100.32,5987.02,0,No,0.0,100.32
+CUST-10502,Growth,Two year,23,13-24 Months,Credit card (automatic),DSL,72.25,1706.06,0,No,0.0,72.25
+CUST-10503,Starter,Month-to-month,6,0-12 Months,Bank transfer (automatic),Fiber optic,81.17,472.5,0,No,0.0,81.17
+CUST-10504,Starter,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,75.42,988.43,1,Yes,75.42,0.0
+CUST-10505,Starter,One year,27,25-48 Months,Credit card (automatic),Fiber optic,75.97,1986.56,0,No,0.0,75.97
+CUST-10506,Growth,Month-to-month,9,0-12 Months,Mailed check,Fiber optic,99.96,899.0,0,No,0.0,99.96
+CUST-10507,Growth,Two year,33,25-48 Months,Electronic check,No,33.6,1111.84,0,No,0.0,33.6
+CUST-10508,Growth,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,82.06,640.9,1,Yes,82.06,0.0
+CUST-10509,Starter,Month-to-month,25,25-48 Months,Bank transfer (automatic),DSL,37.99,964.48,1,Yes,37.99,0.0
+CUST-10510,Starter,Month-to-month,16,13-24 Months,Electronic check,No,31.9,521.03,1,Yes,31.9,0.0
+CUST-10511,Growth,Two year,68,49+ Months,Electronic check,Fiber optic,86.81,6011.73,0,No,0.0,86.81
+CUST-10512,Starter,Month-to-month,27,25-48 Months,Electronic check,No,27.14,715.53,0,No,0.0,27.14
+CUST-10513,Growth,Month-to-month,18,13-24 Months,Mailed check,No,45.78,831.91,1,Yes,45.78,0.0
+CUST-10514,Starter,Month-to-month,23,13-24 Months,Mailed check,No,18.0,411.83,1,Yes,18.0,0.0
+CUST-10515,Starter,Month-to-month,3,0-12 Months,Bank transfer (automatic),Fiber optic,81.57,244.08,0,No,0.0,81.57
+CUST-10516,Growth,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,90.38,2322.14,0,No,0.0,90.38
+CUST-10517,Starter,One year,30,25-48 Months,Electronic check,DSL,57.61,1724.88,0,No,0.0,57.61
+CUST-10518,Growth,Month-to-month,20,13-24 Months,Bank transfer (automatic),Fiber optic,103.77,1994.15,0,No,0.0,103.77
+CUST-10519,Starter,Two year,26,25-48 Months,Mailed check,Fiber optic,69.37,1772.43,0,No,0.0,69.37
+CUST-10520,Enterprise,Two year,17,13-24 Months,Bank transfer (automatic),Fiber optic,113.41,1858.98,0,No,0.0,113.41
+CUST-10521,Growth,Month-to-month,24,13-24 Months,Electronic check,No,43.8,1022.2,0,No,0.0,43.8
+CUST-10522,Enterprise,Month-to-month,13,13-24 Months,Electronic check,DSL,78.23,976.54,1,Yes,78.23,0.0
+CUST-10523,Growth,One year,12,0-12 Months,Electronic check,Fiber optic,90.69,1052.37,0,No,0.0,90.69
+CUST-10524,Growth,Month-to-month,18,13-24 Months,Mailed check,Fiber optic,95.98,1749.33,0,No,0.0,95.98
+CUST-10525,Growth,Month-to-month,2,0-12 Months,Mailed check,Fiber optic,95.28,189.41,1,Yes,95.28,0.0
+CUST-10526,Starter,Two year,39,25-48 Months,Credit card (automatic),DSL,59.53,2209.98,0,No,0.0,59.53
+CUST-10527,Starter,Two year,54,49+ Months,Mailed check,DSL,59.33,3245.73,0,No,0.0,59.33
+CUST-10528,Growth,One year,42,25-48 Months,Bank transfer (automatic),No,24.67,1059.72,0,No,0.0,24.67
+CUST-10529,Starter,Month-to-month,13,13-24 Months,Bank transfer (automatic),Fiber optic,91.41,1212.61,1,Yes,91.41,0.0
+CUST-10530,Starter,One year,24,13-24 Months,Electronic check,DSL,65.08,1586.66,1,Yes,65.08,0.0
+CUST-10531,Enterprise,One year,47,25-48 Months,Mailed check,DSL,81.77,3956.09,0,No,0.0,81.77
+CUST-10532,Starter,Month-to-month,5,0-12 Months,Mailed check,Fiber optic,67.81,338.0,0,No,0.0,67.81
+CUST-10533,Growth,One year,9,0-12 Months,Mailed check,DSL,62.91,581.48,0,No,0.0,62.91
+CUST-10534,Growth,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,93.85,481.41,1,Yes,93.85,0.0
+CUST-10535,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),No,18.0,386.12,0,No,0.0,18.0
+CUST-10536,Enterprise,Month-to-month,13,13-24 Months,Credit card (automatic),DSL,76.58,1014.53,1,Yes,76.58,0.0
+CUST-10537,Starter,Month-to-month,2,0-12 Months,Electronic check,Fiber optic,68.61,139.06,1,Yes,68.61,0.0
+CUST-10538,Enterprise,Month-to-month,5,0-12 Months,Bank transfer (automatic),DSL,85.77,434.02,0,No,0.0,85.77
+CUST-10539,Growth,Two year,13,13-24 Months,Credit card (automatic),DSL,65.58,871.04,0,No,0.0,65.58
+CUST-10540,Starter,Two year,61,49+ Months,Electronic check,No,18.0,1076.85,0,No,0.0,18.0
+CUST-10541,Starter,One year,29,25-48 Months,Credit card (automatic),Fiber optic,85.34,2430.32,0,No,0.0,85.34
+CUST-10542,Starter,Two year,16,13-24 Months,Bank transfer (automatic),No,23.46,375.81,0,No,0.0,23.46
+CUST-10543,Starter,Two year,25,25-48 Months,Credit card (automatic),DSL,58.91,1486.04,0,No,0.0,58.91
+CUST-10544,Starter,Month-to-month,17,13-24 Months,Credit card (automatic),DSL,50.28,872.18,1,Yes,50.28,0.0
+CUST-10545,Enterprise,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,100.39,1740.88,1,Yes,100.39,0.0
+CUST-10546,Starter,Month-to-month,23,13-24 Months,Mailed check,Fiber optic,74.68,1730.88,1,Yes,74.68,0.0
+CUST-10547,Growth,Month-to-month,1,0-12 Months,Bank transfer (automatic),No,28.89,29.66,1,Yes,28.89,0.0
+CUST-10548,Starter,One year,9,0-12 Months,Electronic check,DSL,54.18,470.21,0,No,0.0,54.18
+CUST-10549,Enterprise,Month-to-month,1,0-12 Months,Electronic check,No,51.41,52.75,0,No,0.0,51.41
+CUST-10550,Starter,Month-to-month,11,0-12 Months,Credit card (automatic),No,22.19,233.14,1,Yes,22.19,0.0
+CUST-10551,Starter,Month-to-month,20,13-24 Months,Electronic check,Fiber optic,77.98,1550.94,0,No,0.0,77.98
+CUST-10552,Growth,Month-to-month,18,13-24 Months,Mailed check,Fiber optic,88.66,1527.6,0,No,0.0,88.66
+CUST-10553,Starter,Two year,24,13-24 Months,Credit card (automatic),Fiber optic,105.82,2528.1,1,Yes,105.82,0.0
+CUST-10554,Growth,Month-to-month,18,13-24 Months,Electronic check,DSL,56.68,1001.07,1,Yes,56.68,0.0
+CUST-10555,Starter,Month-to-month,18,13-24 Months,Mailed check,No,18.7,321.97,0,No,0.0,18.7
+CUST-10556,Growth,Month-to-month,6,0-12 Months,Credit card (automatic),Fiber optic,123.29,741.11,1,Yes,123.29,0.0
+CUST-10557,Growth,Month-to-month,21,13-24 Months,Mailed check,No,38.0,804.78,0,No,0.0,38.0
+CUST-10558,Growth,One year,27,25-48 Months,Electronic check,Fiber optic,78.89,2053.21,0,No,0.0,78.89
+CUST-10559,Starter,Month-to-month,2,0-12 Months,Electronic check,Fiber optic,90.01,181.02,1,Yes,90.01,0.0
+CUST-10560,Starter,Month-to-month,11,0-12 Months,Credit card (automatic),Fiber optic,73.35,778.06,0,No,0.0,73.35
+CUST-10561,Starter,Month-to-month,21,13-24 Months,Electronic check,Fiber optic,90.64,1829.19,0,No,0.0,90.64
+CUST-10562,Starter,Two year,54,49+ Months,Mailed check,No,22.0,1142.61,0,No,0.0,22.0
+CUST-10563,Starter,One year,19,13-24 Months,Electronic check,DSL,49.82,944.62,0,No,0.0,49.82
+CUST-10564,Enterprise,One year,43,25-48 Months,Mailed check,No,65.29,2842.01,0,No,0.0,65.29
+CUST-10565,Growth,One year,25,25-48 Months,Credit card (automatic),No,39.38,982.29,0,No,0.0,39.38
+CUST-10566,Growth,One year,29,25-48 Months,Mailed check,No,43.24,1272.45,0,No,0.0,43.24
+CUST-10567,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,86.13,257.7,1,Yes,86.13,0.0
+CUST-10568,Starter,Month-to-month,27,25-48 Months,Electronic check,No,19.78,541.42,0,No,0.0,19.78
+CUST-10569,Growth,Month-to-month,23,13-24 Months,Mailed check,DSL,69.81,1650.78,0,No,0.0,69.81
+CUST-10570,Starter,Month-to-month,6,0-12 Months,Credit card (automatic),Fiber optic,93.49,550.44,1,Yes,93.49,0.0
+CUST-10571,Starter,Two year,46,25-48 Months,Mailed check,DSL,55.28,2446.24,0,No,0.0,55.28
+CUST-10572,Starter,Month-to-month,22,13-24 Months,Electronic check,DSL,71.12,1503.36,1,Yes,71.12,0.0
+CUST-10573,Growth,One year,31,25-48 Months,Credit card (automatic),Fiber optic,100.08,3095.65,0,No,0.0,100.08
+CUST-10574,Enterprise,Two year,24,13-24 Months,Mailed check,DSL,82.01,1955.97,0,No,0.0,82.01
+CUST-10575,Starter,Month-to-month,27,25-48 Months,Bank transfer (automatic),Fiber optic,84.39,2198.19,0,No,0.0,84.39
+CUST-10576,Starter,Two year,28,25-48 Months,Credit card (automatic),No,25.3,722.97,0,No,0.0,25.3
+CUST-10577,Starter,One year,22,13-24 Months,Electronic check,DSL,42.11,951.01,0,No,0.0,42.11
+CUST-10578,Starter,Two year,34,25-48 Months,Electronic check,Fiber optic,81.14,2676.71,0,No,0.0,81.14
+CUST-10579,Growth,Month-to-month,25,25-48 Months,Electronic check,DSL,66.1,1597.22,0,No,0.0,66.1
+CUST-10580,Starter,Month-to-month,14,13-24 Months,Mailed check,Fiber optic,78.05,1056.77,0,No,0.0,78.05
+CUST-10581,Growth,Month-to-month,20,13-24 Months,Electronic check,No,37.21,730.06,0,No,0.0,37.21
+CUST-10582,Starter,Month-to-month,25,25-48 Months,Bank transfer (automatic),Fiber optic,82.2,2092.52,1,Yes,82.2,0.0
+CUST-10583,Starter,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,89.35,2317.7,0,No,0.0,89.35
+CUST-10584,Enterprise,Two year,64,49+ Months,Bank transfer (automatic),No,56.3,3442.51,0,No,0.0,56.3
+CUST-10585,Starter,One year,51,49+ Months,Electronic check,No,25.59,1289.22,0,No,0.0,25.59
+CUST-10586,Growth,Month-to-month,26,25-48 Months,Mailed check,Fiber optic,79.01,1966.39,0,No,0.0,79.01
+CUST-10587,Starter,Month-to-month,27,25-48 Months,Mailed check,Fiber optic,99.01,2626.48,0,No,0.0,99.01
+CUST-10588,Enterprise,Month-to-month,18,13-24 Months,Bank transfer (automatic),Fiber optic,106.65,1885.69,1,Yes,106.65,0.0
+CUST-10589,Starter,Month-to-month,4,0-12 Months,Mailed check,DSL,53.23,213.32,0,No,0.0,53.23
+CUST-10590,Starter,Two year,18,13-24 Months,Mailed check,No,20.75,371.24,0,No,0.0,20.75
+CUST-10591,Growth,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,59.36,1332.01,1,Yes,59.36,0.0
+CUST-10592,Starter,Month-to-month,9,0-12 Months,Bank transfer (automatic),No,38.67,331.08,1,Yes,38.67,0.0
+CUST-10593,Starter,One year,46,25-48 Months,Electronic check,DSL,67.17,3126.65,0,No,0.0,67.17
+CUST-10594,Enterprise,Month-to-month,26,25-48 Months,Credit card (automatic),DSL,84.22,2084.2,0,No,0.0,84.22
+CUST-10595,Growth,Month-to-month,18,13-24 Months,Mailed check,No,32.98,578.41,0,No,0.0,32.98
+CUST-10596,Growth,One year,44,25-48 Months,Electronic check,No,39.88,1790.47,0,No,0.0,39.88
+CUST-10597,Growth,One year,19,13-24 Months,Mailed check,No,34.7,662.75,0,No,0.0,34.7
+CUST-10598,Growth,Two year,38,25-48 Months,Electronic check,No,32.19,1178.89,0,No,0.0,32.19
+CUST-10599,Enterprise,One year,54,49+ Months,Electronic check,Fiber optic,111.21,5940.86,1,Yes,111.21,0.0
+CUST-10600,Growth,Month-to-month,23,13-24 Months,Bank transfer (automatic),DSL,59.81,1386.29,0,No,0.0,59.81
+CUST-10601,Starter,One year,16,13-24 Months,Electronic check,DSL,56.4,924.95,0,No,0.0,56.4
+CUST-10602,Starter,Two year,69,49+ Months,Credit card (automatic),Fiber optic,83.94,5796.18,1,Yes,83.94,0.0
+CUST-10603,Growth,One year,30,25-48 Months,Credit card (automatic),DSL,69.73,1991.43,0,No,0.0,69.73
+CUST-10604,Growth,Two year,63,49+ Months,Bank transfer (automatic),No,28.12,1753.8,0,No,0.0,28.12
+CUST-10605,Starter,One year,32,25-48 Months,Bank transfer (automatic),DSL,60.75,1870.59,0,No,0.0,60.75
+CUST-10606,Starter,Two year,48,25-48 Months,Bank transfer (automatic),DSL,45.39,2078.11,0,No,0.0,45.39
+CUST-10607,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),DSL,48.56,242.29,0,No,0.0,48.56
+CUST-10608,Growth,One year,22,13-24 Months,Mailed check,DSL,58.98,1313.33,0,No,0.0,58.98
+CUST-10609,Growth,Month-to-month,20,13-24 Months,Electronic check,DSL,53.82,1025.69,1,Yes,53.82,0.0
+CUST-10610,Starter,One year,48,25-48 Months,Mailed check,Fiber optic,91.65,4455.01,0,No,0.0,91.65
+CUST-10611,Growth,One year,10,0-12 Months,Bank transfer (automatic),DSL,54.79,551.47,0,No,0.0,54.79
+CUST-10612,Growth,Two year,16,13-24 Months,Electronic check,Fiber optic,85.36,1379.63,0,No,0.0,85.36
+CUST-10613,Enterprise,Two year,54,49+ Months,Bank transfer (automatic),No,61.93,3242.48,0,No,0.0,61.93
+CUST-10614,Starter,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,76.58,977.11,0,No,0.0,76.58
+CUST-10615,Enterprise,One year,48,25-48 Months,Credit card (automatic),Fiber optic,106.21,4892.02,0,No,0.0,106.21
+CUST-10616,Growth,One year,9,0-12 Months,Electronic check,Fiber optic,82.39,718.61,1,Yes,82.39,0.0
+CUST-10617,Growth,Month-to-month,10,0-12 Months,Electronic check,DSL,71.91,700.56,1,Yes,71.91,0.0
+CUST-10618,Starter,Month-to-month,1,0-12 Months,Electronic check,DSL,62.04,60.52,0,No,0.0,62.04
+CUST-10619,Growth,Month-to-month,20,13-24 Months,Electronic check,No,41.02,790.87,0,No,0.0,41.02
+CUST-10620,Growth,One year,48,25-48 Months,Electronic check,Fiber optic,97.11,4498.59,0,No,0.0,97.11
+CUST-10621,Starter,Month-to-month,5,0-12 Months,Electronic check,DSL,54.7,279.55,1,Yes,54.7,0.0
+CUST-10622,Starter,Two year,31,25-48 Months,Electronic check,Fiber optic,77.02,2417.97,0,No,0.0,77.02
+CUST-10623,Growth,Month-to-month,23,13-24 Months,Electronic check,No,26.26,590.43,0,No,0.0,26.26
+CUST-10624,Growth,Two year,14,13-24 Months,Mailed check,Fiber optic,104.25,1497.17,0,No,0.0,104.25
+CUST-10625,Starter,Month-to-month,26,25-48 Months,Mailed check,Fiber optic,89.27,2249.33,1,Yes,89.27,0.0
+CUST-10626,Starter,One year,50,49+ Months,Electronic check,No,18.0,884.29,0,No,0.0,18.0
+CUST-10627,Starter,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,82.38,418.11,1,Yes,82.38,0.0
+CUST-10628,Enterprise,One year,12,0-12 Months,Electronic check,Fiber optic,105.15,1243.42,0,No,0.0,105.15
+CUST-10629,Enterprise,Two year,54,49+ Months,Electronic check,DSL,69.28,3624.28,0,No,0.0,69.28
+CUST-10630,Starter,Two year,12,0-12 Months,Electronic check,DSL,55.69,654.57,0,No,0.0,55.69
+CUST-10631,Starter,Two year,42,25-48 Months,Bank transfer (automatic),No,20.05,833.73,0,No,0.0,20.05
+CUST-10632,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,72.95,145.85,1,Yes,72.95,0.0
+CUST-10633,Starter,Month-to-month,15,13-24 Months,Credit card (automatic),Fiber optic,67.95,1001.36,0,No,0.0,67.95
+CUST-10634,Enterprise,Month-to-month,10,0-12 Months,Mailed check,Fiber optic,93.14,916.97,1,Yes,93.14,0.0
+CUST-10635,Growth,Month-to-month,20,13-24 Months,Bank transfer (automatic),DSL,60.47,1174.47,0,No,0.0,60.47
+CUST-10636,Starter,One year,50,49+ Months,Electronic check,No,23.19,1151.18,0,No,0.0,23.19
+CUST-10637,Starter,One year,30,25-48 Months,Credit card (automatic),DSL,45.68,1325.94,0,No,0.0,45.68
+CUST-10638,Starter,One year,38,25-48 Months,Credit card (automatic),No,30.18,1169.09,1,Yes,30.18,0.0
+CUST-10639,Growth,Two year,48,25-48 Months,Credit card (automatic),Fiber optic,91.38,4429.18,0,No,0.0,91.38
+CUST-10640,Growth,One year,55,49+ Months,Credit card (automatic),DSL,69.48,3755.76,0,No,0.0,69.48
+CUST-10641,Growth,Two year,26,25-48 Months,Mailed check,DSL,62.26,1634.59,0,No,0.0,62.26
+CUST-10642,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),No,18.0,119.77,0,No,0.0,18.0
+CUST-10643,Enterprise,Month-to-month,11,0-12 Months,Credit card (automatic),DSL,81.08,871.87,1,Yes,81.08,0.0
+CUST-10644,Starter,One year,42,25-48 Months,Electronic check,DSL,42.0,1737.94,0,No,0.0,42.0
+CUST-10645,Growth,Two year,64,49+ Months,Credit card (automatic),Fiber optic,97.12,6138.51,0,No,0.0,97.12
+CUST-10646,Enterprise,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,99.1,800.65,1,Yes,99.1,0.0
+CUST-10647,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,90.72,279.52,0,No,0.0,90.72
+CUST-10648,Enterprise,One year,36,25-48 Months,Credit card (automatic),DSL,76.78,2709.9,0,No,0.0,76.78
+CUST-10649,Starter,Month-to-month,17,13-24 Months,Electronic check,No,34.09,566.81,0,No,0.0,34.09
+CUST-10650,Growth,Month-to-month,11,0-12 Months,Bank transfer (automatic),DSL,53.34,586.06,1,Yes,53.34,0.0
+CUST-10651,Starter,Two year,23,13-24 Months,Electronic check,DSL,47.56,1063.8,0,No,0.0,47.56
+CUST-10652,Starter,One year,48,25-48 Months,Credit card (automatic),DSL,57.62,2658.75,0,No,0.0,57.62
+CUST-10653,Starter,Month-to-month,23,13-24 Months,Credit card (automatic),DSL,65.12,1538.08,0,No,0.0,65.12
+CUST-10654,Starter,Two year,57,49+ Months,Bank transfer (automatic),DSL,69.83,4039.07,0,No,0.0,69.83
+CUST-10655,Starter,Month-to-month,16,13-24 Months,Credit card (automatic),DSL,54.39,893.46,0,No,0.0,54.39
+CUST-10656,Starter,Two year,27,25-48 Months,Electronic check,DSL,71.46,1866.57,0,No,0.0,71.46
+CUST-10657,Growth,Month-to-month,11,0-12 Months,Electronic check,Fiber optic,89.25,934.06,0,No,0.0,89.25
+CUST-10658,Starter,One year,9,0-12 Months,Mailed check,No,34.44,305.3,0,No,0.0,34.44
+CUST-10659,Starter,Month-to-month,7,0-12 Months,Electronic check,DSL,45.05,323.14,1,Yes,45.05,0.0
+CUST-10660,Enterprise,Month-to-month,13,13-24 Months,Mailed check,DSL,83.99,1049.36,1,Yes,83.99,0.0
+CUST-10661,Enterprise,Two year,38,25-48 Months,Electronic check,No,27.75,1011.66,0,No,0.0,27.75
+CUST-10662,Starter,Month-to-month,3,0-12 Months,Mailed check,No,18.0,51.6,0,No,0.0,18.0
+CUST-10663,Starter,Month-to-month,26,25-48 Months,Mailed check,Fiber optic,86.43,2272.35,0,No,0.0,86.43
+CUST-10664,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),DSL,51.53,417.55,0,No,0.0,51.53
+CUST-10665,Growth,One year,31,25-48 Months,Electronic check,Fiber optic,96.06,2994.63,1,Yes,96.06,0.0
+CUST-10666,Starter,Two year,40,25-48 Months,Credit card (automatic),DSL,62.61,2389.86,0,No,0.0,62.61
+CUST-10667,Growth,Two year,40,25-48 Months,Mailed check,DSL,59.24,2388.23,0,No,0.0,59.24
+CUST-10668,Starter,Month-to-month,23,13-24 Months,Electronic check,Fiber optic,72.79,1650.55,1,Yes,72.79,0.0
+CUST-10669,Starter,Month-to-month,21,13-24 Months,Mailed check,Fiber optic,77.5,1566.68,1,Yes,77.5,0.0
+CUST-10670,Growth,Month-to-month,24,13-24 Months,Mailed check,Fiber optic,82.82,1935.23,0,No,0.0,82.82
+CUST-10671,Growth,One year,24,13-24 Months,Electronic check,Fiber optic,91.04,2163.31,0,No,0.0,91.04
+CUST-10672,Growth,Two year,28,25-48 Months,Mailed check,DSL,64.97,1776.18,0,No,0.0,64.97
+CUST-10673,Starter,One year,27,25-48 Months,Electronic check,Fiber optic,79.09,2194.33,0,No,0.0,79.09
+CUST-10674,Starter,One year,34,25-48 Months,Mailed check,No,39.91,1340.63,0,No,0.0,39.91
+CUST-10675,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),No,18.0,176.36,0,No,0.0,18.0
+CUST-10676,Starter,Two year,40,25-48 Months,Mailed check,DSL,67.22,2699.16,0,No,0.0,67.22
+CUST-10677,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),Fiber optic,72.11,361.29,1,Yes,72.11,0.0
+CUST-10678,Growth,Month-to-month,16,13-24 Months,Electronic check,DSL,64.69,983.49,1,Yes,64.69,0.0
+CUST-10679,Growth,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,75.24,1504.01,0,No,0.0,75.24
+CUST-10680,Growth,Month-to-month,15,13-24 Months,Credit card (automatic),Fiber optic,102.75,1494.24,0,No,0.0,102.75
+CUST-10681,Starter,Month-to-month,24,13-24 Months,Credit card (automatic),DSL,50.01,1176.26,0,No,0.0,50.01
+CUST-10682,Starter,Month-to-month,27,25-48 Months,Credit card (automatic),Fiber optic,87.27,2371.62,1,Yes,87.27,0.0
+CUST-10683,Growth,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,96.0,2387.02,0,No,0.0,96.0
+CUST-10684,Starter,One year,10,0-12 Months,Bank transfer (automatic),DSL,48.87,478.68,0,No,0.0,48.87
+CUST-10685,Enterprise,Month-to-month,24,13-24 Months,Electronic check,DSL,85.85,1984.97,0,No,0.0,85.85
+CUST-10686,Starter,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,99.69,987.37,1,Yes,99.69,0.0
+CUST-10687,Growth,Two year,39,25-48 Months,Bank transfer (automatic),No,38.48,1464.03,0,No,0.0,38.48
+CUST-10688,Enterprise,One year,26,25-48 Months,Electronic check,Fiber optic,113.38,3015.78,0,No,0.0,113.38
+CUST-10689,Growth,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,98.39,781.41,1,Yes,98.39,0.0
+CUST-10690,Growth,Month-to-month,24,13-24 Months,Electronic check,DSL,50.12,1226.07,1,Yes,50.12,0.0
+CUST-10691,Growth,Two year,50,49+ Months,Bank transfer (automatic),Fiber optic,96.37,4727.98,0,No,0.0,96.37
+CUST-10692,Starter,Month-to-month,27,25-48 Months,Bank transfer (automatic),DSL,44.34,1216.57,0,No,0.0,44.34
+CUST-10693,Growth,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,86.4,2144.24,0,No,0.0,86.4
+CUST-10694,Enterprise,Two year,37,25-48 Months,Bank transfer (automatic),Fiber optic,128.54,4631.61,0,No,0.0,128.54
+CUST-10695,Enterprise,Month-to-month,20,13-24 Months,Credit card (automatic),Fiber optic,105.59,2019.42,1,Yes,105.59,0.0
+CUST-10696,Starter,One year,31,25-48 Months,Electronic check,DSL,46.97,1386.95,0,No,0.0,46.97
+CUST-10697,Starter,One year,30,25-48 Months,Mailed check,DSL,64.95,1994.31,0,No,0.0,64.95
+CUST-10698,Growth,One year,42,25-48 Months,Electronic check,DSL,55.0,2326.98,0,No,0.0,55.0
+CUST-10699,Growth,Month-to-month,19,13-24 Months,Bank transfer (automatic),Fiber optic,87.75,1667.26,0,No,0.0,87.75
+CUST-10700,Starter,Month-to-month,25,25-48 Months,Electronic check,No,35.87,890.11,0,No,0.0,35.87
+CUST-10701,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),DSL,54.41,1137.54,1,Yes,54.41,0.0
+CUST-10702,Starter,Month-to-month,17,13-24 Months,Credit card (automatic),Fiber optic,67.16,1142.97,0,No,0.0,67.16
+CUST-10703,Starter,Two year,68,49+ Months,Electronic check,Fiber optic,87.17,6023.15,0,No,0.0,87.17
+CUST-10704,Starter,Month-to-month,3,0-12 Months,Electronic check,DSL,50.23,150.35,1,Yes,50.23,0.0
+CUST-10705,Starter,One year,44,25-48 Months,Bank transfer (automatic),DSL,68.63,3049.57,0,No,0.0,68.63
+CUST-10706,Starter,One year,25,25-48 Months,Bank transfer (automatic),DSL,48.24,1172.81,0,No,0.0,48.24
+CUST-10707,Enterprise,One year,27,25-48 Months,Mailed check,Fiber optic,117.99,3275.38,1,Yes,117.99,0.0
+CUST-10708,Starter,Month-to-month,22,13-24 Months,Electronic check,Fiber optic,98.87,2071.93,0,No,0.0,98.87
+CUST-10709,Starter,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,73.92,580.08,1,Yes,73.92,0.0
+CUST-10710,Starter,Two year,65,49+ Months,Credit card (automatic),No,22.16,1470.02,0,No,0.0,22.16
+CUST-10711,Starter,One year,30,25-48 Months,Mailed check,Fiber optic,85.69,2479.29,0,No,0.0,85.69
+CUST-10712,Enterprise,Two year,33,25-48 Months,Credit card (automatic),No,41.86,1327.93,0,No,0.0,41.86
+CUST-10713,Enterprise,Two year,32,25-48 Months,Mailed check,Fiber optic,110.57,3464.77,0,No,0.0,110.57
+CUST-10714,Starter,One year,27,25-48 Months,Credit card (automatic),No,21.86,580.93,0,No,0.0,21.86
+CUST-10715,Starter,Month-to-month,26,25-48 Months,Electronic check,No,21.67,577.32,0,No,0.0,21.67
+CUST-10716,Starter,One year,11,0-12 Months,Electronic check,Fiber optic,82.46,922.38,1,Yes,82.46,0.0
+CUST-10717,Starter,Month-to-month,14,13-24 Months,Credit card (automatic),No,24.68,341.07,0,No,0.0,24.68
+CUST-10718,Starter,One year,47,25-48 Months,Credit card (automatic),No,25.56,1234.76,0,No,0.0,25.56
+CUST-10719,Starter,Two year,40,25-48 Months,Electronic check,Fiber optic,76.31,3056.62,0,No,0.0,76.31
+CUST-10720,Starter,Month-to-month,16,13-24 Months,Mailed check,Fiber optic,76.73,1252.1,1,Yes,76.73,0.0
+CUST-10721,Growth,Month-to-month,10,0-12 Months,Mailed check,Fiber optic,90.87,881.15,1,Yes,90.87,0.0
+CUST-10722,Starter,Month-to-month,4,0-12 Months,Mailed check,No,23.57,93.25,1,Yes,23.57,0.0
+CUST-10723,Starter,Two year,51,49+ Months,Electronic check,Fiber optic,77.83,3780.3,0,No,0.0,77.83
+CUST-10724,Starter,Month-to-month,25,25-48 Months,Credit card (automatic),No,27.08,643.63,0,No,0.0,27.08
+CUST-10725,Starter,Month-to-month,15,13-24 Months,Electronic check,No,18.0,271.74,0,No,0.0,18.0
+CUST-10726,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),No,18.0,207.24,0,No,0.0,18.0
+CUST-10727,Starter,Month-to-month,4,0-12 Months,Electronic check,DSL,51.34,204.09,1,Yes,51.34,0.0
+CUST-10728,Starter,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,73.87,1931.53,1,Yes,73.87,0.0
+CUST-10729,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,97.48,2228.58,0,No,0.0,97.48
+CUST-10730,Growth,Month-to-month,25,25-48 Months,Electronic check,No,34.18,842.45,0,No,0.0,34.18
+CUST-10731,Enterprise,Month-to-month,10,0-12 Months,Bank transfer (automatic),No,51.68,519.25,0,No,0.0,51.68
+CUST-10732,Starter,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,77.41,1343.84,1,Yes,77.41,0.0
+CUST-10733,Starter,Month-to-month,12,0-12 Months,Credit card (automatic),Fiber optic,81.85,956.6,1,Yes,81.85,0.0
+CUST-10734,Growth,Month-to-month,7,0-12 Months,Bank transfer (automatic),DSL,52.46,377.48,0,No,0.0,52.46
+CUST-10735,Growth,One year,16,13-24 Months,Credit card (automatic),No,32.39,527.34,0,No,0.0,32.39
+CUST-10736,Starter,Month-to-month,11,0-12 Months,Electronic check,DSL,45.1,497.12,1,Yes,45.1,0.0
+CUST-10737,Starter,Month-to-month,15,13-24 Months,Electronic check,Fiber optic,79.36,1168.2,0,No,0.0,79.36
+CUST-10738,Starter,Month-to-month,4,0-12 Months,Mailed check,No,18.0,72.5,0,No,0.0,18.0
+CUST-10739,Growth,Month-to-month,19,13-24 Months,Bank transfer (automatic),Fiber optic,81.28,1567.94,0,No,0.0,81.28
+CUST-10740,Starter,Month-to-month,13,13-24 Months,Electronic check,DSL,67.91,860.11,0,No,0.0,67.91
+CUST-10741,Starter,Month-to-month,24,13-24 Months,Electronic check,DSL,61.89,1529.07,0,No,0.0,61.89
+CUST-10742,Starter,Two year,29,25-48 Months,Mailed check,No,36.53,1083.41,0,No,0.0,36.53
+CUST-10743,Starter,Month-to-month,2,0-12 Months,Electronic check,Fiber optic,95.18,188.24,1,Yes,95.18,0.0
+CUST-10744,Starter,Month-to-month,9,0-12 Months,Mailed check,DSL,60.39,547.76,0,No,0.0,60.39
+CUST-10745,Growth,Month-to-month,27,25-48 Months,Electronic check,Fiber optic,87.7,2348.77,1,Yes,87.7,0.0
+CUST-10746,Growth,Month-to-month,9,0-12 Months,Electronic check,DSL,54.15,492.65,0,No,0.0,54.15
+CUST-10747,Starter,Month-to-month,20,13-24 Months,Bank transfer (automatic),No,34.89,709.08,0,No,0.0,34.89
+CUST-10748,Starter,One year,48,25-48 Months,Mailed check,DSL,54.61,2495.09,0,No,0.0,54.61
+CUST-10749,Growth,Two year,29,25-48 Months,Mailed check,DSL,87.69,2431.96,0,No,0.0,87.69
+CUST-10750,Starter,Month-to-month,18,13-24 Months,Bank transfer (automatic),DSL,50.53,888.55,0,No,0.0,50.53
+CUST-10751,Starter,Month-to-month,6,0-12 Months,Credit card (automatic),Fiber optic,100.74,618.59,1,Yes,100.74,0.0
+CUST-10752,Starter,Month-to-month,10,0-12 Months,Mailed check,Fiber optic,80.51,790.5,1,Yes,80.51,0.0
+CUST-10753,Growth,Month-to-month,8,0-12 Months,Bank transfer (automatic),Fiber optic,104.69,855.11,0,No,0.0,104.69
+CUST-10754,Growth,One year,39,25-48 Months,Credit card (automatic),Fiber optic,108.12,4161.84,0,No,0.0,108.12
+CUST-10755,Enterprise,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,98.28,2295.29,1,Yes,98.28,0.0
+CUST-10756,Growth,Month-to-month,7,0-12 Months,Credit card (automatic),DSL,59.39,424.9,0,No,0.0,59.39
+CUST-10757,Starter,Two year,29,25-48 Months,Credit card (automatic),DSL,44.19,1274.91,0,No,0.0,44.19
+CUST-10758,Starter,Month-to-month,23,13-24 Months,Electronic check,No,18.0,405.24,0,No,0.0,18.0
+CUST-10759,Starter,Month-to-month,13,13-24 Months,Mailed check,DSL,60.34,747.99,0,No,0.0,60.34
+CUST-10760,Growth,One year,31,25-48 Months,Bank transfer (automatic),No,32.13,955.07,0,No,0.0,32.13
+CUST-10761,Growth,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,64.5,1239.88,0,No,0.0,64.5
+CUST-10762,Starter,Month-to-month,4,0-12 Months,Mailed check,DSL,59.28,232.18,1,Yes,59.28,0.0
+CUST-10763,Enterprise,Month-to-month,24,13-24 Months,Electronic check,DSL,62.35,1494.29,0,No,0.0,62.35
+CUST-10764,Starter,Two year,34,25-48 Months,Bank transfer (automatic),DSL,66.22,2194.31,0,No,0.0,66.22
+CUST-10765,Starter,Month-to-month,18,13-24 Months,Electronic check,No,20.68,355.58,0,No,0.0,20.68
+CUST-10766,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,87.06,1014.62,1,Yes,87.06,0.0
+CUST-10767,Enterprise,Month-to-month,21,13-24 Months,Mailed check,DSL,85.9,1772.68,1,Yes,85.9,0.0
+CUST-10768,Enterprise,Month-to-month,17,13-24 Months,Bank transfer (automatic),Fiber optic,121.02,2117.79,1,Yes,121.02,0.0
+CUST-10769,Starter,One year,14,13-24 Months,Credit card (automatic),Fiber optic,81.0,1112.95,0,No,0.0,81.0
+CUST-10770,Enterprise,Month-to-month,6,0-12 Months,Bank transfer (automatic),No,29.83,171.31,0,No,0.0,29.83
+CUST-10771,Enterprise,One year,49,49+ Months,Bank transfer (automatic),No,50.54,2467.77,0,No,0.0,50.54
+CUST-10772,Growth,One year,31,25-48 Months,Bank transfer (automatic),Fiber optic,93.91,2979.83,0,No,0.0,93.91
+CUST-10773,Enterprise,Two year,28,25-48 Months,Credit card (automatic),No,40.17,1139.31,0,No,0.0,40.17
+CUST-10774,Starter,Month-to-month,4,0-12 Months,Credit card (automatic),No,25.4,103.32,0,No,0.0,25.4
+CUST-10775,Growth,Two year,19,13-24 Months,Electronic check,Fiber optic,88.57,1723.65,0,No,0.0,88.57
+CUST-10776,Growth,One year,51,49+ Months,Bank transfer (automatic),Fiber optic,79.24,4044.97,0,No,0.0,79.24
+CUST-10777,Growth,Month-to-month,27,25-48 Months,Electronic check,DSL,70.38,1956.5,1,Yes,70.38,0.0
+CUST-10778,Starter,One year,25,25-48 Months,Credit card (automatic),Fiber optic,76.64,1825.3,0,No,0.0,76.64
+CUST-10779,Growth,Two year,24,13-24 Months,Bank transfer (automatic),No,30.14,735.5,0,No,0.0,30.14
+CUST-10780,Enterprise,Month-to-month,12,0-12 Months,Mailed check,DSL,75.61,924.16,1,Yes,75.61,0.0
+CUST-10781,Starter,Two year,20,13-24 Months,Electronic check,No,35.74,731.48,0,No,0.0,35.74
+CUST-10782,Enterprise,Month-to-month,15,13-24 Months,Electronic check,No,49.61,735.41,0,No,0.0,49.61
+CUST-10783,Starter,One year,37,25-48 Months,Bank transfer (automatic),DSL,54.75,2052.13,0,No,0.0,54.75
+CUST-10784,Starter,Two year,72,49+ Months,Electronic check,Fiber optic,77.81,5409.64,0,No,0.0,77.81
+CUST-10785,Starter,Month-to-month,9,0-12 Months,Electronic check,No,28.4,255.15,1,Yes,28.4,0.0
+CUST-10786,Growth,Two year,24,13-24 Months,Credit card (automatic),No,46.82,1099.74,0,No,0.0,46.82
+CUST-10787,Growth,Month-to-month,4,0-12 Months,Credit card (automatic),DSL,70.15,279.95,0,No,0.0,70.15
+CUST-10788,Starter,One year,24,13-24 Months,Electronic check,Fiber optic,88.53,2133.31,0,No,0.0,88.53
+CUST-10789,Growth,One year,36,25-48 Months,Electronic check,Fiber optic,97.76,3441.11,0,No,0.0,97.76
+CUST-10790,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),DSL,40.89,79.11,0,No,0.0,40.89
+CUST-10791,Starter,Month-to-month,21,13-24 Months,Bank transfer (automatic),DSL,45.68,936.0,0,No,0.0,45.68
+CUST-10792,Enterprise,Month-to-month,13,13-24 Months,Bank transfer (automatic),DSL,78.05,1017.81,1,Yes,78.05,0.0
+CUST-10793,Growth,Month-to-month,22,13-24 Months,Electronic check,DSL,57.1,1261.41,1,Yes,57.1,0.0
+CUST-10794,Growth,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,81.89,1074.48,0,No,0.0,81.89
+CUST-10795,Growth,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,74.21,356.25,1,Yes,74.21,0.0
+CUST-10796,Enterprise,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,95.21,96.68,0,No,0.0,95.21
+CUST-10797,Starter,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,79.56,1279.39,1,Yes,79.56,0.0
+CUST-10798,Starter,One year,32,25-48 Months,Electronic check,Fiber optic,81.34,2479.09,0,No,0.0,81.34
+CUST-10799,Starter,One year,46,25-48 Months,Bank transfer (automatic),DSL,46.47,2088.13,0,No,0.0,46.47
+CUST-10800,Growth,One year,49,49+ Months,Credit card (automatic),DSL,64.75,3132.57,0,No,0.0,64.75
+CUST-10801,Growth,Month-to-month,5,0-12 Months,Bank transfer (automatic),DSL,59.88,293.07,1,Yes,59.88,0.0
+CUST-10802,Growth,Two year,31,25-48 Months,Mailed check,DSL,74.36,2211.56,0,No,0.0,74.36
+CUST-10803,Starter,One year,16,13-24 Months,Mailed check,DSL,52.46,811.32,0,No,0.0,52.46
+CUST-10804,Starter,Month-to-month,3,0-12 Months,Mailed check,DSL,60.62,173.12,1,Yes,60.62,0.0
+CUST-10805,Growth,Month-to-month,1,0-12 Months,Electronic check,DSL,65.93,63.12,1,Yes,65.93,0.0
+CUST-10806,Enterprise,One year,10,0-12 Months,Bank transfer (automatic),Fiber optic,94.68,919.63,0,No,0.0,94.68
+CUST-10807,Starter,Month-to-month,15,13-24 Months,Mailed check,Fiber optic,81.14,1236.08,0,No,0.0,81.14
+CUST-10808,Starter,Month-to-month,5,0-12 Months,Bank transfer (automatic),No,18.0,89.29,1,Yes,18.0,0.0
+CUST-10809,Starter,Two year,23,13-24 Months,Credit card (automatic),No,22.97,519.84,0,No,0.0,22.97
+CUST-10810,Starter,Month-to-month,4,0-12 Months,Credit card (automatic),Fiber optic,74.92,300.57,1,Yes,74.92,0.0
+CUST-10811,Starter,Month-to-month,20,13-24 Months,Electronic check,DSL,57.63,1144.9,0,No,0.0,57.63
+CUST-10812,Starter,Two year,50,49+ Months,Mailed check,Fiber optic,69.25,3325.8,0,No,0.0,69.25
+CUST-10813,Growth,One year,54,49+ Months,Electronic check,DSL,64.14,3352.07,0,No,0.0,64.14
+CUST-10814,Starter,Month-to-month,4,0-12 Months,Mailed check,Fiber optic,87.44,338.5,0,No,0.0,87.44
+CUST-10815,Starter,Two year,24,13-24 Months,Electronic check,Fiber optic,90.62,2170.52,0,No,0.0,90.62
+CUST-10816,Starter,Two year,39,25-48 Months,Electronic check,Fiber optic,74.74,2876.76,0,No,0.0,74.74
+CUST-10817,Enterprise,Month-to-month,18,13-24 Months,Credit card (automatic),DSL,80.17,1415.65,0,No,0.0,80.17
+CUST-10818,Starter,One year,12,0-12 Months,Mailed check,Fiber optic,83.75,999.5,1,Yes,83.75,0.0
+CUST-10819,Starter,Month-to-month,6,0-12 Months,Credit card (automatic),No,38.7,238.61,0,No,0.0,38.7
+CUST-10820,Starter,Month-to-month,12,0-12 Months,Electronic check,Fiber optic,67.93,794.89,0,No,0.0,67.93
+CUST-10821,Growth,One year,6,0-12 Months,Electronic check,Fiber optic,83.34,495.85,0,No,0.0,83.34
+CUST-10822,Enterprise,Month-to-month,11,0-12 Months,Mailed check,Fiber optic,134.64,1463.9,0,No,0.0,134.64
+CUST-10823,Starter,One year,43,25-48 Months,Electronic check,DSL,51.41,2226.84,0,No,0.0,51.41
+CUST-10824,Starter,Two year,44,25-48 Months,Electronic check,Fiber optic,64.04,2841.49,0,No,0.0,64.04
+CUST-10825,Starter,Month-to-month,12,0-12 Months,Credit card (automatic),Fiber optic,76.47,925.28,1,Yes,76.47,0.0
+CUST-10826,Growth,One year,30,25-48 Months,Electronic check,DSL,37.7,1092.68,0,No,0.0,37.7
+CUST-10827,Enterprise,Month-to-month,26,25-48 Months,Electronic check,DSL,82.29,2109.43,0,No,0.0,82.29
+CUST-10828,Starter,Two year,43,25-48 Months,Bank transfer (automatic),No,31.69,1382.97,0,No,0.0,31.69
+CUST-10829,Starter,Month-to-month,15,13-24 Months,Mailed check,Fiber optic,73.34,1078.67,0,No,0.0,73.34
+CUST-10830,Growth,One year,52,49+ Months,Bank transfer (automatic),Fiber optic,87.53,4682.37,0,No,0.0,87.53
+CUST-10831,Growth,One year,13,13-24 Months,Mailed check,Fiber optic,100.77,1282.74,0,No,0.0,100.77
+CUST-10832,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,65.37,194.11,0,No,0.0,65.37
+CUST-10833,Starter,One year,28,25-48 Months,Electronic check,Fiber optic,69.45,1921.19,0,No,0.0,69.45
+CUST-10834,Starter,One year,21,13-24 Months,Mailed check,DSL,51.83,1071.77,0,No,0.0,51.83
+CUST-10835,Growth,One year,16,13-24 Months,Bank transfer (automatic),Fiber optic,84.85,1381.56,0,No,0.0,84.85
+CUST-10836,Growth,One year,11,0-12 Months,Credit card (automatic),Fiber optic,89.21,944.43,0,No,0.0,89.21
+CUST-10837,Growth,Two year,65,49+ Months,Mailed check,DSL,51.99,3363.85,0,No,0.0,51.99
+CUST-10838,Growth,Month-to-month,17,13-24 Months,Bank transfer (automatic),No,36.04,612.37,0,No,0.0,36.04
+CUST-10839,Starter,Month-to-month,19,13-24 Months,Electronic check,DSL,52.58,1017.1,0,No,0.0,52.58
+CUST-10840,Starter,Month-to-month,4,0-12 Months,Electronic check,Fiber optic,87.22,348.44,1,Yes,87.22,0.0
+CUST-10841,Starter,One year,23,13-24 Months,Electronic check,Fiber optic,83.9,1981.42,0,No,0.0,83.9
+CUST-10842,Enterprise,Month-to-month,17,13-24 Months,Bank transfer (automatic),Fiber optic,109.96,1906.28,0,No,0.0,109.96
+CUST-10843,Growth,Month-to-month,15,13-24 Months,Electronic check,Fiber optic,78.26,1147.96,1,Yes,78.26,0.0
+CUST-10844,Starter,Month-to-month,19,13-24 Months,Bank transfer (automatic),No,28.68,555.16,0,No,0.0,28.68
+CUST-10845,Starter,Two year,52,49+ Months,Electronic check,Fiber optic,78.86,4210.12,0,No,0.0,78.86
+CUST-10846,Growth,Month-to-month,12,0-12 Months,Credit card (automatic),Fiber optic,90.42,1053.11,1,Yes,90.42,0.0
+CUST-10847,Growth,One year,45,25-48 Months,Credit card (automatic),Fiber optic,101.96,4582.77,1,Yes,101.96,0.0
+CUST-10848,Growth,Month-to-month,8,0-12 Months,Electronic check,DSL,57.17,444.8,0,No,0.0,57.17
+CUST-10849,Starter,Two year,16,13-24 Months,Electronic check,DSL,66.84,1071.54,0,No,0.0,66.84
+CUST-10850,Enterprise,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,121.72,2913.65,1,Yes,121.72,0.0
+CUST-10851,Growth,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,71.15,71.77,1,Yes,71.15,0.0
+CUST-10852,Growth,Two year,29,25-48 Months,Electronic check,Fiber optic,82.68,2358.36,0,No,0.0,82.68
+CUST-10853,Growth,Two year,18,13-24 Months,Bank transfer (automatic),Fiber optic,71.23,1278.27,0,No,0.0,71.23
+CUST-10854,Enterprise,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,118.25,788.08,1,Yes,118.25,0.0
+CUST-10855,Enterprise,Month-to-month,11,0-12 Months,Credit card (automatic),DSL,81.06,896.68,1,Yes,81.06,0.0
+CUST-10856,Growth,One year,12,0-12 Months,Mailed check,No,26.92,319.71,0,No,0.0,26.92
+CUST-10857,Starter,Two year,40,25-48 Months,Mailed check,Fiber optic,93.15,3726.07,0,No,0.0,93.15
+CUST-10858,Starter,Month-to-month,26,25-48 Months,Credit card (automatic),Fiber optic,73.82,1871.82,0,No,0.0,73.82
+CUST-10859,Growth,Month-to-month,4,0-12 Months,Electronic check,DSL,59.97,230.68,1,Yes,59.97,0.0
+CUST-10860,Growth,One year,52,49+ Months,Credit card (automatic),Fiber optic,96.99,4966.99,0,No,0.0,96.99
+CUST-10861,Starter,One year,26,25-48 Months,Electronic check,DSL,43.42,1157.73,0,No,0.0,43.42
+CUST-10862,Starter,One year,35,25-48 Months,Mailed check,Fiber optic,80.96,2743.56,0,No,0.0,80.96
+CUST-10863,Enterprise,One year,28,25-48 Months,Credit card (automatic),Fiber optic,118.35,3327.28,0,No,0.0,118.35
+CUST-10864,Enterprise,Month-to-month,9,0-12 Months,Bank transfer (automatic),No,52.01,446.55,0,No,0.0,52.01
+CUST-10865,Enterprise,Two year,18,13-24 Months,Bank transfer (automatic),DSL,91.85,1665.61,0,No,0.0,91.85
+CUST-10866,Starter,Two year,48,25-48 Months,Electronic check,Fiber optic,92.77,4315.25,0,No,0.0,92.77
+CUST-10867,Growth,One year,51,49+ Months,Mailed check,DSL,64.07,3222.22,0,No,0.0,64.07
+CUST-10868,Growth,Month-to-month,15,13-24 Months,Mailed check,Fiber optic,69.8,1025.45,1,Yes,69.8,0.0
+CUST-10869,Starter,Month-to-month,17,13-24 Months,Bank transfer (automatic),Fiber optic,71.5,1165.7,1,Yes,71.5,0.0
+CUST-10870,Starter,One year,38,25-48 Months,Mailed check,Fiber optic,89.25,3315.69,0,No,0.0,89.25
+CUST-10871,Enterprise,Month-to-month,11,0-12 Months,Electronic check,DSL,65.27,702.18,1,Yes,65.27,0.0
+CUST-10872,Starter,Two year,19,13-24 Months,Electronic check,DSL,50.9,959.14,0,No,0.0,50.9
+CUST-10873,Growth,Month-to-month,14,13-24 Months,Electronic check,DSL,67.22,967.23,1,Yes,67.22,0.0
+CUST-10874,Growth,One year,49,49+ Months,Mailed check,No,47.96,2320.9,0,No,0.0,47.96
+CUST-10875,Growth,Two year,31,25-48 Months,Electronic check,Fiber optic,86.54,2744.86,0,No,0.0,86.54
+CUST-10876,Starter,Month-to-month,24,13-24 Months,Credit card (automatic),DSL,47.89,1134.33,0,No,0.0,47.89
+CUST-10877,Growth,Month-to-month,24,13-24 Months,Bank transfer (automatic),No,33.5,770.72,0,No,0.0,33.5
+CUST-10878,Starter,One year,18,13-24 Months,Electronic check,DSL,57.33,999.34,0,No,0.0,57.33
+CUST-10879,Growth,One year,34,25-48 Months,Bank transfer (automatic),Fiber optic,90.53,3024.47,0,No,0.0,90.53
+CUST-10880,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,91.97,1885.07,1,Yes,91.97,0.0
+CUST-10881,Growth,One year,30,25-48 Months,Electronic check,No,26.41,807.56,0,No,0.0,26.41
+CUST-10882,Growth,Two year,54,49+ Months,Electronic check,Fiber optic,93.14,5051.15,0,No,0.0,93.14
+CUST-10883,Starter,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,86.23,2147.7,0,No,0.0,86.23
+CUST-10884,Starter,Month-to-month,17,13-24 Months,Electronic check,No,20.2,339.73,1,Yes,20.2,0.0
+CUST-10885,Growth,Month-to-month,23,13-24 Months,Credit card (automatic),DSL,71.98,1625.38,0,No,0.0,71.98
+CUST-10886,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),No,25.42,558.67,1,Yes,25.42,0.0
+CUST-10887,Starter,Month-to-month,22,13-24 Months,Electronic check,No,31.49,665.05,1,Yes,31.49,0.0
+CUST-10888,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),No,25.84,597.22,1,Yes,25.84,0.0
+CUST-10889,Enterprise,One year,17,13-24 Months,Electronic check,DSL,83.58,1384.27,1,Yes,83.58,0.0
+CUST-10890,Growth,Month-to-month,1,0-12 Months,Bank transfer (automatic),DSL,57.99,55.88,1,Yes,57.99,0.0
+CUST-10891,Starter,Two year,21,13-24 Months,Bank transfer (automatic),Fiber optic,76.01,1602.86,0,No,0.0,76.01
+CUST-10892,Enterprise,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,119.63,797.2,1,Yes,119.63,0.0
+CUST-10893,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,88.04,1610.56,0,No,0.0,88.04
+CUST-10894,Starter,One year,31,25-48 Months,Bank transfer (automatic),No,18.0,570.39,0,No,0.0,18.0
+CUST-10895,Starter,Two year,40,25-48 Months,Credit card (automatic),Fiber optic,83.72,3448.61,0,No,0.0,83.72
+CUST-10896,Starter,Month-to-month,1,0-12 Months,Electronic check,DSL,31.45,31.1,1,Yes,31.45,0.0
+CUST-10897,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,76.55,1439.37,0,No,0.0,76.55
+CUST-10898,Growth,Month-to-month,10,0-12 Months,Electronic check,DSL,73.13,739.98,1,Yes,73.13,0.0
+CUST-10899,Starter,Month-to-month,21,13-24 Months,Bank transfer (automatic),DSL,52.81,1056.77,0,No,0.0,52.81
+CUST-10900,Growth,Month-to-month,4,0-12 Months,Bank transfer (automatic),DSL,65.12,256.35,1,Yes,65.12,0.0
+CUST-10901,Starter,Month-to-month,8,0-12 Months,Credit card (automatic),No,18.0,137.95,0,No,0.0,18.0
+CUST-10902,Starter,Month-to-month,2,0-12 Months,Bank transfer (automatic),Fiber optic,78.27,153.73,0,No,0.0,78.27
+CUST-10903,Starter,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,85.21,701.25,0,No,0.0,85.21
+CUST-10904,Growth,Two year,68,49+ Months,Credit card (automatic),Fiber optic,96.42,6624.03,0,No,0.0,96.42
+CUST-10905,Growth,One year,30,25-48 Months,Electronic check,Fiber optic,101.14,3121.6,0,No,0.0,101.14
+CUST-10906,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),No,22.0,266.56,0,No,0.0,22.0
+CUST-10907,Starter,Month-to-month,8,0-12 Months,Electronic check,No,22.43,179.2,0,No,0.0,22.43
+CUST-10908,Starter,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,69.34,560.45,1,Yes,69.34,0.0
+CUST-10909,Growth,Month-to-month,19,13-24 Months,Credit card (automatic),No,32.06,610.8,0,No,0.0,32.06
+CUST-10910,Starter,One year,55,49+ Months,Bank transfer (automatic),Fiber optic,70.02,3801.52,0,No,0.0,70.02
+CUST-10911,Growth,Two year,57,49+ Months,Credit card (automatic),Fiber optic,74.45,4130.78,0,No,0.0,74.45
+CUST-10912,Starter,Two year,56,49+ Months,Mailed check,No,18.0,999.55,0,No,0.0,18.0
+CUST-10913,Starter,Two year,40,25-48 Months,Bank transfer (automatic),Fiber optic,96.33,3740.22,0,No,0.0,96.33
+CUST-10914,Growth,Two year,18,13-24 Months,Mailed check,Fiber optic,89.43,1591.93,0,No,0.0,89.43
+CUST-10915,Starter,Two year,56,49+ Months,Electronic check,DSL,56.09,3020.71,0,No,0.0,56.09
+CUST-10916,Starter,Month-to-month,22,13-24 Months,Electronic check,Fiber optic,77.12,1688.55,1,Yes,77.12,0.0
+CUST-10917,Enterprise,Month-to-month,14,13-24 Months,Bank transfer (automatic),Fiber optic,90.99,1235.16,0,No,0.0,90.99
+CUST-10918,Starter,Month-to-month,3,0-12 Months,Electronic check,Fiber optic,90.89,265.44,0,No,0.0,90.89
+CUST-10919,Starter,One year,41,25-48 Months,Credit card (automatic),Fiber optic,61.36,2490.41,0,No,0.0,61.36
+CUST-10920,Starter,Month-to-month,25,25-48 Months,Electronic check,DSL,48.73,1173.18,0,No,0.0,48.73
+CUST-10921,Starter,Two year,25,25-48 Months,Electronic check,No,23.48,602.84,0,No,0.0,23.48
+CUST-10922,Growth,One year,13,13-24 Months,Credit card (automatic),Fiber optic,94.19,1207.03,1,Yes,94.19,0.0
+CUST-10923,Starter,Month-to-month,20,13-24 Months,Electronic check,No,18.0,352.15,0,No,0.0,18.0
+CUST-10924,Enterprise,Month-to-month,9,0-12 Months,Credit card (automatic),DSL,62.54,536.03,1,Yes,62.54,0.0
+CUST-10925,Growth,Month-to-month,20,13-24 Months,Bank transfer (automatic),Fiber optic,84.39,1717.27,0,No,0.0,84.39
+CUST-10926,Enterprise,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,100.89,1917.04,0,No,0.0,100.89
+CUST-10927,Growth,Two year,28,25-48 Months,Bank transfer (automatic),No,26.66,734.02,0,No,0.0,26.66
+CUST-10928,Enterprise,One year,8,0-12 Months,Bank transfer (automatic),DSL,89.22,692.09,0,No,0.0,89.22
+CUST-10929,Growth,One year,33,25-48 Months,Bank transfer (automatic),No,22.47,748.64,0,No,0.0,22.47
+CUST-10930,Starter,Month-to-month,12,0-12 Months,Credit card (automatic),Fiber optic,84.86,1044.43,0,No,0.0,84.86
+CUST-10931,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,83.5,1964.85,1,Yes,83.5,0.0
+CUST-10932,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,101.12,971.55,1,Yes,101.12,0.0
+CUST-10933,Starter,One year,18,13-24 Months,Electronic check,DSL,52.74,910.15,1,Yes,52.74,0.0
+CUST-10934,Growth,One year,49,49+ Months,Bank transfer (automatic),Fiber optic,99.52,4635.14,0,No,0.0,99.52
+CUST-10935,Starter,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,52.36,1057.17,1,Yes,52.36,0.0
+CUST-10936,Growth,Two year,49,49+ Months,Bank transfer (automatic),Fiber optic,96.13,4844.67,0,No,0.0,96.13
+CUST-10937,Starter,Month-to-month,26,25-48 Months,Bank transfer (automatic),Fiber optic,67.72,1812.53,0,No,0.0,67.72
+CUST-10938,Enterprise,Two year,59,49+ Months,Mailed check,Fiber optic,82.94,4955.78,1,Yes,82.94,0.0
+CUST-10939,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),DSL,57.59,1330.99,0,No,0.0,57.59
+CUST-10940,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),DSL,58.1,1314.27,1,Yes,58.1,0.0
+CUST-10941,Growth,Two year,36,25-48 Months,Electronic check,DSL,68.52,2408.07,0,No,0.0,68.52
+CUST-10942,Growth,Month-to-month,2,0-12 Months,Electronic check,DSL,59.01,115.27,1,Yes,59.01,0.0
+CUST-10943,Growth,Month-to-month,17,13-24 Months,Bank transfer (automatic),Fiber optic,106.15,1813.55,1,Yes,106.15,0.0
+CUST-10944,Enterprise,Month-to-month,21,13-24 Months,Mailed check,DSL,75.63,1515.05,0,No,0.0,75.63
+CUST-10945,Starter,Month-to-month,27,25-48 Months,Bank transfer (automatic),No,28.0,768.14,0,No,0.0,28.0
+CUST-10946,Growth,One year,40,25-48 Months,Electronic check,DSL,69.65,2868.98,0,No,0.0,69.65
+CUST-10947,Starter,Two year,46,25-48 Months,Mailed check,DSL,70.33,3274.02,0,No,0.0,70.33
+CUST-10948,Growth,Two year,47,25-48 Months,Bank transfer (automatic),No,30.99,1474.79,0,No,0.0,30.99
+CUST-10949,Starter,Month-to-month,4,0-12 Months,Bank transfer (automatic),DSL,47.79,187.57,0,No,0.0,47.79
+CUST-10950,Starter,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,67.77,64.74,1,Yes,67.77,0.0
+CUST-10951,Growth,Month-to-month,2,0-12 Months,Bank transfer (automatic),No,48.75,98.81,1,Yes,48.75,0.0
+CUST-10952,Growth,Month-to-month,25,25-48 Months,Bank transfer (automatic),No,38.0,947.88,0,No,0.0,38.0
+CUST-10953,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),Fiber optic,86.3,1941.79,0,No,0.0,86.3
+CUST-10954,Enterprise,Two year,27,25-48 Months,Bank transfer (automatic),DSL,109.61,2838.95,0,No,0.0,109.61
+CUST-10955,Growth,Two year,37,25-48 Months,Bank transfer (automatic),Fiber optic,95.09,3428.3,0,No,0.0,95.09
+CUST-10956,Starter,One year,30,25-48 Months,Bank transfer (automatic),No,18.0,528.58,0,No,0.0,18.0
+CUST-10957,Growth,Month-to-month,7,0-12 Months,Electronic check,No,32.14,226.03,1,Yes,32.14,0.0
+CUST-10958,Starter,Month-to-month,12,0-12 Months,Electronic check,DSL,44.74,543.87,0,No,0.0,44.74
+CUST-10959,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,78.24,803.43,1,Yes,78.24,0.0
+CUST-10960,Growth,Month-to-month,19,13-24 Months,Credit card (automatic),DSL,60.18,1113.27,0,No,0.0,60.18
+CUST-10961,Starter,Month-to-month,21,13-24 Months,Bank transfer (automatic),DSL,48.42,1006.13,0,No,0.0,48.42
+CUST-10962,Starter,Month-to-month,3,0-12 Months,Electronic check,Fiber optic,68.76,196.44,1,Yes,68.76,0.0
+CUST-10963,Growth,Month-to-month,13,13-24 Months,Bank transfer (automatic),DSL,79.13,998.08,0,No,0.0,79.13
+CUST-10964,Starter,Two year,72,49+ Months,Electronic check,Fiber optic,84.84,5985.82,0,No,0.0,84.84
+CUST-10965,Growth,Month-to-month,24,13-24 Months,Bank transfer (automatic),DSL,61.86,1480.94,0,No,0.0,61.86
+CUST-10966,Growth,Two year,60,49+ Months,Credit card (automatic),Fiber optic,99.2,5878.6,0,No,0.0,99.2
+CUST-10967,Starter,Month-to-month,20,13-24 Months,Bank transfer (automatic),DSL,58.48,1145.22,0,No,0.0,58.48
+CUST-10968,Growth,One year,6,0-12 Months,Bank transfer (automatic),Fiber optic,94.62,567.68,0,No,0.0,94.62
+CUST-10969,Starter,Month-to-month,27,25-48 Months,Electronic check,DSL,60.51,1660.38,1,Yes,60.51,0.0
+CUST-10970,Growth,Month-to-month,20,13-24 Months,Mailed check,No,35.27,683.77,1,Yes,35.27,0.0
+CUST-10971,Starter,Month-to-month,24,13-24 Months,Credit card (automatic),DSL,60.37,1416.18,1,Yes,60.37,0.0
+CUST-10972,Enterprise,Month-to-month,25,25-48 Months,Bank transfer (automatic),Fiber optic,115.15,2897.16,0,No,0.0,115.15
+CUST-10973,Starter,Two year,27,25-48 Months,Mailed check,DSL,55.55,1518.2,0,No,0.0,55.55
+CUST-10974,Growth,Month-to-month,1,0-12 Months,Mailed check,DSL,61.91,62.9,0,No,0.0,61.91
+CUST-10975,Starter,One year,38,25-48 Months,Electronic check,DSL,68.54,2517.91,0,No,0.0,68.54
+CUST-10976,Starter,Month-to-month,13,13-24 Months,Electronic check,DSL,49.46,638.57,0,No,0.0,49.46
+CUST-10977,Starter,Month-to-month,1,0-12 Months,Electronic check,DSL,57.72,58.99,1,Yes,57.72,0.0
+CUST-10978,Growth,Month-to-month,8,0-12 Months,Mailed check,Fiber optic,95.93,753.13,0,No,0.0,95.93
+CUST-10979,Enterprise,Month-to-month,27,25-48 Months,Credit card (automatic),Fiber optic,102.21,2716.59,0,No,0.0,102.21
+CUST-10980,Starter,Two year,34,25-48 Months,Mailed check,DSL,46.33,1620.56,0,No,0.0,46.33
+CUST-10981,Starter,Two year,27,25-48 Months,Electronic check,Fiber optic,78.64,2036.32,0,No,0.0,78.64
+CUST-10982,Starter,One year,38,25-48 Months,Electronic check,Fiber optic,77.32,2957.11,0,No,0.0,77.32
+CUST-10983,Starter,Month-to-month,18,13-24 Months,Electronic check,DSL,40.15,735.72,0,No,0.0,40.15
+CUST-10984,Enterprise,Month-to-month,9,0-12 Months,Credit card (automatic),Fiber optic,101.81,881.53,1,Yes,101.81,0.0
+CUST-10985,Enterprise,Two year,63,49+ Months,Mailed check,DSL,82.53,5236.6,0,No,0.0,82.53
+CUST-10986,Enterprise,Month-to-month,16,13-24 Months,Credit card (automatic),DSL,92.03,1454.19,1,Yes,92.03,0.0
+CUST-10987,Starter,Month-to-month,5,0-12 Months,Credit card (automatic),Fiber optic,87.27,444.31,1,Yes,87.27,0.0
+CUST-10988,Starter,Month-to-month,9,0-12 Months,Electronic check,No,18.0,165.66,0,No,0.0,18.0
+CUST-10989,Growth,One year,48,25-48 Months,Bank transfer (automatic),No,40.09,1962.42,0,No,0.0,40.09
+CUST-10990,Starter,One year,10,0-12 Months,Credit card (automatic),No,18.7,178.61,1,Yes,18.7,0.0
+CUST-10991,Growth,One year,6,0-12 Months,Mailed check,Fiber optic,96.3,583.89,0,No,0.0,96.3
+CUST-10992,Starter,One year,38,25-48 Months,Electronic check,DSL,53.87,2095.62,0,No,0.0,53.87
+CUST-10993,Starter,Month-to-month,12,0-12 Months,Credit card (automatic),DSL,52.17,625.86,0,No,0.0,52.17
+CUST-10994,Enterprise,Two year,27,25-48 Months,Credit card (automatic),DSL,79.03,2129.69,0,No,0.0,79.03
+CUST-10995,Starter,Month-to-month,13,13-24 Months,Bank transfer (automatic),DSL,53.79,666.82,1,Yes,53.79,0.0
+CUST-10996,Enterprise,One year,15,13-24 Months,Bank transfer (automatic),DSL,92.77,1417.27,0,No,0.0,92.77
+CUST-10997,Starter,Month-to-month,11,0-12 Months,Electronic check,Fiber optic,81.81,858.26,1,Yes,81.81,0.0
+CUST-10998,Starter,Two year,26,25-48 Months,Credit card (automatic),DSL,64.31,1630.39,0,No,0.0,64.31
+CUST-10999,Starter,Month-to-month,16,13-24 Months,Mailed check,DSL,62.93,1031.11,0,No,0.0,62.93
+CUST-11000,Starter,Month-to-month,19,13-24 Months,Electronic check,Fiber optic,88.34,1722.07,1,Yes,88.34,0.0
+CUST-11001,Growth,Month-to-month,25,25-48 Months,Bank transfer (automatic),Fiber optic,75.03,1930.81,0,No,0.0,75.03
+CUST-11002,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),No,34.61,68.4,1,Yes,34.61,0.0
+CUST-11003,Growth,Month-to-month,9,0-12 Months,Credit card (automatic),DSL,59.65,517.63,1,Yes,59.65,0.0
+CUST-11004,Enterprise,One year,19,13-24 Months,Electronic check,Fiber optic,114.8,2157.28,0,No,0.0,114.8
+CUST-11005,Starter,Month-to-month,16,13-24 Months,Electronic check,DSL,44.76,686.21,0,No,0.0,44.76
+CUST-11006,Starter,Two year,44,25-48 Months,Credit card (automatic),Fiber optic,70.74,3174.2,0,No,0.0,70.74
+CUST-11007,Starter,Month-to-month,24,13-24 Months,Credit card (automatic),DSL,72.78,1737.71,1,Yes,72.78,0.0
+CUST-11008,Growth,One year,51,49+ Months,Bank transfer (automatic),DSL,54.91,2751.01,1,Yes,54.91,0.0
+CUST-11009,Growth,Month-to-month,21,13-24 Months,Bank transfer (automatic),Fiber optic,102.89,2066.4,1,Yes,102.89,0.0
+CUST-11010,Starter,One year,15,13-24 Months,Mailed check,DSL,55.12,812.26,0,No,0.0,55.12
+CUST-11011,Growth,One year,8,0-12 Months,Mailed check,DSL,60.01,489.34,0,No,0.0,60.01
+CUST-11012,Starter,Month-to-month,25,25-48 Months,Electronic check,No,23.57,592.95,0,No,0.0,23.57
+CUST-11013,Starter,Two year,69,49+ Months,Electronic check,DSL,41.64,2748.45,0,No,0.0,41.64
+CUST-11014,Starter,Month-to-month,7,0-12 Months,Electronic check,Fiber optic,81.87,551.77,1,Yes,81.87,0.0
+CUST-11015,Enterprise,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,97.71,191.78,1,Yes,97.71,0.0
+CUST-11016,Starter,One year,40,25-48 Months,Electronic check,DSL,50.24,1925.42,0,No,0.0,50.24
+CUST-11017,Starter,Two year,47,25-48 Months,Electronic check,Fiber optic,90.79,4372.63,0,No,0.0,90.79
+CUST-11018,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),DSL,56.41,1356.8,0,No,0.0,56.41
+CUST-11019,Growth,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,77.92,1193.84,0,No,0.0,77.92
+CUST-11020,Starter,Two year,58,49+ Months,Electronic check,DSL,62.09,3648.2,0,No,0.0,62.09
+CUST-11021,Starter,One year,45,25-48 Months,Bank transfer (automatic),DSL,53.93,2377.03,0,No,0.0,53.93
+CUST-11022,Starter,Two year,12,0-12 Months,Mailed check,DSL,48.85,568.37,0,No,0.0,48.85
+CUST-11023,Growth,Month-to-month,5,0-12 Months,Bank transfer (automatic),No,41.09,204.55,1,Yes,41.09,0.0
+CUST-11024,Starter,One year,45,25-48 Months,Credit card (automatic),No,22.41,959.11,0,No,0.0,22.41
+CUST-11025,Enterprise,Month-to-month,5,0-12 Months,Electronic check,No,38.93,192.16,1,Yes,38.93,0.0
+CUST-11026,Starter,Two year,24,13-24 Months,Credit card (automatic),Fiber optic,99.55,2431.02,0,No,0.0,99.55
+CUST-11027,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,81.84,1760.31,1,Yes,81.84,0.0
+CUST-11028,Enterprise,One year,16,13-24 Months,Credit card (automatic),Fiber optic,107.23,1676.91,0,No,0.0,107.23
+CUST-11029,Growth,Month-to-month,5,0-12 Months,Bank transfer (automatic),No,30.15,150.96,0,No,0.0,30.15
+CUST-11030,Starter,One year,6,0-12 Months,Bank transfer (automatic),Fiber optic,93.21,541.45,0,No,0.0,93.21
+CUST-11031,Growth,One year,29,25-48 Months,Bank transfer (automatic),Fiber optic,87.01,2510.21,0,No,0.0,87.01
+CUST-11032,Growth,Month-to-month,18,13-24 Months,Bank transfer (automatic),Fiber optic,77.32,1350.46,1,Yes,77.32,0.0
+CUST-11033,Starter,Two year,56,49+ Months,Electronic check,Fiber optic,75.55,4212.64,0,No,0.0,75.55
+CUST-11034,Growth,Month-to-month,25,25-48 Months,Credit card (automatic),DSL,76.6,1845.56,1,Yes,76.6,0.0
+CUST-11035,Growth,One year,38,25-48 Months,Bank transfer (automatic),Fiber optic,99.91,3892.63,1,Yes,99.91,0.0
+CUST-11036,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),DSL,51.58,1105.88,0,No,0.0,51.58
+CUST-11037,Growth,Month-to-month,6,0-12 Months,Mailed check,No,47.05,275.79,0,No,0.0,47.05
+CUST-11038,Starter,Month-to-month,10,0-12 Months,Electronic check,Fiber optic,89.11,901.91,1,Yes,89.11,0.0
+CUST-11039,Starter,Month-to-month,9,0-12 Months,Mailed check,No,21.47,185.04,1,Yes,21.47,0.0
+CUST-11040,Enterprise,Month-to-month,2,0-12 Months,Mailed check,Fiber optic,106.42,214.8,0,No,0.0,106.42
+CUST-11041,Growth,One year,54,49+ Months,Mailed check,Fiber optic,95.13,4996.25,0,No,0.0,95.13
+CUST-11042,Growth,One year,18,13-24 Months,Electronic check,DSL,56.1,970.27,1,Yes,56.1,0.0
+CUST-11043,Growth,One year,28,25-48 Months,Electronic check,No,34.04,957.18,0,No,0.0,34.04
+CUST-11044,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,94.93,937.51,1,Yes,94.93,0.0
+CUST-11045,Starter,Month-to-month,2,0-12 Months,Mailed check,DSL,37.97,75.36,0,No,0.0,37.97
+CUST-11046,Enterprise,Month-to-month,25,25-48 Months,Credit card (automatic),DSL,78.2,1938.66,0,No,0.0,78.2
+CUST-11047,Growth,One year,16,13-24 Months,Electronic check,DSL,61.12,933.67,0,No,0.0,61.12
+CUST-11048,Growth,Two year,18,13-24 Months,Electronic check,Fiber optic,101.77,1747.8,0,No,0.0,101.77
+CUST-11049,Starter,Month-to-month,10,0-12 Months,Electronic check,Fiber optic,64.48,643.57,1,Yes,64.48,0.0
+CUST-11050,Starter,One year,13,13-24 Months,Bank transfer (automatic),No,20.38,264.92,0,No,0.0,20.38
+CUST-11051,Starter,Month-to-month,27,25-48 Months,Mailed check,Fiber optic,77.42,1993.71,1,Yes,77.42,0.0
+CUST-11052,Starter,Month-to-month,6,0-12 Months,Bank transfer (automatic),Fiber optic,91.12,535.94,1,Yes,91.12,0.0
+CUST-11053,Starter,Month-to-month,9,0-12 Months,Credit card (automatic),Fiber optic,81.59,733.6,0,No,0.0,81.59
+CUST-11054,Growth,Month-to-month,8,0-12 Months,Electronic check,No,51.06,409.52,1,Yes,51.06,0.0
+CUST-11055,Enterprise,One year,7,0-12 Months,Bank transfer (automatic),No,56.29,400.44,1,Yes,56.29,0.0
+CUST-11056,Starter,Two year,12,0-12 Months,Electronic check,DSL,50.1,591.38,0,No,0.0,50.1
+CUST-11057,Starter,Month-to-month,14,13-24 Months,Electronic check,No,26.28,365.66,0,No,0.0,26.28
+CUST-11058,Growth,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,88.64,618.17,1,Yes,88.64,0.0
+CUST-11059,Starter,One year,10,0-12 Months,Electronic check,No,32.16,313.55,0,No,0.0,32.16
+CUST-11060,Enterprise,Two year,29,25-48 Months,Bank transfer (automatic),No,37.34,1033.38,0,No,0.0,37.34
+CUST-11061,Starter,One year,19,13-24 Months,Bank transfer (automatic),Fiber optic,74.17,1339.24,0,No,0.0,74.17
+CUST-11062,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),DSL,58.33,711.78,1,Yes,58.33,0.0
+CUST-11063,Starter,One year,55,49+ Months,Mailed check,Fiber optic,93.64,4975.19,0,No,0.0,93.64
+CUST-11064,Enterprise,Month-to-month,9,0-12 Months,Bank transfer (automatic),DSL,59.08,531.94,1,Yes,59.08,0.0
+CUST-11065,Starter,Two year,54,49+ Months,Mailed check,No,37.06,1993.56,0,No,0.0,37.06
+CUST-11066,Growth,Month-to-month,21,13-24 Months,Electronic check,DSL,62.67,1292.34,0,No,0.0,62.67
+CUST-11067,Starter,One year,8,0-12 Months,Electronic check,Fiber optic,64.1,521.35,1,Yes,64.1,0.0
+CUST-11068,Starter,Month-to-month,14,13-24 Months,Bank transfer (automatic),No,18.0,253.48,0,No,0.0,18.0
+CUST-11069,Enterprise,Month-to-month,13,13-24 Months,Credit card (automatic),DSL,65.47,810.1,0,No,0.0,65.47
+CUST-11070,Starter,Two year,42,25-48 Months,Electronic check,Fiber optic,81.81,3477.72,0,No,0.0,81.81
+CUST-11071,Starter,One year,14,13-24 Months,Bank transfer (automatic),Fiber optic,81.37,1128.43,0,No,0.0,81.37
+CUST-11072,Growth,Month-to-month,13,13-24 Months,Bank transfer (automatic),Fiber optic,98.02,1245.92,0,No,0.0,98.02
+CUST-11073,Enterprise,Two year,19,13-24 Months,Credit card (automatic),DSL,74.78,1432.4,0,No,0.0,74.78
+CUST-11074,Starter,Two year,69,49+ Months,Bank transfer (automatic),DSL,43.47,3014.08,0,No,0.0,43.47
+CUST-11075,Starter,Month-to-month,16,13-24 Months,Bank transfer (automatic),Fiber optic,78.08,1217.86,1,Yes,78.08,0.0
+CUST-11076,Enterprise,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,108.32,111.42,1,Yes,108.32,0.0
+CUST-11077,Growth,Month-to-month,14,13-24 Months,Credit card (automatic),Fiber optic,94.19,1321.16,0,No,0.0,94.19
+CUST-11078,Enterprise,One year,52,49+ Months,Electronic check,DSL,72.5,3764.2,0,No,0.0,72.5
+CUST-11079,Growth,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,100.56,2017.98,1,Yes,100.56,0.0
+CUST-11080,Growth,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,86.1,669.75,1,Yes,86.1,0.0
+CUST-11081,Starter,Two year,66,49+ Months,Credit card (automatic),DSL,45.74,2975.85,0,No,0.0,45.74
+CUST-11082,Starter,Two year,23,13-24 Months,Electronic check,Fiber optic,76.85,1768.35,0,No,0.0,76.85
+CUST-11083,Growth,Two year,27,25-48 Months,Electronic check,DSL,74.21,1985.68,0,No,0.0,74.21
+CUST-11084,Growth,Two year,21,13-24 Months,Electronic check,Fiber optic,90.74,1926.58,0,No,0.0,90.74
+CUST-11085,Enterprise,One year,52,49+ Months,Mailed check,No,43.4,2191.37,0,No,0.0,43.4
+CUST-11086,Growth,One year,41,25-48 Months,Electronic check,Fiber optic,100.8,4158.31,1,Yes,100.8,0.0
+CUST-11087,Starter,One year,31,25-48 Months,Electronic check,Fiber optic,102.36,3221.8,1,Yes,102.36,0.0
+CUST-11088,Starter,Month-to-month,19,13-24 Months,Mailed check,DSL,55.99,1075.73,0,No,0.0,55.99
+CUST-11089,Growth,Month-to-month,7,0-12 Months,Mailed check,DSL,75.72,536.22,0,No,0.0,75.72
+CUST-11090,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),DSL,63.84,130.37,1,Yes,63.84,0.0
+CUST-11091,Growth,One year,48,25-48 Months,Credit card (automatic),Fiber optic,86.25,3960.88,0,No,0.0,86.25
+CUST-11092,Growth,Month-to-month,27,25-48 Months,Bank transfer (automatic),No,34.25,930.09,0,No,0.0,34.25
+CUST-11093,Starter,Month-to-month,1,0-12 Months,Electronic check,DSL,41.82,42.97,1,Yes,41.82,0.0
+CUST-11094,Growth,One year,8,0-12 Months,Electronic check,DSL,62.05,494.36,0,No,0.0,62.05
+CUST-11095,Growth,Month-to-month,16,13-24 Months,Credit card (automatic),DSL,58.05,898.51,0,No,0.0,58.05
+CUST-11096,Enterprise,Month-to-month,2,0-12 Months,Electronic check,Fiber optic,104.17,214.57,1,Yes,104.17,0.0
+CUST-11097,Starter,Two year,56,49+ Months,Mailed check,Fiber optic,74.88,4042.21,0,No,0.0,74.88
+CUST-11098,Growth,Two year,69,49+ Months,Credit card (automatic),Fiber optic,89.27,6017.0,0,No,0.0,89.27
+CUST-11099,Starter,Month-to-month,8,0-12 Months,Credit card (automatic),No,29.06,224.06,0,No,0.0,29.06
+CUST-11100,Growth,Month-to-month,8,0-12 Months,Mailed check,DSL,62.86,496.42,1,Yes,62.86,0.0
+CUST-11101,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),Fiber optic,64.29,1517.52,0,No,0.0,64.29
+CUST-11102,Enterprise,One year,23,13-24 Months,Mailed check,Fiber optic,100.91,2296.09,0,No,0.0,100.91
+CUST-11103,Enterprise,Two year,26,25-48 Months,Bank transfer (automatic),DSL,65.57,1746.14,0,No,0.0,65.57
+CUST-11104,Growth,Month-to-month,3,0-12 Months,Electronic check,No,36.32,107.68,0,No,0.0,36.32
+CUST-11105,Growth,One year,47,25-48 Months,Electronic check,DSL,68.78,3204.12,0,No,0.0,68.78
+CUST-11106,Starter,Month-to-month,25,25-48 Months,Bank transfer (automatic),Fiber optic,84.44,2155.19,0,No,0.0,84.44
+CUST-11107,Growth,Month-to-month,3,0-12 Months,Electronic check,Fiber optic,84.52,257.47,0,No,0.0,84.52
+CUST-11108,Starter,Two year,60,49+ Months,Bank transfer (automatic),No,26.35,1532.27,0,No,0.0,26.35
+CUST-11109,Growth,Month-to-month,5,0-12 Months,Mailed check,Fiber optic,87.53,416.22,1,Yes,87.53,0.0
+CUST-11110,Starter,Month-to-month,4,0-12 Months,Credit card (automatic),DSL,43.19,172.82,1,Yes,43.19,0.0
+CUST-11111,Growth,Month-to-month,11,0-12 Months,Credit card (automatic),No,41.05,459.49,1,Yes,41.05,0.0
+CUST-11112,Starter,One year,27,25-48 Months,Mailed check,Fiber optic,89.77,2409.8,0,No,0.0,89.77
+CUST-11113,Growth,Two year,64,49+ Months,Credit card (automatic),Fiber optic,101.01,6250.62,0,No,0.0,101.01
+CUST-11114,Growth,Two year,54,49+ Months,Electronic check,Fiber optic,86.22,4699.22,0,No,0.0,86.22
+CUST-11115,Starter,Month-to-month,4,0-12 Months,Mailed check,DSL,65.2,261.73,0,No,0.0,65.2
+CUST-11116,Starter,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,77.31,1231.03,1,Yes,77.31,0.0
+CUST-11117,Growth,One year,49,49+ Months,Credit card (automatic),No,40.21,2007.86,0,No,0.0,40.21
+CUST-11118,Growth,Month-to-month,18,13-24 Months,Credit card (automatic),DSL,59.15,1078.26,1,Yes,59.15,0.0
+CUST-11119,Starter,Two year,26,25-48 Months,Credit card (automatic),Fiber optic,79.87,2083.76,0,No,0.0,79.87
+CUST-11120,Starter,One year,12,0-12 Months,Credit card (automatic),No,18.0,216.69,0,No,0.0,18.0
+CUST-11121,Starter,Month-to-month,13,13-24 Months,Credit card (automatic),No,21.13,275.51,0,No,0.0,21.13
+CUST-11122,Growth,Two year,40,25-48 Months,Electronic check,No,34.87,1383.66,0,No,0.0,34.87
+CUST-11123,Growth,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,88.1,869.65,1,Yes,88.1,0.0
+CUST-11124,Starter,Month-to-month,3,0-12 Months,Bank transfer (automatic),No,40.68,122.87,1,Yes,40.68,0.0
+CUST-11125,Growth,One year,11,0-12 Months,Mailed check,DSL,52.96,581.88,1,Yes,52.96,0.0
+CUST-11126,Growth,Month-to-month,15,13-24 Months,Bank transfer (automatic),Fiber optic,86.65,1285.71,0,No,0.0,86.65
+CUST-11127,Growth,One year,53,49+ Months,Mailed check,Fiber optic,83.4,4243.98,1,Yes,83.4,0.0
+CUST-11128,Starter,One year,35,25-48 Months,Electronic check,No,18.64,656.42,0,No,0.0,18.64
+CUST-11129,Starter,Two year,38,25-48 Months,Electronic check,No,33.8,1286.56,0,No,0.0,33.8
+CUST-11130,Starter,Two year,68,49+ Months,Electronic check,Fiber optic,96.04,6382.99,0,No,0.0,96.04
+CUST-11131,Starter,Month-to-month,19,13-24 Months,Mailed check,Fiber optic,75.34,1400.69,0,No,0.0,75.34
+CUST-11132,Starter,Month-to-month,20,13-24 Months,Credit card (automatic),Fiber optic,75.13,1457.13,0,No,0.0,75.13
+CUST-11133,Starter,One year,34,25-48 Months,Bank transfer (automatic),Fiber optic,71.01,2479.41,0,No,0.0,71.01
+CUST-11134,Starter,Two year,58,49+ Months,Bank transfer (automatic),Fiber optic,94.41,5578.81,0,No,0.0,94.41
+CUST-11135,Growth,Month-to-month,14,13-24 Months,Mailed check,DSL,74.65,1039.75,0,No,0.0,74.65
+CUST-11136,Starter,Month-to-month,17,13-24 Months,Mailed check,Fiber optic,80.99,1352.23,1,Yes,80.99,0.0
+CUST-11137,Growth,Month-to-month,17,13-24 Months,Electronic check,No,20.74,355.73,0,No,0.0,20.74
+CUST-11138,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,69.59,1450.02,0,No,0.0,69.59
+CUST-11139,Growth,One year,50,49+ Months,Electronic check,No,35.62,1830.99,1,Yes,35.62,0.0
+CUST-11140,Starter,Month-to-month,8,0-12 Months,Bank transfer (automatic),Fiber optic,87.22,665.95,1,Yes,87.22,0.0
+CUST-11141,Growth,One year,40,25-48 Months,Bank transfer (automatic),Fiber optic,72.37,2758.0,0,No,0.0,72.37
+CUST-11142,Growth,Two year,13,13-24 Months,Bank transfer (automatic),DSL,60.95,788.78,0,No,0.0,60.95
+CUST-11143,Starter,Two year,44,25-48 Months,Credit card (automatic),Fiber optic,97.37,4139.74,0,No,0.0,97.37
+CUST-11144,Growth,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,89.93,2244.53,1,Yes,89.93,0.0
+CUST-11145,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),DSL,68.15,1242.05,1,Yes,68.15,0.0
+CUST-11146,Growth,One year,19,13-24 Months,Bank transfer (automatic),DSL,70.17,1281.3,0,No,0.0,70.17
+CUST-11147,Starter,Two year,48,25-48 Months,Credit card (automatic),Fiber optic,71.7,3390.83,0,No,0.0,71.7
+CUST-11148,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,79.22,796.23,0,No,0.0,79.22
+CUST-11149,Starter,Two year,38,25-48 Months,Credit card (automatic),Fiber optic,80.78,3120.93,0,No,0.0,80.78
+CUST-11150,Enterprise,Month-to-month,7,0-12 Months,Credit card (automatic),DSL,70.95,491.54,1,Yes,70.95,0.0
+CUST-11151,Starter,Two year,50,49+ Months,Mailed check,Fiber optic,72.79,3517.55,0,No,0.0,72.79
+CUST-11152,Growth,Month-to-month,6,0-12 Months,Credit card (automatic),Fiber optic,106.31,635.86,0,No,0.0,106.31
+CUST-11153,Starter,Month-to-month,12,0-12 Months,Bank transfer (automatic),Fiber optic,72.72,860.74,1,Yes,72.72,0.0
+CUST-11154,Starter,Month-to-month,26,25-48 Months,Mailed check,Fiber optic,92.25,2426.69,0,No,0.0,92.25
+CUST-11155,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),DSL,49.85,1041.04,1,Yes,49.85,0.0
+CUST-11156,Enterprise,Month-to-month,12,0-12 Months,Mailed check,No,49.76,580.61,0,No,0.0,49.76
+CUST-11157,Growth,Month-to-month,27,25-48 Months,Bank transfer (automatic),DSL,69.34,1891.56,0,No,0.0,69.34
+CUST-11158,Starter,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,76.31,75.66,1,Yes,76.31,0.0
+CUST-11159,Growth,One year,53,49+ Months,Electronic check,DSL,69.4,3546.53,0,No,0.0,69.4
+CUST-11160,Starter,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,62.56,622.5,0,No,0.0,62.56
+CUST-11161,Starter,One year,47,25-48 Months,Mailed check,DSL,58.18,2805.19,0,No,0.0,58.18
+CUST-11162,Growth,Two year,69,49+ Months,Mailed check,No,18.0,1250.0,0,No,0.0,18.0
+CUST-11163,Starter,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,79.84,1321.86,1,Yes,79.84,0.0
+CUST-11164,Starter,Month-to-month,17,13-24 Months,Mailed check,Fiber optic,90.12,1542.56,0,No,0.0,90.12
+CUST-11165,Growth,Two year,57,49+ Months,Credit card (automatic),DSL,69.91,3875.72,0,No,0.0,69.91
+CUST-11166,Starter,Two year,26,25-48 Months,Credit card (automatic),DSL,41.67,1076.29,0,No,0.0,41.67
+CUST-11167,Enterprise,Month-to-month,5,0-12 Months,Electronic check,Fiber optic,96.89,480.64,0,No,0.0,96.89
+CUST-11168,Growth,Two year,32,25-48 Months,Bank transfer (automatic),Fiber optic,85.46,2652.11,0,No,0.0,85.46
+CUST-11169,Growth,Month-to-month,13,13-24 Months,Mailed check,Fiber optic,93.77,1191.99,1,Yes,93.77,0.0
+CUST-11170,Growth,Month-to-month,21,13-24 Months,Bank transfer (automatic),No,18.0,387.59,0,No,0.0,18.0
+CUST-11171,Enterprise,One year,18,13-24 Months,Mailed check,Fiber optic,107.87,1883.5,0,No,0.0,107.87
+CUST-11172,Starter,Month-to-month,16,13-24 Months,Mailed check,No,26.96,437.43,0,No,0.0,26.96
+CUST-11173,Growth,One year,6,0-12 Months,Mailed check,DSL,61.31,369.11,0,No,0.0,61.31
+CUST-11174,Growth,Month-to-month,1,0-12 Months,Bank transfer (automatic),No,38.99,38.7,0,No,0.0,38.99
+CUST-11175,Enterprise,One year,54,49+ Months,Mailed check,Fiber optic,110.13,5715.09,0,No,0.0,110.13
+CUST-11176,Starter,Month-to-month,23,13-24 Months,Mailed check,Fiber optic,76.85,1708.1,0,No,0.0,76.85
+CUST-11177,Growth,Month-to-month,24,13-24 Months,Credit card (automatic),No,18.0,416.59,0,No,0.0,18.0
+CUST-11178,Growth,Month-to-month,9,0-12 Months,Bank transfer (automatic),Fiber optic,93.27,836.86,1,Yes,93.27,0.0
+CUST-11179,Starter,Month-to-month,14,13-24 Months,Mailed check,No,18.0,259.02,0,No,0.0,18.0
+CUST-11180,Enterprise,One year,39,25-48 Months,Credit card (automatic),Fiber optic,102.51,4078.56,0,No,0.0,102.51
+CUST-11181,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),DSL,58.55,390.19,1,Yes,58.55,0.0
+CUST-11182,Starter,Month-to-month,21,13-24 Months,Electronic check,Fiber optic,95.46,1948.33,0,No,0.0,95.46
+CUST-11183,Growth,Month-to-month,19,13-24 Months,Bank transfer (automatic),Fiber optic,91.64,1676.01,0,No,0.0,91.64
+CUST-11184,Starter,Month-to-month,11,0-12 Months,Electronic check,No,29.26,330.89,1,Yes,29.26,0.0
+CUST-11185,Starter,Two year,38,25-48 Months,Bank transfer (automatic),No,18.0,662.69,0,No,0.0,18.0
+CUST-11186,Starter,Month-to-month,9,0-12 Months,Electronic check,DSL,56.33,489.79,1,Yes,56.33,0.0
+CUST-11187,Starter,Two year,61,49+ Months,Bank transfer (automatic),DSL,53.43,3258.15,0,No,0.0,53.43
+CUST-11188,Growth,Month-to-month,27,25-48 Months,Electronic check,DSL,75.68,2032.11,0,No,0.0,75.68
+CUST-11189,Enterprise,One year,55,49+ Months,Mailed check,Fiber optic,102.87,5477.18,0,No,0.0,102.87
+CUST-11190,Growth,Month-to-month,21,13-24 Months,Credit card (automatic),DSL,61.7,1300.4,0,No,0.0,61.7
+CUST-11191,Starter,Month-to-month,10,0-12 Months,Mailed check,Fiber optic,92.06,881.71,0,No,0.0,92.06
+CUST-11192,Growth,Two year,59,49+ Months,Credit card (automatic),Fiber optic,91.13,5116.17,0,No,0.0,91.13
+CUST-11193,Enterprise,Two year,26,25-48 Months,Credit card (automatic),No,39.47,981.68,0,No,0.0,39.47
+CUST-11194,Growth,Two year,66,49+ Months,Credit card (automatic),DSL,88.24,5702.64,0,No,0.0,88.24
+CUST-11195,Starter,Month-to-month,8,0-12 Months,Electronic check,Fiber optic,71.75,590.07,1,Yes,71.75,0.0
+CUST-11196,Starter,Month-to-month,11,0-12 Months,Credit card (automatic),DSL,53.39,583.64,1,Yes,53.39,0.0
+CUST-11197,Enterprise,One year,10,0-12 Months,Electronic check,No,53.29,538.43,1,Yes,53.29,0.0
+CUST-11198,Enterprise,Month-to-month,3,0-12 Months,Mailed check,DSL,82.54,241.61,1,Yes,82.54,0.0
+CUST-11199,Starter,One year,25,25-48 Months,Credit card (automatic),DSL,52.2,1314.85,0,No,0.0,52.2
+CUST-11200,Growth,One year,33,25-48 Months,Bank transfer (automatic),DSL,62.24,2109.98,0,No,0.0,62.24
+CUST-11201,Starter,One year,6,0-12 Months,Bank transfer (automatic),No,21.77,127.83,0,No,0.0,21.77
+CUST-11202,Starter,Two year,63,49+ Months,Mailed check,DSL,43.4,2816.02,0,No,0.0,43.4
+CUST-11203,Growth,One year,11,0-12 Months,Credit card (automatic),Fiber optic,112.43,1238.06,1,Yes,112.43,0.0
+CUST-11204,Growth,Month-to-month,27,25-48 Months,Bank transfer (automatic),Fiber optic,89.91,2451.57,0,No,0.0,89.91
+CUST-11205,Starter,Month-to-month,8,0-12 Months,Mailed check,Fiber optic,87.67,680.44,1,Yes,87.67,0.0
+CUST-11206,Enterprise,One year,24,13-24 Months,Credit card (automatic),DSL,76.82,1846.35,1,Yes,76.82,0.0
+CUST-11207,Growth,Month-to-month,5,0-12 Months,Electronic check,DSL,60.63,300.39,0,No,0.0,60.63
+CUST-11208,Starter,Month-to-month,23,13-24 Months,Electronic check,Fiber optic,77.67,1833.77,1,Yes,77.67,0.0
+CUST-11209,Growth,Month-to-month,20,13-24 Months,Bank transfer (automatic),DSL,49.28,1007.65,0,No,0.0,49.28
+CUST-11210,Growth,One year,9,0-12 Months,Credit card (automatic),Fiber optic,90.47,799.36,0,No,0.0,90.47
+CUST-11211,Growth,Two year,18,13-24 Months,Electronic check,Fiber optic,88.13,1627.19,0,No,0.0,88.13
+CUST-11212,Enterprise,One year,36,25-48 Months,Electronic check,Fiber optic,119.13,4377.82,0,No,0.0,119.13
+CUST-11213,Growth,Month-to-month,24,13-24 Months,Electronic check,DSL,52.63,1259.62,1,Yes,52.63,0.0
+CUST-11214,Starter,Month-to-month,3,0-12 Months,Credit card (automatic),Fiber optic,76.52,219.59,0,No,0.0,76.52
+CUST-11215,Starter,Month-to-month,6,0-12 Months,Electronic check,DSL,45.46,262.63,0,No,0.0,45.46
+CUST-11216,Growth,Month-to-month,15,13-24 Months,Mailed check,Fiber optic,105.7,1515.98,1,Yes,105.7,0.0
+CUST-11217,Enterprise,One year,11,0-12 Months,Credit card (automatic),DSL,71.74,756.5,0,No,0.0,71.74
+CUST-11218,Starter,One year,21,13-24 Months,Electronic check,No,29.34,633.49,0,No,0.0,29.34
+CUST-11219,Starter,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,91.22,88.21,0,No,0.0,91.22
+CUST-11220,Growth,Month-to-month,14,13-24 Months,Mailed check,DSL,62.61,881.16,0,No,0.0,62.61
+CUST-11221,Starter,Month-to-month,20,13-24 Months,Credit card (automatic),DSL,40.92,819.15,1,Yes,40.92,0.0
+CUST-11222,Starter,Two year,37,25-48 Months,Mailed check,DSL,41.04,1519.23,0,No,0.0,41.04
+CUST-11223,Enterprise,One year,18,13-24 Months,Mailed check,DSL,88.17,1533.95,0,No,0.0,88.17
+CUST-11224,Growth,Month-to-month,12,0-12 Months,Electronic check,DSL,52.02,621.96,0,No,0.0,52.02
+CUST-11225,Enterprise,Two year,43,25-48 Months,Bank transfer (automatic),No,53.72,2310.06,0,No,0.0,53.72
+CUST-11226,Growth,Month-to-month,5,0-12 Months,Credit card (automatic),Fiber optic,93.09,463.42,0,No,0.0,93.09
+CUST-11227,Starter,Month-to-month,4,0-12 Months,Electronic check,DSL,57.58,222.23,1,Yes,57.58,0.0
+CUST-11228,Enterprise,Two year,23,13-24 Months,Mailed check,Fiber optic,112.48,2607.33,0,No,0.0,112.48
+CUST-11229,Starter,Month-to-month,27,25-48 Months,Credit card (automatic),DSL,45.13,1164.72,0,No,0.0,45.13
+CUST-11230,Starter,Month-to-month,20,13-24 Months,Electronic check,No,18.0,359.03,0,No,0.0,18.0
+CUST-11231,Enterprise,One year,12,0-12 Months,Electronic check,DSL,86.79,1025.75,0,No,0.0,86.79
+CUST-11232,Growth,Month-to-month,9,0-12 Months,Bank transfer (automatic),Fiber optic,86.02,750.97,0,No,0.0,86.02
+CUST-11233,Enterprise,One year,26,25-48 Months,Electronic check,Fiber optic,81.87,2159.68,0,No,0.0,81.87
+CUST-11234,Starter,Month-to-month,5,0-12 Months,Electronic check,DSL,60.16,289.99,0,No,0.0,60.16
+CUST-11235,Enterprise,Month-to-month,23,13-24 Months,Mailed check,DSL,70.16,1653.44,0,No,0.0,70.16
+CUST-11236,Growth,Month-to-month,26,25-48 Months,Electronic check,Fiber optic,96.44,2559.51,0,No,0.0,96.44
+CUST-11237,Growth,Month-to-month,7,0-12 Months,Bank transfer (automatic),No,47.23,323.62,1,Yes,47.23,0.0
+CUST-11238,Enterprise,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,108.16,105.39,1,Yes,108.16,0.0
+CUST-11239,Starter,Month-to-month,8,0-12 Months,Bank transfer (automatic),Fiber optic,91.46,703.14,0,No,0.0,91.46
+CUST-11240,Growth,Two year,47,25-48 Months,Electronic check,No,35.46,1705.46,0,No,0.0,35.46
+CUST-11241,Growth,Month-to-month,22,13-24 Months,Credit card (automatic),No,49.08,1079.98,0,No,0.0,49.08
+CUST-11242,Growth,Month-to-month,10,0-12 Months,Electronic check,Fiber optic,81.91,780.23,0,No,0.0,81.91
+CUST-11243,Enterprise,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,107.92,855.49,0,No,0.0,107.92
+CUST-11244,Growth,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,98.4,659.09,1,Yes,98.4,0.0
+CUST-11245,Starter,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,52.19,51.98,0,No,0.0,52.19
+CUST-11246,Starter,One year,6,0-12 Months,Electronic check,No,34.95,207.75,1,Yes,34.95,0.0
+CUST-11247,Enterprise,Month-to-month,12,0-12 Months,Electronic check,DSL,75.9,871.3,0,No,0.0,75.9
+CUST-11248,Enterprise,Two year,49,49+ Months,Mailed check,DSL,99.66,4957.9,0,No,0.0,99.66
+CUST-11249,Enterprise,Two year,12,0-12 Months,Electronic check,No,70.16,817.49,0,No,0.0,70.16
+CUST-11250,Starter,Month-to-month,6,0-12 Months,Electronic check,Fiber optic,84.68,504.69,1,Yes,84.68,0.0
+CUST-11251,Starter,Month-to-month,25,25-48 Months,Bank transfer (automatic),DSL,59.25,1482.91,0,No,0.0,59.25
+CUST-11252,Growth,Month-to-month,27,25-48 Months,Credit card (automatic),DSL,75.32,2088.52,0,No,0.0,75.32
+CUST-11253,Growth,One year,38,25-48 Months,Electronic check,Fiber optic,80.72,3035.17,0,No,0.0,80.72
+CUST-11254,Starter,Month-to-month,15,13-24 Months,Credit card (automatic),No,18.0,276.31,0,No,0.0,18.0
+CUST-11255,Growth,Two year,47,25-48 Months,Credit card (automatic),DSL,75.94,3492.04,0,No,0.0,75.94
+CUST-11256,Starter,One year,24,13-24 Months,Credit card (automatic),DSL,56.6,1383.66,0,No,0.0,56.6
+CUST-11257,Starter,Two year,24,13-24 Months,Bank transfer (automatic),Fiber optic,79.85,1856.73,0,No,0.0,79.85
+CUST-11258,Starter,Month-to-month,11,0-12 Months,Bank transfer (automatic),No,24.11,266.96,0,No,0.0,24.11
+CUST-11259,Starter,Two year,54,49+ Months,Bank transfer (automatic),DSL,31.33,1619.22,0,No,0.0,31.33
+CUST-11260,Starter,Month-to-month,18,13-24 Months,Bank transfer (automatic),No,22.19,410.96,0,No,0.0,22.19
+CUST-11261,Enterprise,Month-to-month,19,13-24 Months,Credit card (automatic),No,42.85,835.57,1,Yes,42.85,0.0
+CUST-11262,Growth,Month-to-month,17,13-24 Months,Electronic check,DSL,72.72,1218.16,0,No,0.0,72.72
+CUST-11263,Enterprise,Two year,15,13-24 Months,Electronic check,No,59.45,884.54,0,No,0.0,59.45
+CUST-11264,Starter,One year,37,25-48 Months,Electronic check,Fiber optic,87.48,3229.71,0,No,0.0,87.48
+CUST-11265,Starter,Two year,65,49+ Months,Credit card (automatic),Fiber optic,85.76,5418.33,0,No,0.0,85.76
+CUST-11266,Starter,Month-to-month,18,13-24 Months,Mailed check,Fiber optic,67.78,1224.87,0,No,0.0,67.78
+CUST-11267,Growth,Two year,47,25-48 Months,Bank transfer (automatic),No,39.61,1872.63,0,No,0.0,39.61
+CUST-11268,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),No,29.98,208.18,1,Yes,29.98,0.0
+CUST-11269,Growth,Month-to-month,22,13-24 Months,Credit card (automatic),Fiber optic,103.83,2197.05,1,Yes,103.83,0.0
+CUST-11270,Growth,Two year,39,25-48 Months,Electronic check,No,54.12,2160.35,0,No,0.0,54.12
+CUST-11271,Enterprise,Month-to-month,8,0-12 Months,Credit card (automatic),Fiber optic,91.92,705.36,1,Yes,91.92,0.0
+CUST-11272,Starter,Month-to-month,14,13-24 Months,Credit card (automatic),No,20.31,284.43,0,No,0.0,20.31
+CUST-11273,Growth,One year,12,0-12 Months,Electronic check,No,26.95,309.9,0,No,0.0,26.95
+CUST-11274,Starter,Month-to-month,26,25-48 Months,Bank transfer (automatic),DSL,55.64,1391.22,0,No,0.0,55.64
+CUST-11275,Starter,Month-to-month,19,13-24 Months,Mailed check,DSL,54.13,978.74,0,No,0.0,54.13
+CUST-11276,Growth,Month-to-month,9,0-12 Months,Bank transfer (automatic),Fiber optic,89.78,791.11,1,Yes,89.78,0.0
+CUST-11277,Growth,Month-to-month,22,13-24 Months,Mailed check,No,43.76,963.84,1,Yes,43.76,0.0
+CUST-11278,Growth,Two year,15,13-24 Months,Electronic check,DSL,53.54,796.45,0,No,0.0,53.54
+CUST-11279,Starter,One year,25,25-48 Months,Electronic check,Fiber optic,72.11,1809.89,1,Yes,72.11,0.0
+CUST-11280,Enterprise,Month-to-month,18,13-24 Months,Electronic check,DSL,70.27,1269.92,1,Yes,70.27,0.0
+CUST-11281,Enterprise,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,104.58,100.52,1,Yes,104.58,0.0
+CUST-11282,Starter,Month-to-month,20,13-24 Months,Bank transfer (automatic),Fiber optic,70.33,1342.72,1,Yes,70.33,0.0
+CUST-11283,Enterprise,One year,46,25-48 Months,Mailed check,DSL,79.54,3658.94,0,No,0.0,79.54
+CUST-11284,Starter,Two year,48,25-48 Months,Electronic check,No,22.43,1079.07,0,No,0.0,22.43
+CUST-11285,Growth,Two year,24,13-24 Months,Bank transfer (automatic),DSL,56.53,1349.31,0,No,0.0,56.53
+CUST-11286,Enterprise,Month-to-month,21,13-24 Months,Bank transfer (automatic),No,58.3,1187.16,0,No,0.0,58.3
+CUST-11287,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,63.43,643.73,1,Yes,63.43,0.0
+CUST-11288,Growth,Month-to-month,20,13-24 Months,Credit card (automatic),No,44.1,843.24,0,No,0.0,44.1
+CUST-11289,Starter,One year,37,25-48 Months,Mailed check,Fiber optic,80.15,2967.28,0,No,0.0,80.15
+CUST-11290,Growth,Month-to-month,3,0-12 Months,Credit card (automatic),DSL,63.77,183.59,0,No,0.0,63.77
+CUST-11291,Growth,One year,10,0-12 Months,Electronic check,DSL,58.65,587.88,1,Yes,58.65,0.0
+CUST-11292,Starter,One year,6,0-12 Months,Bank transfer (automatic),DSL,53.93,318.21,0,No,0.0,53.93
+CUST-11293,Starter,Month-to-month,2,0-12 Months,Credit card (automatic),Fiber optic,88.77,178.86,1,Yes,88.77,0.0
+CUST-11294,Growth,Month-to-month,9,0-12 Months,Credit card (automatic),No,30.09,258.4,0,No,0.0,30.09
+CUST-11295,Growth,Month-to-month,1,0-12 Months,Bank transfer (automatic),Fiber optic,96.92,96.38,1,Yes,96.92,0.0
+CUST-11296,Growth,Month-to-month,26,25-48 Months,Bank transfer (automatic),Fiber optic,84.28,2107.11,1,Yes,84.28,0.0
+CUST-11297,Enterprise,Month-to-month,25,25-48 Months,Mailed check,Fiber optic,115.21,2893.47,0,No,0.0,115.21
+CUST-11298,Growth,One year,14,13-24 Months,Bank transfer (automatic),Fiber optic,86.49,1161.94,0,No,0.0,86.49
+CUST-11299,Starter,Month-to-month,9,0-12 Months,Credit card (automatic),Fiber optic,90.09,775.04,0,No,0.0,90.09
+CUST-11300,Starter,Month-to-month,21,13-24 Months,Credit card (automatic),Fiber optic,82.58,1746.41,0,No,0.0,82.58
+CUST-11301,Growth,One year,39,25-48 Months,Mailed check,Fiber optic,106.45,3965.07,0,No,0.0,106.45
+CUST-11302,Growth,One year,35,25-48 Months,Electronic check,No,23.04,780.56,0,No,0.0,23.04
+CUST-11303,Growth,Month-to-month,27,25-48 Months,Bank transfer (automatic),Fiber optic,77.98,2139.1,0,No,0.0,77.98
+CUST-11304,Growth,Two year,50,49+ Months,Electronic check,DSL,58.15,2950.46,0,No,0.0,58.15
+CUST-11305,Growth,Two year,52,49+ Months,Electronic check,DSL,50.85,2692.67,0,No,0.0,50.85
+CUST-11306,Growth,One year,31,25-48 Months,Electronic check,Fiber optic,78.86,2386.2,0,No,0.0,78.86
+CUST-11307,Growth,One year,32,25-48 Months,Bank transfer (automatic),Fiber optic,97.9,3108.5,0,No,0.0,97.9
+CUST-11308,Starter,Month-to-month,8,0-12 Months,Electronic check,No,23.96,193.95,0,No,0.0,23.96
+CUST-11309,Growth,Two year,43,25-48 Months,Electronic check,Fiber optic,87.44,3613.13,0,No,0.0,87.44
+CUST-11310,Growth,Month-to-month,25,25-48 Months,Electronic check,Fiber optic,88.32,2225.56,0,No,0.0,88.32
+CUST-11311,Starter,Two year,34,25-48 Months,Credit card (automatic),No,18.33,596.92,0,No,0.0,18.33
+CUST-11312,Growth,One year,12,0-12 Months,Bank transfer (automatic),DSL,79.68,978.21,0,No,0.0,79.68
+CUST-11313,Growth,Month-to-month,17,13-24 Months,Electronic check,No,27.01,459.62,1,Yes,27.01,0.0
+CUST-11314,Growth,Month-to-month,22,13-24 Months,Electronic check,DSL,51.44,1119.76,1,Yes,51.44,0.0
+CUST-11315,Growth,One year,53,49+ Months,Bank transfer (automatic),Fiber optic,99.56,5217.47,0,No,0.0,99.56
+CUST-11316,Starter,One year,33,25-48 Months,Electronic check,No,21.95,698.64,1,Yes,21.95,0.0
+CUST-11317,Starter,Month-to-month,22,13-24 Months,Bank transfer (automatic),No,43.37,932.84,0,No,0.0,43.37
+CUST-11318,Starter,One year,18,13-24 Months,Mailed check,No,19.0,344.79,0,No,0.0,19.0
+CUST-11319,Starter,Two year,37,25-48 Months,Credit card (automatic),Fiber optic,90.04,3309.08,0,No,0.0,90.04
+CUST-11320,Growth,Month-to-month,12,0-12 Months,Electronic check,No,44.28,527.29,0,No,0.0,44.28
+CUST-11321,Growth,Month-to-month,9,0-12 Months,Bank transfer (automatic),Fiber optic,87.05,756.51,1,Yes,87.05,0.0
+CUST-11322,Growth,Month-to-month,20,13-24 Months,Electronic check,Fiber optic,84.94,1707.68,0,No,0.0,84.94
+CUST-11323,Starter,One year,50,49+ Months,Credit card (automatic),DSL,61.04,2995.12,0,No,0.0,61.04
+CUST-11324,Starter,Month-to-month,9,0-12 Months,Credit card (automatic),DSL,59.46,516.21,0,No,0.0,59.46
+CUST-11325,Starter,Two year,20,13-24 Months,Bank transfer (automatic),Fiber optic,68.6,1406.99,0,No,0.0,68.6
+CUST-11326,Growth,Month-to-month,23,13-24 Months,Mailed check,DSL,53.28,1213.85,0,No,0.0,53.28
+CUST-11327,Starter,One year,48,25-48 Months,Electronic check,Fiber optic,57.9,2757.64,0,No,0.0,57.9
+CUST-11328,Growth,Month-to-month,26,25-48 Months,Credit card (automatic),No,39.66,1060.56,0,No,0.0,39.66
+CUST-11329,Growth,Month-to-month,7,0-12 Months,Bank transfer (automatic),No,31.51,216.01,1,Yes,31.51,0.0
+CUST-11330,Growth,One year,41,25-48 Months,Electronic check,DSL,62.46,2626.01,0,No,0.0,62.46
+CUST-11331,Starter,Month-to-month,20,13-24 Months,Mailed check,No,18.0,362.01,0,No,0.0,18.0
+CUST-11332,Starter,Month-to-month,22,13-24 Months,Mailed check,DSL,43.57,959.16,1,Yes,43.57,0.0
+CUST-11333,Growth,Two year,61,49+ Months,Credit card (automatic),Fiber optic,87.46,5168.36,0,No,0.0,87.46
+CUST-11334,Growth,Two year,70,49+ Months,Bank transfer (automatic),No,27.61,1844.07,0,No,0.0,27.61
+CUST-11335,Starter,Two year,41,25-48 Months,Bank transfer (automatic),DSL,55.12,2226.07,0,No,0.0,55.12
+CUST-11336,Enterprise,Month-to-month,3,0-12 Months,Bank transfer (automatic),DSL,85.54,244.0,1,Yes,85.54,0.0
+CUST-11337,Growth,One year,15,13-24 Months,Electronic check,DSL,85.56,1226.52,0,No,0.0,85.56
+CUST-11338,Starter,Two year,66,49+ Months,Mailed check,Fiber optic,81.81,5386.64,0,No,0.0,81.81
+CUST-11339,Starter,Month-to-month,23,13-24 Months,Electronic check,No,34.6,802.13,0,No,0.0,34.6
+CUST-11340,Starter,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,46.12,44.43,0,No,0.0,46.12
+CUST-11341,Starter,Two year,34,25-48 Months,Mailed check,DSL,38.09,1306.2,0,No,0.0,38.09
+CUST-11342,Starter,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,78.65,564.85,0,No,0.0,78.65
+CUST-11343,Growth,One year,22,13-24 Months,Electronic check,DSL,48.82,1084.19,1,Yes,48.82,0.0
+CUST-11344,Starter,Two year,50,49+ Months,Electronic check,Fiber optic,82.14,4159.48,0,No,0.0,82.14
+CUST-11345,Enterprise,One year,31,25-48 Months,Bank transfer (automatic),No,42.59,1328.29,0,No,0.0,42.59
+CUST-11346,Enterprise,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,89.43,1125.36,1,Yes,89.43,0.0
+CUST-11347,Starter,Month-to-month,12,0-12 Months,Electronic check,No,40.49,475.61,1,Yes,40.49,0.0
+CUST-11348,Starter,Month-to-month,18,13-24 Months,Credit card (automatic),Fiber optic,76.89,1419.92,1,Yes,76.89,0.0
+CUST-11349,Growth,Month-to-month,19,13-24 Months,Mailed check,No,18.44,351.37,0,No,0.0,18.44
+CUST-11350,Enterprise,One year,8,0-12 Months,Mailed check,DSL,88.53,717.53,1,Yes,88.53,0.0
+CUST-11351,Enterprise,Two year,20,13-24 Months,Mailed check,DSL,73.08,1501.79,0,No,0.0,73.08
+CUST-11352,Starter,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,92.36,894.52,1,Yes,92.36,0.0
+CUST-11353,Starter,Month-to-month,12,0-12 Months,Electronic check,DSL,47.03,550.67,0,No,0.0,47.03
+CUST-11354,Starter,Two year,72,49+ Months,Bank transfer (automatic),No,18.86,1360.07,0,No,0.0,18.86
+CUST-11355,Growth,Month-to-month,25,25-48 Months,Credit card (automatic),Fiber optic,95.28,2267.54,0,No,0.0,95.28
+CUST-11356,Growth,Month-to-month,18,13-24 Months,Bank transfer (automatic),No,39.64,710.45,0,No,0.0,39.64
+CUST-11357,Growth,Month-to-month,1,0-12 Months,Mailed check,DSL,71.3,72.35,0,No,0.0,71.3
+CUST-11358,Growth,One year,11,0-12 Months,Bank transfer (automatic),Fiber optic,91.15,1001.48,0,No,0.0,91.15
+CUST-11359,Starter,Month-to-month,13,13-24 Months,Mailed check,Fiber optic,87.02,1101.43,1,Yes,87.02,0.0
+CUST-11360,Growth,One year,35,25-48 Months,Mailed check,DSL,71.08,2507.52,0,No,0.0,71.08
+CUST-11361,Starter,Month-to-month,18,13-24 Months,Bank transfer (automatic),Fiber optic,83.91,1452.51,1,Yes,83.91,0.0
+CUST-11362,Growth,One year,13,13-24 Months,Electronic check,Fiber optic,90.64,1203.75,0,No,0.0,90.64
+CUST-11363,Growth,Month-to-month,24,13-24 Months,Electronic check,No,20.27,466.08,1,Yes,20.27,0.0
+CUST-11364,Growth,Month-to-month,14,13-24 Months,Mailed check,Fiber optic,97.69,1393.75,1,Yes,97.69,0.0
+CUST-11365,Starter,Month-to-month,17,13-24 Months,Electronic check,DSL,54.4,915.39,0,No,0.0,54.4
+CUST-11366,Growth,Month-to-month,2,0-12 Months,Mailed check,Fiber optic,88.07,173.37,1,Yes,88.07,0.0
+CUST-11367,Growth,Month-to-month,23,13-24 Months,Bank transfer (automatic),Fiber optic,104.14,2371.39,1,Yes,104.14,0.0
+CUST-11368,Starter,Month-to-month,15,13-24 Months,Credit card (automatic),DSL,40.44,585.99,1,Yes,40.44,0.0
+CUST-11369,Starter,Month-to-month,7,0-12 Months,Electronic check,Fiber optic,97.62,674.19,1,Yes,97.62,0.0
+CUST-11370,Growth,Month-to-month,9,0-12 Months,Bank transfer (automatic),DSL,63.79,584.43,1,Yes,63.79,0.0
+CUST-11371,Starter,Two year,33,25-48 Months,Mailed check,DSL,57.02,1908.15,0,No,0.0,57.02
+CUST-11372,Starter,Month-to-month,1,0-12 Months,Electronic check,Fiber optic,78.25,75.36,1,Yes,78.25,0.0
+CUST-11373,Starter,Two year,69,49+ Months,Electronic check,DSL,38.16,2643.24,0,No,0.0,38.16
+CUST-11374,Starter,Two year,60,49+ Months,Electronic check,Fiber optic,80.67,4929.97,0,No,0.0,80.67
+CUST-11375,Starter,Month-to-month,24,13-24 Months,Electronic check,DSL,57.18,1393.7,1,Yes,57.18,0.0
+CUST-11376,Growth,One year,23,13-24 Months,Electronic check,Fiber optic,98.42,2227.56,0,No,0.0,98.42
+CUST-11377,Starter,Two year,46,25-48 Months,Mailed check,DSL,52.12,2286.87,0,No,0.0,52.12
+CUST-11378,Growth,One year,28,25-48 Months,Bank transfer (automatic),No,18.0,516.34,0,No,0.0,18.0
+CUST-11379,Starter,Month-to-month,13,13-24 Months,Electronic check,DSL,39.35,502.17,1,Yes,39.35,0.0
+CUST-11380,Starter,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,101.49,1589.54,1,Yes,101.49,0.0
+CUST-11381,Starter,Month-to-month,13,13-24 Months,Electronic check,DSL,43.62,573.16,0,No,0.0,43.62
+CUST-11382,Growth,Month-to-month,21,13-24 Months,Bank transfer (automatic),DSL,77.56,1581.72,1,Yes,77.56,0.0
+CUST-11383,Enterprise,Two year,15,13-24 Months,Electronic check,Fiber optic,99.13,1511.9,0,No,0.0,99.13
+CUST-11384,Starter,Two year,23,13-24 Months,Bank transfer (automatic),No,22.27,489.72,0,No,0.0,22.27
+CUST-11385,Starter,Month-to-month,25,25-48 Months,Electronic check,No,29.94,755.43,0,No,0.0,29.94
+CUST-11386,Starter,One year,50,49+ Months,Electronic check,DSL,46.21,2373.49,1,Yes,46.21,0.0
+CUST-11387,Starter,Month-to-month,23,13-24 Months,Credit card (automatic),DSL,69.13,1637.15,0,No,0.0,69.13
+CUST-11388,Growth,Two year,34,25-48 Months,Electronic check,Fiber optic,92.72,3227.84,0,No,0.0,92.72
+CUST-11389,Starter,Month-to-month,13,13-24 Months,Electronic check,Fiber optic,86.38,1145.02,0,No,0.0,86.38
+CUST-11390,Enterprise,Two year,13,13-24 Months,Electronic check,DSL,77.46,979.1,1,Yes,77.46,0.0
+CUST-11391,Growth,Two year,29,25-48 Months,Credit card (automatic),Fiber optic,98.26,2927.42,0,No,0.0,98.26
+CUST-11392,Growth,Month-to-month,20,13-24 Months,Bank transfer (automatic),Fiber optic,107.0,2191.86,0,No,0.0,107.0
+CUST-11393,Growth,Month-to-month,10,0-12 Months,Bank transfer (automatic),Fiber optic,90.75,900.92,0,No,0.0,90.75
+CUST-11394,Starter,Two year,41,25-48 Months,Credit card (automatic),Fiber optic,98.43,3963.66,0,No,0.0,98.43
+CUST-11395,Growth,Month-to-month,4,0-12 Months,Electronic check,Fiber optic,86.19,330.54,1,Yes,86.19,0.0
+CUST-11396,Starter,Month-to-month,14,13-24 Months,Credit card (automatic),DSL,61.26,855.28,0,No,0.0,61.26
+CUST-11397,Growth,Two year,56,49+ Months,Electronic check,Fiber optic,96.65,5445.11,0,No,0.0,96.65
+CUST-11398,Growth,One year,34,25-48 Months,Bank transfer (automatic),DSL,53.85,1798.53,0,No,0.0,53.85
+CUST-11399,Starter,Month-to-month,16,13-24 Months,Mailed check,Fiber optic,84.03,1320.93,0,No,0.0,84.03
+CUST-11400,Growth,Month-to-month,25,25-48 Months,Mailed check,No,34.07,848.23,0,No,0.0,34.07
+CUST-11401,Starter,Month-to-month,7,0-12 Months,Credit card (automatic),Fiber optic,73.89,492.52,1,Yes,73.89,0.0
+CUST-11402,Starter,Two year,30,25-48 Months,Electronic check,DSL,57.4,1767.86,0,No,0.0,57.4
+CUST-11403,Growth,Month-to-month,17,13-24 Months,Credit card (automatic),DSL,65.39,1081.83,0,No,0.0,65.39
+CUST-11404,Starter,Month-to-month,13,13-24 Months,Mailed check,Fiber optic,81.31,1016.09,1,Yes,81.31,0.0
+CUST-11405,Enterprise,Month-to-month,27,25-48 Months,Bank transfer (automatic),Fiber optic,107.35,2754.8,0,No,0.0,107.35
+CUST-11406,Growth,Two year,15,13-24 Months,Credit card (automatic),No,33.14,506.32,0,No,0.0,33.14
+CUST-11407,Growth,Month-to-month,4,0-12 Months,Electronic check,Fiber optic,88.51,360.79,1,Yes,88.51,0.0
+CUST-11408,Starter,Two year,32,25-48 Months,Credit card (automatic),No,25.33,776.21,0,No,0.0,25.33
+CUST-11409,Starter,One year,28,25-48 Months,Bank transfer (automatic),DSL,47.88,1289.94,0,No,0.0,47.88
+CUST-11410,Enterprise,Two year,66,49+ Months,Bank transfer (automatic),Fiber optic,133.24,8669.25,0,No,0.0,133.24
+CUST-11411,Starter,Two year,42,25-48 Months,Electronic check,DSL,40.61,1645.68,0,No,0.0,40.61
+CUST-11412,Growth,Two year,38,25-48 Months,Bank transfer (automatic),Fiber optic,86.45,3314.22,0,No,0.0,86.45
+CUST-11413,Starter,Two year,22,13-24 Months,Bank transfer (automatic),DSL,49.2,1033.31,0,No,0.0,49.2
+CUST-11414,Starter,Month-to-month,12,0-12 Months,Mailed check,DSL,73.38,875.26,0,No,0.0,73.38
+CUST-11415,Growth,One year,32,25-48 Months,Electronic check,Fiber optic,79.46,2493.45,0,No,0.0,79.46
+CUST-11416,Growth,Month-to-month,16,13-24 Months,Electronic check,Fiber optic,96.05,1517.12,1,Yes,96.05,0.0
+CUST-11417,Growth,Month-to-month,17,13-24 Months,Credit card (automatic),DSL,66.36,1110.05,1,Yes,66.36,0.0
+CUST-11418,Enterprise,Two year,38,25-48 Months,Electronic check,DSL,83.17,3041.16,0,No,0.0,83.17
+CUST-11419,Starter,Two year,21,13-24 Months,Bank transfer (automatic),Fiber optic,93.75,1905.01,0,No,0.0,93.75
+CUST-11420,Starter,One year,13,13-24 Months,Credit card (automatic),DSL,65.55,813.96,0,No,0.0,65.55
+CUST-11421,Starter,Month-to-month,5,0-12 Months,Electronic check,DSL,49.72,238.46,1,Yes,49.72,0.0
+CUST-11422,Growth,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,93.84,1640.32,1,Yes,93.84,0.0
+CUST-11423,Starter,Month-to-month,24,13-24 Months,Bank transfer (automatic),DSL,36.29,846.91,1,Yes,36.29,0.0
+CUST-11424,Growth,Month-to-month,24,13-24 Months,Electronic check,Fiber optic,92.94,2173.82,1,Yes,92.94,0.0
+CUST-11425,Starter,Month-to-month,9,0-12 Months,Bank transfer (automatic),Fiber optic,74.46,643.45,1,Yes,74.46,0.0
+CUST-11426,Growth,Month-to-month,3,0-12 Months,Bank transfer (automatic),DSL,62.23,188.63,1,Yes,62.23,0.0
+CUST-11427,Growth,Month-to-month,18,13-24 Months,Bank transfer (automatic),DSL,47.99,884.49,0,No,0.0,47.99
+CUST-11428,Enterprise,One year,7,0-12 Months,Mailed check,DSL,83.85,594.69,0,No,0.0,83.85
+CUST-11429,Starter,Month-to-month,17,13-24 Months,Bank transfer (automatic),DSL,37.88,643.32,1,Yes,37.88,0.0
+CUST-11430,Enterprise,Two year,35,25-48 Months,Bank transfer (automatic),DSL,81.41,2892.26,0,No,0.0,81.41
+CUST-11431,Starter,One year,47,25-48 Months,Electronic check,No,18.0,831.06,0,No,0.0,18.0
+CUST-11432,Starter,Month-to-month,17,13-24 Months,Bank transfer (automatic),No,18.0,311.74,0,No,0.0,18.0
+CUST-11433,Starter,Month-to-month,20,13-24 Months,Credit card (automatic),Fiber optic,92.97,1885.21,1,Yes,92.97,0.0
+CUST-11434,Starter,Month-to-month,11,0-12 Months,Bank transfer (automatic),Fiber optic,87.59,915.45,1,Yes,87.59,0.0
+CUST-11435,Growth,Two year,63,49+ Months,Mailed check,Fiber optic,102.92,6412.79,0,No,0.0,102.92
+CUST-11436,Starter,Month-to-month,15,13-24 Months,Electronic check,No,38.82,565.51,0,No,0.0,38.82
+CUST-11437,Starter,Month-to-month,17,13-24 Months,Electronic check,DSL,46.66,759.03,1,Yes,46.66,0.0
+CUST-11438,Growth,Two year,33,25-48 Months,Electronic check,DSL,78.24,2627.61,0,No,0.0,78.24
+CUST-11439,Growth,Two year,39,25-48 Months,Electronic check,DSL,50.08,1856.71,0,No,0.0,50.08
+CUST-11440,Growth,Month-to-month,23,13-24 Months,Credit card (automatic),DSL,71.09,1648.83,1,Yes,71.09,0.0
+CUST-11441,Growth,Month-to-month,11,0-12 Months,Electronic check,DSL,59.31,671.37,1,Yes,59.31,0.0
+CUST-11442,Starter,Month-to-month,1,0-12 Months,Credit card (automatic),No,18.0,17.79,1,Yes,18.0,0.0
+CUST-11443,Growth,Month-to-month,11,0-12 Months,Electronic check,No,39.84,429.34,1,Yes,39.84,0.0
+CUST-11444,Starter,Month-to-month,11,0-12 Months,Electronic check,DSL,62.98,691.72,1,Yes,62.98,0.0
+CUST-11445,Starter,One year,26,25-48 Months,Mailed check,Fiber optic,90.7,2392.1,0,No,0.0,90.7
+CUST-11446,Starter,Two year,16,13-24 Months,Electronic check,Fiber optic,84.04,1303.25,0,No,0.0,84.04
+CUST-11447,Growth,Month-to-month,4,0-12 Months,Credit card (automatic),Fiber optic,93.25,361.83,0,No,0.0,93.25
+CUST-11448,Starter,One year,22,13-24 Months,Credit card (automatic),Fiber optic,87.01,1911.49,0,No,0.0,87.01
+CUST-11449,Growth,Month-to-month,12,0-12 Months,Credit card (automatic),DSL,66.89,822.9,0,No,0.0,66.89
+CUST-11450,Starter,Two year,13,13-24 Months,Electronic check,No,29.14,368.92,1,Yes,29.14,0.0
+CUST-11451,Starter,One year,25,25-48 Months,Credit card (automatic),No,25.94,635.62,0,No,0.0,25.94
+CUST-11452,Starter,Two year,31,25-48 Months,Electronic check,Fiber optic,90.01,2872.53,1,Yes,90.01,0.0
+CUST-11453,Starter,Two year,14,13-24 Months,Credit card (automatic),Fiber optic,66.54,898.11,0,No,0.0,66.54
+CUST-11454,Starter,Month-to-month,7,0-12 Months,Mailed check,Fiber optic,80.75,540.47,0,No,0.0,80.75
+CUST-11455,Growth,Month-to-month,8,0-12 Months,Electronic check,DSL,50.85,405.65,1,Yes,50.85,0.0
+CUST-11456,Growth,Month-to-month,4,0-12 Months,Electronic check,DSL,66.63,253.71,1,Yes,66.63,0.0
+CUST-11457,Starter,Month-to-month,21,13-24 Months,Electronic check,Fiber optic,97.6,1976.71,0,No,0.0,97.6
+CUST-11458,Growth,Two year,16,13-24 Months,Electronic check,DSL,59.5,951.79,0,No,0.0,59.5
+CUST-11459,Starter,Month-to-month,16,13-24 Months,Credit card (automatic),No,25.21,404.47,1,Yes,25.21,0.0
+CUST-11460,Starter,One year,39,25-48 Months,Credit card (automatic),Fiber optic,89.19,3446.53,0,No,0.0,89.19
+CUST-11461,Starter,Month-to-month,22,13-24 Months,Credit card (automatic),Fiber optic,62.36,1345.44,1,Yes,62.36,0.0
+CUST-11462,Starter,Month-to-month,15,13-24 Months,Electronic check,DSL,49.04,732.73,1,Yes,49.04,0.0
+CUST-11463,Starter,Month-to-month,15,13-24 Months,Bank transfer (automatic),No,27.46,412.51,0,No,0.0,27.46
+CUST-11464,Growth,One year,44,25-48 Months,Electronic check,DSL,36.48,1628.04,0,No,0.0,36.48
+CUST-11465,Starter,One year,48,25-48 Months,Bank transfer (automatic),DSL,44.72,2175.37,0,No,0.0,44.72
+CUST-11466,Growth,Month-to-month,6,0-12 Months,Electronic check,DSL,74.46,448.18,1,Yes,74.46,0.0
+CUST-11467,Starter,Month-to-month,22,13-24 Months,Electronic check,Fiber optic,91.53,2057.03,1,Yes,91.53,0.0
+CUST-11468,Growth,One year,29,25-48 Months,Bank transfer (automatic),No,37.56,1107.8,0,No,0.0,37.56
+CUST-11469,Growth,Month-to-month,3,0-12 Months,Electronic check,DSL,72.38,208.6,1,Yes,72.38,0.0
+CUST-11470,Starter,Two year,49,49+ Months,Mailed check,No,26.04,1309.82,0,No,0.0,26.04
+CUST-11471,Starter,Month-to-month,27,25-48 Months,Bank transfer (automatic),DSL,59.28,1634.71,0,No,0.0,59.28
+CUST-11472,Growth,Month-to-month,4,0-12 Months,Electronic check,Fiber optic,89.0,347.34,1,Yes,89.0,0.0
+CUST-11473,Enterprise,Month-to-month,1,0-12 Months,Credit card (automatic),DSL,81.1,77.18,1,Yes,81.1,0.0
+CUST-11474,Enterprise,Month-to-month,25,25-48 Months,Mailed check,Fiber optic,101.99,2545.46,0,No,0.0,101.99
+CUST-11475,Starter,Month-to-month,17,13-24 Months,Credit card (automatic),Fiber optic,94.0,1574.15,1,Yes,94.0,0.0
+CUST-11476,Growth,Month-to-month,6,0-12 Months,Bank transfer (automatic),Fiber optic,106.45,645.06,1,Yes,106.45,0.0
+CUST-11477,Starter,Two year,60,49+ Months,Bank transfer (automatic),DSL,67.11,3994.26,0,No,0.0,67.11
+CUST-11478,Starter,Month-to-month,11,0-12 Months,Bank transfer (automatic),No,20.12,211.61,0,No,0.0,20.12
+CUST-11479,Growth,Month-to-month,9,0-12 Months,Credit card (automatic),No,24.94,217.63,1,Yes,24.94,0.0
+CUST-11480,Growth,Month-to-month,8,0-12 Months,Bank transfer (automatic),Fiber optic,104.13,850.2,1,Yes,104.13,0.0
+CUST-11481,Growth,Month-to-month,17,13-24 Months,Electronic check,Fiber optic,97.17,1574.28,0,No,0.0,97.17
+CUST-11482,Growth,One year,12,0-12 Months,Electronic check,No,37.12,449.42,0,No,0.0,37.12
+CUST-11483,Starter,Month-to-month,10,0-12 Months,Bank transfer (automatic),DSL,47.98,467.02,1,Yes,47.98,0.0
+CUST-11484,Growth,One year,21,13-24 Months,Electronic check,No,38.04,787.82,1,Yes,38.04,0.0
+CUST-11485,Starter,Month-to-month,2,0-12 Months,Electronic check,DSL,43.69,86.72,1,Yes,43.69,0.0
+CUST-11486,Starter,Two year,58,49+ Months,Electronic check,Fiber optic,88.02,4952.04,0,No,0.0,88.02
+CUST-11487,Starter,Month-to-month,1,0-12 Months,Bank transfer (automatic),DSL,67.1,67.24,0,No,0.0,67.1
+CUST-11488,Enterprise,Two year,70,49+ Months,Electronic check,DSL,95.49,6720.9,1,Yes,95.49,0.0
+CUST-11489,Starter,Month-to-month,3,0-12 Months,Bank transfer (automatic),Fiber optic,88.73,254.69,1,Yes,88.73,0.0
+CUST-11490,Starter,Month-to-month,10,0-12 Months,Credit card (automatic),Fiber optic,68.87,674.87,1,Yes,68.87,0.0
+CUST-11491,Growth,Two year,18,13-24 Months,Credit card (automatic),No,35.87,651.83,0,No,0.0,35.87
+CUST-11492,Enterprise,One year,24,13-24 Months,Electronic check,No,70.33,1700.97,0,No,0.0,70.33
+CUST-11493,Enterprise,One year,36,25-48 Months,Bank transfer (automatic),DSL,71.75,2566.39,0,No,0.0,71.75
+CUST-11494,Growth,Month-to-month,3,0-12 Months,Bank transfer (automatic),DSL,63.44,192.64,1,Yes,63.44,0.0
+CUST-11495,Starter,One year,32,25-48 Months,Mailed check,Fiber optic,95.43,2927.37,0,No,0.0,95.43
+CUST-11496,Growth,Two year,59,49+ Months,Bank transfer (automatic),Fiber optic,97.86,5539.65,0,No,0.0,97.86
+CUST-11497,Growth,One year,28,25-48 Months,Electronic check,Fiber optic,115.56,3244.09,1,Yes,115.56,0.0
+CUST-11498,Enterprise,Month-to-month,4,0-12 Months,Credit card (automatic),No,43.04,173.1,1,Yes,43.04,0.0
+CUST-11499,Growth,One year,40,25-48 Months,Electronic check,Fiber optic,82.6,3354.1,0,No,0.0,82.6
